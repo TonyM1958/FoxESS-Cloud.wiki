@@ -43,7 +43,7 @@ system_id = "100123"
 
 ## Step 2 - Setup Colaboratory
 
-Open your Google Drive and drag and drop the 'pvoutput.ipynb' into it.
+Open your Google Drive and drag and drop the 'pvoutput.ipynb' to it.
 
 Click on the file, click the 3 dots and select Open With, Google Colaboratory
 
@@ -53,7 +53,17 @@ You see this screen:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/bd03d5a6-6568-4f7e-8a1a-35f541649dec)
 
-Click the folder icon (shown orange below) to display the file browser. Drag and drop the files 'foxess.py' and 'private.py' into the blank space. Your screen now looks like this:
+Click the folder icon (shown orange above) to open the file browser. Drag and drop the files 'foxess.py' and 'private.py' into the blank space. Your screen should now look like this:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/98887620-15fc-4f5b-a85d-22bd7ea028c8)
+
+You can now close the file browser by clicking on the folder again.
+
+Run the code in the first cell by clicking the 'play' button. If there are no errors, you now have a working environment that can access your Fox Cloud data and the system is displaying information about your inverter.
+
+If you more than 1 inverter, the system will show a list of the inverters it finds. Edit the script with the serial number of the inverter you want to get data from, like this and run the cell again:
+
+```
+f.get_device(sn='65BH602026EB004'
+```
 
