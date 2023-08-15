@@ -96,7 +96,7 @@ Before running, you should edit the start date. The day your inverter was instal
 
 If you want to get more data, change the limit - you can get data for up to 200 days if you wish - although this will take some time.
 
-The results can be copied into the PV Output CSV Upload tool, using these settings:
+The results can be copied (ctrl C) via the clipboard and pasted (ctrl V) into the PV Output CSV Upload tool text window. Use these settings:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/21459cdc-a943-4e9d-a204-7efd45a422d8)
 
