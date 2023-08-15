@@ -53,7 +53,7 @@ You see this screen:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/bd03d5a6-6568-4f7e-8a1a-35f541649dec)
 
-Click the folder icon (shown orange above) to open the file browser. Drag and drop your 'foxess.py' and 'private.py' file to the blank space. Your screen should now look like this:
+Click the folder icon (shown orange above) to open the file browser. Drag and drop your 'foxess.py' and 'private.py' files into the blank space. Your screen should now look like this:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/98887620-15fc-4f5b-a85d-22bd7ea028c8)
 
@@ -71,21 +71,21 @@ The next cell connects to your inverter:
 
 If you run this cell, it should connect and display the information returned from the Fox Cloud. If you get an error, check your username and password.
 
-If you more than 1 inverter, the system will show a list of the inverters it finds. Edit the cell to add the serial number of the inverter you want to get data from, like this and then run the cell again:
+If you have more than 1 inverter, the system will show a list of the inverters it finds in your account. Edit the cell to add the serial number of the inverter you want to get data from, shown below and run the cell again:
 
 ```
 f.get_device(sn='<your serial numbers>')
 ```
 
-If you want, you can supress the output by changing the cell to:
+If you wantto supress the output, you can edit the cell like this to assign the result to a local variable instead of sending it to the cell output:
 
 ```
 result = f.get_device(sn='<your serial numbers>')
 ```
 
-## Get CSV upload data for PV Output
+## Generate CSV upload data for PV Output
 
-The next cell will get data in CSV format that you can upload to PV output:
+Running the next cell will generate data in CSV format that you can upload to PV output:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/a439ece6-9811-4bd2-a741-3475d2b89b0e)
 
@@ -99,20 +99,20 @@ The results can be copied into the PV Output CSV Upload tool, using these settin
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/21459cdc-a943-4e9d-a204-7efd45a422d8)
 
-There is a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes.
+You can copy and upload the data, edit the cell and re-run it to generate more data. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes. You can generate and upload up to 200 days at a time if you change or remove the limit parameter.
 
 
 ## Upload Daily data
 
-The last cell in the notebook allows you to directly upload data to PV Output. There is a rate limit, so you can only do a few days at a time.
+The last cell in the notebook generates data for a day and uploads it directly to PV Output. There is a rate limit, so you can only do a few days at a time before the PV Output API starts to reject your uploads.
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/5a542cb9-c969-49e0-b14b-184d16ec5285)
 
-If you run this cell, by default, it will upload data for yesterday.
+If you run this cell, by default, it will upload data for yesterday but you can add the parameter d='YYYY-MM-DD' to upload data for a specific day if you wish.
 
 
 ## Troubleshooting
 
 + If there is a problem logging in to Fox Cloud or PV Output, check your have the correct credentials
 + If there is a python error running the scripts, you can restart Colaboratory from the top menu: Runtine, Restart runtime
-+ If Google drops your runtime environment, you loose the files foxess.py and private.py. Just drag and drop them again and restart
++ If Google drops your runtime environment (because you did not save it, or to free space in it's backend processing), the files foxess.py and private.py will disappear. Open the file browser to check they are there. If they are missing, just drop your local copies into the folder again and restart
