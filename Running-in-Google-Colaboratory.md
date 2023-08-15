@@ -25,8 +25,8 @@ Enter the username and password you use for the Fox app where it says \<your use
 Login to pvoutput.org and go to the Settings page
 
 + Under API, set API Access to Enabled
-+ create a new API key
-+ Under Registered System, make a note of your System Id
++ create a new API key (or copy the existing key if you already have one)
++ Under Registered Systems, make a note of your System Id
 
 Enter your API key and System Id in private.py, where it says \<your api key\> and \<your system id\>.
 
