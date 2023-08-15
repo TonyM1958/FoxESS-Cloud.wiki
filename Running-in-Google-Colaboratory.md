@@ -75,6 +75,12 @@ If you more than 1 inverter, the system will show a list of the inverters it fin
 f.get_device(sn='<your serial numbers>')
 ```
 
+If you want, you can supress the output by changing the cell to:
+
+```
+result = f.get_device(sn='<your serial numbers>')
+```
+
 ## Get CSV upload data for PV Output
 
 The next cell will get data in CSV format that you can upload to PV output:
@@ -91,6 +97,8 @@ The results can be copied into the PV Output CSV Upload tool, using these settin
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/21459cdc-a943-4e9d-a204-7efd45a422d8)
 
+There is a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes.
+
 
 ## Upload Daily data
 
@@ -99,3 +107,10 @@ The last cell in the notebook allows you to directly upload data to PV Output. T
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/5a542cb9-c969-49e0-b14b-184d16ec5285)
 
 If you run this cell, by default, it will upload data for yesterday.
+
+
+## Troubleshooting
+
++ If there is a problem logging in to Fox Cloud or PV Output, check your have the correct credentials
++ If there is a python error running the scripts, you can restart Colaboratory from the top menu: Runtine, Restart runtime
++ If Google drops your runtime environment, you loose the files foxess.py and private.py. Just drag and drop them again and restart
