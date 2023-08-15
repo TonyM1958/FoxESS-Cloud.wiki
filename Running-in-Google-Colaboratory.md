@@ -2,12 +2,13 @@ This page explains how you can get data from Fox ESS Cloud and create data for P
 
 ## Download and edit files
 
-Download these files from this repository by clicking and then click the download button. Click back to return here:
+Download the following files from this repository by clicking each link and then clicking the download button (looks like an in tray in the top right hand corner of the page). Use the back button to return here:
+
 + [foxess.py](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/foxess.py)
 + [template_private.py](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/template_private.py)
 + [pvoutput.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/pvoutput.ipynb)
 
-The files will be stored in your downloads. Open the download folder and rename 'template_private.py' to 'private.py' and edit the file. It should looks like this:
+The files will be in your downloads. Open the download folder and rename 'template_private.py' to 'private.py' and edit the file. It should looks like this:
 
 ```
 # Fox cloud login
