@@ -7,7 +7,7 @@ Create a folder and download these files from this repository:
 + template_private.py
 + pvoutput.ipynb
 
-Rename the file 'template_private.py' to 'private.py' and edit the file:
+Rename the file 'template_private.py' to 'private.py' and edit the file. It looks like this:
 
 ```
 # Fox cloud login
@@ -26,6 +26,16 @@ Login to pvoutput.org and go to the Settings page
 + create a new API key
 + Under Registered System, make a note of your System Id
 
-Enter your API key and System Id in private.py, where it says \<your api key\> and \<your system id\>
+Enter your API key and System Id in private.py, where it says \<your api key\> and \<your system id\>.
 
+The file now looks like this
 
+```
+# Fox cloud login
+username = "User123456"
+password = "myDog'sName"
+
+# pvoutput.org credentials
+api_key = 'b7c816b3c0c1bd8cea7426f84d7e9e91........'
+system_id = '100123'
+```
