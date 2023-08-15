@@ -1,4 +1,4 @@
-This page explains how you can run this code using Google Drive and Colaboratory. To access these, all you will need is a Google account.
+This page explains how you can get data from Fox ESS Cloud and send it to PV Output using Google Drive and Colaboratory. All you will need is a Google account.
 
 ## Step 1 - copy and edit files
 
@@ -40,3 +40,20 @@ password = "myDog'sName"
 api_key = "b7c816b3c0c1bd8cea7426f84d7e9e91........"
 system_id = "100123"
 ```
+
+## Step 2 - Setup Colaboratory
+
+Open your Google Drive and drag and drop the 'pvoutput.ipynb' into it.
+
+Click on the file, click the 3 dots and select Open With, Google Colaboratory
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/dcbfac9f-cb4d-442d-a48a-2885c73998a8)
+
+You see this screen:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/bd03d5a6-6568-4f7e-8a1a-35f541649dec)
+
+Click the folder icon (shown orange below) to display the file browser. Drag and drop the files 'foxess.py' and 'private.py' into the blank space. Your screen now looks like this:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/98887620-15fc-4f5b-a85d-22bd7ea028c8)
+
