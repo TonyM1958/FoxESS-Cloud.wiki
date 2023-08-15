@@ -2,12 +2,12 @@ This page explains how you can run this code using Google Drive and Colaboratory
 
 ## Step 1 - copy and edit files
 
-Create a folder and download these files from this repository:
+Download these files from this repository:
 + foxess.py
 + template_private.py
 + pvoutput.ipynb
 
-Rename the file 'template_private.py' to 'private.py' and edit the file. It looks like this:
+Rename 'template_private.py' to 'private.py' and edit the file. It should looks like this:
 
 ```
 # Fox cloud login
@@ -22,6 +22,7 @@ system_id = "<your system id>"
 Enter the username and password you use for the Fox app where it says \<your username\> and \<your password\>.
 
 Login to pvoutput.org and go to the Settings page
+
 + Under API, set API Access to Enabled
 + create a new API key
 + Under Registered System, make a note of your System Id
