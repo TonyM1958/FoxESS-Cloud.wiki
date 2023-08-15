@@ -15,8 +15,8 @@ username = "<your username>"
 password = "<your username>"
 
 # pvoutput.org credentials
-api_key = '<your api key>'
-system_id = '<your system id>'
+api_key = "<your api key>"
+system_id = "<your system id>"
 ```
 
 Enter the username and password you use for the Fox app where it says \<your username\> and \<your password\>.
@@ -36,6 +36,6 @@ username = "User123456"
 password = "myDog'sName"
 
 # pvoutput.org credentials
-api_key = 'b7c816b3c0c1bd8cea7426f84d7e9e91........'
-system_id = '100123'
+api_key = "b7c816b3c0c1bd8cea7426f84d7e9e91........"
+system_id = "100123"
 ```
