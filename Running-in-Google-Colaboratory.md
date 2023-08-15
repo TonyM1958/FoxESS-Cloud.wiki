@@ -44,7 +44,7 @@ system_id = "100123"
 
 ## Setup Colaboratory
 
-Open your Google Drive and drag and drop the file 'pvoutput.ipynb' to it.
+Open your Google Drive and drag and drop the file 'pvoutput.ipynb' to it. You can create a folder if you wish but you won't need to add any other files to get started.
 
 Click on the file, click the 3 dots and select Open With, Google Colaboratory
 
@@ -116,4 +116,4 @@ If you run this cell, by default, it will upload data for yesterday but you can 
 
 + If there is a problem logging in to Fox Cloud or PV Output, check your have the correct credentials
 + If there is a python error running the scripts, you can restart Colaboratory from the top menu: Runtine, Restart runtime
-+ If Google drops your runtime environment (because you did not save it, or to free space in it's backend processing), the files foxess.py and private.py will disappear. Open the file browser to check they are there. If they are missing, just drop your local copies into the folder again and restart
++ Google will drop your runtime environment if you don't use it for a while. If this happens, the files foxess.py and private.py will disappear from the environment. Go to the Colaboratory file browser to check they are there. If they are missing, just drop your downloaded / edited copies into the folder again and restart your runtime
