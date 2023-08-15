@@ -1,6 +1,6 @@
 This page explains how you can get data from Fox ESS Cloud and create data for PV Output.org using Google Drive and Colaboratory. All you will need is a Google account.
 
-## Step 1 - copy and edit files
+## Download and edit files
 
 Download these files from this repository:
 + [foxess.py](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/foxess.py)
@@ -41,7 +41,7 @@ api_key = "b7c816b3c0c1bd8cea7426f84d7e9e91........"
 system_id = "100123"
 ```
 
-## Step 2 - Setup Colaboratory
+## Setup Colaboratory
 
 Open your Google Drive and drag and drop the 'pvoutput.ipynb' to it.
 
