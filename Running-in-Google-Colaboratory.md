@@ -43,7 +43,7 @@ system_id = "100123"
 
 ## Setup Colaboratory
 
-Open your Google Drive and drag and drop the 'pvoutput.ipynb' to it.
+Open your Google Drive and drag and drop the file 'pvoutput.ipynb' to it.
 
 Click on the file, click the 3 dots and select Open With, Google Colaboratory
 
