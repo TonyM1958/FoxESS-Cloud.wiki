@@ -1,4 +1,4 @@
-This page explains how you can get data from Fox ESS Cloud and create data for PV Output.org using Google Drive and Colaboratory. All you will need is a Google account.
+This page explains how you can get data from Fox ESS Cloud and create data for PV Output.org using Google Drive and Colaboratory. All you will need is a Google account (and your login details for Fox ESS Cloud and PV Output).
 
 ## Download and edit files
 
