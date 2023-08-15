@@ -59,7 +59,9 @@ Click the folder icon (shown orange above) to open the file browser. Drag and dr
 
 You can now close the file browser by clicking on the folder again.
 
-Run the code in the first cell by clicking the 'play' button or clicking on the cell and pressing <shift> Enter. If there are no errors, you now have a working environment that can access your Fox Cloud data.
+Save your file using the Colaboratory menu: File, Save or Ctrl+S
+
+Run the code in the first cell by clicking the 'play' button or clicking on the cell and pressing Shift+Enter. If there are no errors, you now have a working environment that can access your Fox Cloud data. If there are errors, check the trouble shooting information below.
 
 ## Select your Inverter
 
