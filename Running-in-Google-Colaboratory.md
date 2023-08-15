@@ -8,7 +8,7 @@ Download the following files from this repository by clicking each link and then
 + [template_private.py](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/template_private.py)
 + [pvoutput.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/pvoutput.ipynb)
 
-The files will be in your downloads. Open the download folder and rename 'template_private.py' to 'private.py' and edit the file. It should looks like this:
+The files will be in your downloads. Open your downloads folder and rename 'template_private.py' to 'private.py' and edit the file. It should looks like this:
 
 ```
 # Fox cloud login
