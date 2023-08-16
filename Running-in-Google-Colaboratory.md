@@ -96,12 +96,20 @@ Before running, you should edit the start date. The day your inverter was instal
 
 If you want to get more data, change the limit - you can get data for up to 200 days if you wish - although this will take some time.
 
-The results can be copied (ctrl C) via the clipboard and pasted (ctrl V) into the PV Output CSV Upload tool text window. Use these settings:
+The results can be copied (select the lines you want from the cell output and press ctrl+C) and pasted into the PV Output CSV Upload tool text window (click in the window and press ctrl+V). You must use these settings to match the data format:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/21459cdc-a943-4e9d-a204-7efd45a422d8)
 
-You can copy and upload the data, edit the cell and re-run it to generate more data. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes. You can generate and upload up to 200 days at a time if you change or remove the limit parameter.
+After you copy and upload some data, you can edit the cell data and re-run it to generate more data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes. You can generate and upload up to 200 days at a time by changing or removing the limit parameter (where it says limit=10). For example:
 
+```
+start_date = '2023-01-01'
+end_date = None
+for d in f.date_list(start_date, end_date):
+    print(f.get_pvoutput(d, tou=1))
+```
+
+Will generate up to 200 days of data starting on the 1st January 2023.
 
 ## Upload Daily data
 
@@ -115,5 +123,5 @@ If you run this cell, by default, it will upload data for yesterday but you can 
 ## Troubleshooting
 
 + If there is a problem logging in to Fox Cloud or PV Output, check your have the correct credentials
-+ If there is a python error running the scripts, you can restart Colaboratory from the top menu: Runtine, Restart runtime
-+ Google will drop your runtime environment if you don't use it for a while. If this happens, the files foxess.py and private.py will disappear from the environment. Go to the Colaboratory file browser to check they are there. If they are missing, just drop your downloaded / edited copies into the folder again and restart your runtime
++ If there is a python error running the scripts (such as name 'f' is not defined), restart Colaboratory from the top menu: Runtine, Restart runtime and then re-run the first cell to re-initialise the environment
++ Google will drop your runtime environment if you don't use it for a while. If this happens, the files foxess.py and private.py will disappear from the environment. Go to the Colaboratory file browser to check they are there. If they are missing, just drop your downloaded / edited copies into the folder again and restart your runtime abd re-initialise
