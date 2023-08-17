@@ -7,27 +7,24 @@ Before you generate upload data, setup your account on pvoutput.org and configur
 
 ## Download and edit files
 
-Download the following files from this repository by clicking each link and then clicking the download button (the tray with a down arrow in the top right hand corner of the page). Use the back button to return here:
+Download the files from this repository by clicking [here](https://github.com/TonyM1958/FoxESS-Cloud/archive/refs/heads/main.zip):
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/2e0db8fc-1386-44d0-8406-648a9d4f985a)
+This will download a zip file into your downloads. Open your downloads folder and extract all the files to a convenient location.
 
-+ [foxess.py](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/foxess.py)
-+ [template_private.py](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/template_private.py)
-+ [pvoutput.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/pvoutput.ipynb)
-
-The files will be in your downloads. Open your downloads folder and rename 'template_private.py' to 'private.py' and edit the file. It should looks like this:
+Rename the file 'template_private.py' to 'private.py' and edit the file. It should looks like this:
 
 ```
-# Fox cloud login
+# Fox ESS Cloud
 username = "<your username>"
 password = "<your username>"
+device_sn = ""
 
-# pvoutput.org credentials
+# PV Output
 api_key = "<your api key>"
 system_id = "<your system id>"
 ```
 
-Enter the username and password you use for the Fox app where it says \<your username\> and \<your password\>.
+Enter the username and password you use for the Fox app where it says \<your username\> and \<your password\>. If you just have 1 inverter, you can leave device_sn as it is. If you have more than 1 inverter in your account, enter the serial number of the inverter you want to get data from as well.
 
 Login to pvoutput.org and go to the Settings page
 
@@ -37,16 +34,17 @@ Login to pvoutput.org and go to the Settings page
 
 Enter your API key and System Id in private.py, where it says \<your api key\> and \<your system id\>.
 
-The file now looks like this
+The file now identifies the Fox ESS Inverter and PV Output System you want to work with. It looks something like this:
 
 ```
-# Fox cloud login
+# Fox ESS cloud
 username = "User123456"
 password = "myDog'sName"
+device_sn = "65BH..........."
 
-# pvoutput.org credentials
+# PV Output
 api_key = "b7c816b3c0c1bd8cea7426f84d7e9e91........"
-system_id = "100123"
+system_id = "100..."
 ```
 
 ## Setup Colaboratory
