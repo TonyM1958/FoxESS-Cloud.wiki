@@ -24,7 +24,7 @@ api_key = "<your api key>"
 system_id = "<your system id>"
 ```
 
-Enter your username and password for the Fox app (replace the text \<your username\> and \<your password\>) and the serial number of the inverter you want to get data from e.g. device_sn = "<your serial number>".
+Enter your username and password for the Fox app (replace the text \<your username\> and \<your password\>) and the serial number of the inverter you want to get data from (if you only have 1 inverter, you can leave this blank).
 
 Login to pvoutput.org and go to the Settings page
 
