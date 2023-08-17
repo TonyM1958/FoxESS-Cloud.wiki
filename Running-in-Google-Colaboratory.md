@@ -9,7 +9,7 @@ Before you generate upload data, setup your account on pvoutput.org and configur
 
 Download the files from this repository by clicking [here](https://github.com/TonyM1958/FoxESS-Cloud/archive/refs/heads/main.zip):
 
-This will download a zip file into your downloads. Open your downloads folder and extract all the files to a convenient location.
+This will download a zip file into your downloads. Open the file and extract all the files to a convenient folder location.
 
 Rename the file 'template_private.py' to 'private.py' and edit the file. It should looks like this:
 
@@ -24,7 +24,7 @@ api_key = "<your api key>"
 system_id = "<your system id>"
 ```
 
-Enter the username and password you use for the Fox app where it says \<your username\> and \<your password\>. If you just have 1 inverter, you can leave device_sn as it is. If you have more than 1 inverter in your account, enter the serial number of the inverter you want to get data from as well.
+Enter your username and password for the Fox app (replace the text \<your username\> and \<your password\>) and the serial number of the inverter you want to get data from e.g. device_sn = "<your serial number>".
 
 Login to pvoutput.org and go to the Settings page
 
@@ -34,7 +34,7 @@ Login to pvoutput.org and go to the Settings page
 
 Enter your API key and System Id in private.py, where it says \<your api key\> and \<your system id\>.
 
-The file now identifies the Fox ESS Inverter and PV Output System you want to work with. It looks something like this:
+Your 'private.py' file now identifies the Fox ESS Inverter and PV Output System you want to work with. It should look like this:
 
 ```
 # Fox ESS cloud
