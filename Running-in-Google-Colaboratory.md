@@ -18,13 +18,13 @@ You see this screen:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/52818f34-f84b-46d0-abd6-97d37bf50322)
 
-Edit the file to add your details:
+Edit the file to add your details. Make sure you keep the quotes around each item:
 
-+ "\<your username\>": the user name you use to login to the Fox ESS app
-+ "\<your password\>": the password you use to login to the Fox ESS app
-+ "\<your serial number\>": the serial number of the inverter you want to connect to
-+ "\<your api key\>": the API key you copied from PV Output
-+ "\<your system id\>": the System ID you copied from your Registered Systems
++ \<your username\>: the user name you use to login to the Fox ESS app
++ \<your password\>: the password you use to login to the Fox ESS app
++ \<your serial number\>: the serial number of the inverter you want to connect to
++ \<your api key\>: the API key you copied from PV Output
++ \<your system id\>: the System ID you copied from your Registered Systems
 
 Save your file using the Colaboratory menu: File, Save or Ctrl+S
 
