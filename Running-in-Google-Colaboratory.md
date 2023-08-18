@@ -20,11 +20,11 @@ You see this screen:
 
 Edit the file to add your details:
 
-+ "<your username>": the user name you use to login to the Fox ESS app
-+ "<your password>": the password you use to login to the Fox ESS app
-+ "<your serial number>": the serial number of the inverter you want to connect to
-+ "<your api key>": the API key you copied from PV Output
-+ "<your system id>": the System ID you copied from your Registered Systems
++ "\<your username\>": the user name you use to login to the Fox ESS app
++ "\<your password\>": the password you use to login to the Fox ESS app
++ "\<your serial number\>": the serial number of the inverter you want to connect to
++ "\<your api key\>": the API key you copied from PV Output
++ "\<your system id\>": the System ID you copied from your Registered Systems
 
 Save your file using the Colaboratory menu: File, Save or Ctrl+S
 
