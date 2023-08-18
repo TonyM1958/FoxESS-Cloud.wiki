@@ -6,10 +6,9 @@ Before you generate upload data, setup your account on pvoutput.org and configur
 
 
 
-
 ## Setup Colaboratory
 
-Download the file [pvoutput.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/raw/main/pvoutput.ipynb) and copy this to your Google Drive.
+Download the file [pvoutput.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/pvoutput.ipynb) and copy this to your Google Drive.
 
 Click on the file, click the 3 dots and select Open With, Google Colaboratory
 
@@ -17,37 +16,20 @@ Click on the file, click the 3 dots and select Open With, Google Colaboratory
 
 You see this screen:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/bd03d5a6-6568-4f7e-8a1a-35f541649dec)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/52818f34-f84b-46d0-abd6-97d37bf50322)
 
-Click the folder icon (shown orange above) to open the file browser. Drag and drop your 'foxess.py' and 'private.py' files into the blank space. Your screen should now look like this:
+Edit the file to add your details:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/98887620-15fc-4f5b-a85d-22bd7ea028c8)
-
-You can now close the file browser by clicking on the folder again.
++ "<your username>": the user name you use to login to the Fox ESS app
++ "<your password>": the password you use to login to the Fox ESS app
++ "<your serial number>": the serial number of the inverter you want to connect to
++ "<your api key>": the API key you copied from PV Output
++ "<your system id>": the System ID you copied from your Registered Systems
 
 Save your file using the Colaboratory menu: File, Save or Ctrl+S
 
 Run the code in the first cell by clicking the 'play' button or clicking on the cell and pressing Shift+Enter. If there are no errors, you now have a working environment that can access your Fox Cloud data. If there are errors, check the trouble shooting information below.
 
-## Select your Inverter
-
-The next cell connects to your inverter:
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/008c87ec-7841-41ac-83ee-9ed34c2ea00c)
-
-If you run this cell, it should connect and display the information returned from the Fox Cloud. If you get an error, check your username and password.
-
-If you have more than 1 inverter, the system will show a list of the inverters it finds in your account. Edit the cell to add the serial number of the inverter you want to get data from, shown below and run the cell again:
-
-```
-f.get_device(sn='<your serial numbers>')
-```
-
-If you wantto supress the output, you can edit the cell like this to assign the result to a local variable instead of sending it to the cell output:
-
-```
-result = f.get_device(sn='<your serial numbers>')
-```
 
 ## Generate CSV upload data for PV Output
 
@@ -70,8 +52,6 @@ After you copy and upload some data, you can edit the cell data and re-run it to
 ```
 start_date = '2023-01-01'
 end_date = None
-for d in f.date_list(start_date, end_date):
-    print(f.get_pvoutput(d, tou=1))
 ```
 
 Will generate up to 200 days of data starting on the 1st January 2023.
@@ -89,4 +69,3 @@ If you run this cell, by default, it will upload data for yesterday but you can 
 
 + If there is a problem logging in to Fox Cloud or PV Output, check your have the correct credentials
 + If there is a python error running the scripts (such as name 'f' is not defined), restart Colaboratory from the top menu: Runtine, Restart runtime and then re-run the first cell to re-initialise the environment
-+ Google will drop your runtime environment if you don't use it for a while. If this happens, the files foxess.py and private.py will disappear from the environment. Go to the Colaboratory file browser to check they are there. If they are missing, just drop your downloaded / edited copies into the folder again and restart your runtime abd re-initialise
