@@ -5,51 +5,11 @@ Before you generate upload data, setup your account on pvoutput.org and configur
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/83069f27-2ef3-4478-b539-a67920d99cc3)
 
 
-## Download and edit files
 
-Download the files from this repository by clicking [here](https://github.com/TonyM1958/FoxESS-Cloud/archive/refs/heads/main.zip):
-
-This will download a zip file into your downloads. Open the file and extract all the files to a convenient folder location.
-
-Rename the file 'template_private.py' to 'private.py' and edit the file. It should looks like this:
-
-```
-# Fox ESS Cloud
-username = "<your username>"
-password = "<your username>"
-device_sn = ""
-
-# PV Output
-api_key = "<your api key>"
-system_id = "<your system id>"
-```
-
-Enter your username and password for the Fox app (replace the text \<your username\> and \<your password\>) and the serial number of the inverter you want to get data from (if you only have 1 inverter, you can leave this blank).
-
-Login to pvoutput.org and go to the Settings page
-
-+ Under API, set API Access to Enabled
-+ create a new API key (or copy the existing key if you already have one)
-+ Under Registered Systems, make a note of your System Id
-
-Enter your API key and System Id in private.py, where it says \<your api key\> and \<your system id\>.
-
-Your 'private.py' file now identifies the Fox ESS Inverter and PV Output System you want to work with. It should look like this:
-
-```
-# Fox ESS cloud
-username = "User123456"
-password = "myDog'sName"
-device_sn = "65BH..........."
-
-# PV Output
-api_key = "b7c816b3c0c1bd8cea7426f84d7e9e91........"
-system_id = "100..."
-```
 
 ## Setup Colaboratory
 
-Open your Google Drive and drag and drop the file 'pvoutput.ipynb' to it. You can create a folder if you wish but you won't need to add any other files to get started.
+Download the file [pvoutput.ipynb](https://raw.githubusercontent.com/TonyM1958/FoxESS-Cloud/main/pvoutput.ipynb) and copy this to your Google Drive.
 
 Click on the file, click the 3 dots and select Open With, Google Colaboratory
 
