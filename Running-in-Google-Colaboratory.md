@@ -9,7 +9,7 @@ Before you generate upload data, setup your account on pvoutput.org and configur
 
 ## Setup Colaboratory
 
-Download the file [pvoutput.ipynb](https://raw.githubusercontent.com/TonyM1958/FoxESS-Cloud/main/pvoutput.ipynb) and copy this to your Google Drive.
+Download the file [pvoutput.ipynb](https://githubuser.com/TonyM1958/FoxESS-Cloud/main/pvoutput.ipynb) and copy this to your Google Drive.
 
 Click on the file, click the 3 dots and select Open With, Google Colaboratory
 
