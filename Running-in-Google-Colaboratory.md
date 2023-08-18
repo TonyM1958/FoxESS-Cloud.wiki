@@ -35,7 +35,7 @@ Run the code in the first cell by clicking the 'play' button or clicking on the 
 
 Running the next cell will generate data in CSV format that you can upload to PV output:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/a439ece6-9811-4bd2-a741-3475d2b89b0e)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/47c4921e-81a3-4ac2-919e-0e1762d01bfd)
 
 Before running, you should edit the start date. The day your inverter was installed is a good place to start. The format of the date must be 'YYYY-MM-DD'. If you then run this cell, it should return data for each day from the start date.
 
@@ -47,22 +47,15 @@ The results can be copied (select the lines you want from the cell output and pr
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/21459cdc-a943-4e9d-a204-7efd45a422d8)
 
-After you copy and upload some data, you can edit the cell data and re-run it to generate more data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes. You can generate and upload up to 200 days at a time by changing or removing the limit parameter (where it says limit=10). For example:
-
-```
-start_date = '2023-01-01'
-end_date = None
-```
-
-Will generate up to 200 days of data starting on the 1st January 2023.
+After you copy and upload some data, you can edit the cell data and re-run it to generate more data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes. You can generate and upload up to 200 days at a time by changing or removing the parameters.
 
 ## Upload Daily data
 
 The last cell in the notebook generates data for a day and uploads it directly to PV Output. There is a rate limit, so you can only do a few days at a time before the PV Output API starts to reject your uploads.
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/5a542cb9-c969-49e0-b14b-184d16ec5285)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c3fa16a8-e46d-4fef-b91e-4a14c019efb4)
 
-If you run this cell, by default, it will upload data for yesterday but you can add the parameter d='YYYY-MM-DD' to upload data for a specific day if you wish.
+If you run this cell as is, it will upload partial data for today. You can set today to False and it will upload complete data for yesterday. You can also set a specific date using d = 'YYYY-MM-DD'.
 
 
 ## Troubleshooting
