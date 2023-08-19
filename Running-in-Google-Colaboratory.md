@@ -53,9 +53,9 @@ After you copy and upload some data, you can edit the cell data and re-run it to
 
 The last cell in the notebook generates data for a day and uploads it directly to PV Output. There is a rate limit, so you can only do a few days at a time before the PV Output API starts to reject your uploads.
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c3fa16a8-e46d-4fef-b91e-4a14c019efb4)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/7e011a19-adcd-4c1e-b730-890a41fbb8bf)
 
-If you run this cell as is, it will upload partial data for today. You can set today to False and it will upload complete data for yesterday. You can also set a specific date using d = 'YYYY-MM-DD'.
+If you run this cell as is, it will upload complete data for yesterday and partial data for today. You can also set a specific date using d = 'YYYY-MM-DD'.
 
 
 ## Troubleshooting
