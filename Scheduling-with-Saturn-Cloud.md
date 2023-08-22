@@ -1,0 +1,48 @@
+This page describes how to setup a scheduled job to run in [SaturnCloud](https://saturncloud.io/) and provides scripts for uploading data to PV Output.
+
+## Register your account and Login
+
+Go to [SaturnCloud](https://saturncloud.io/) and register for a free Saturn Cloud Hosted account. You will recieve up to 150 hours of compute time per month and can link your exiting Google or Github accounts or create a new account.
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/44400d35-9389-42d0-9afa-42bd1e0f6055)
+
+## Add your secrets
+
+You can store personal information using the Secrets store in your account. This information is not shared with anyone else but can be made available when you run a scheduled job so it do things like login to the Fox ESS Cloud account to retrieve data or update inverter settings.
+
+Each secret has an upper case name and a parameter value must be enclosed in double quotes. You add Secrets by clicking on 'Secrets' in your account menu bar and then clicking 'New', entering the name and value and then clicking 'Add'. Add the following secrets:
+
++ **FOX_USERNAME** - the name you use to login to your Fox ESS account. The value must be in double quotes e.g. "<your username>"
++ **FOX_PASSWORD** - the password you use to login to your Fox ESS account e.g. "<your password>"
++ **FOX_DEVICE_SN** - the serial number of your inverter e.g. "<your serial number>"
++ **PV_API_KEY** - the API key created to allow data to be uploaded to your account in pvoutput.org e.g. "<your api key>"
++ **PV_SYSTEM_ID** - the System ID for your PV output data e.g. "<your system id>"
+
+When you have finished, your Secrets should look like this:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/579276b8-642d-44ae-b6fb-313cb3ceb97e)
+
+
+## Create a New Job
+
+Click on 'Resources' in your account and you will see the following options:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ccfaaae9-942c-4805-90d0-843a801ff8fc)
+
+Click on New Job and then click 'Start from a recipe'. Go to [this page](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/pvoutput-job-recipe.json) and click 'copy raw file' (icon in the top right hand corner with 2 boxes) and then paste this (ctrl+V) in the Recipe window and click 'Create'.
+
+You should now be able to access the job in your Resource and see the overview:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fda54828-bf86-46ba-8040-d08018456613)
+
+Move the slider by 'Schedule' to On and click 'Start'. After a few minutes, the job should complete and look like this:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/b1274745-cb56-4044-9f00-462ddf7db0d6)
+
+You can click on 'Logs' and expand the main entry to see what happened:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f7fbe926-3aa6-413f-9a2e-c8dfec975451)
+
+If there is a fault, check your username and password are setup correctly in your Secrets.
+
+By default, the job is scheduled to run every 6 hours at 5 minutes past the hour e.g. 00:05, 06:05, 12:05, 18:05 (note that all times in Saturn Cloud are GMT).
