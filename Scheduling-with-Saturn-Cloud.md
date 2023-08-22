@@ -45,4 +45,11 @@ You can click on 'Logs' and expand the main entry to see what happened:
 
 If there is a fault, check your username and password are setup correctly in your Secrets.
 
-By default, the job is scheduled to run every 6 hours at 5 minutes past the hour e.g. 00:05, 06:05, 12:05, 18:05 (note that all times in Saturn Cloud are GMT).
+## What does the job do?
+
+The job is scheduled to run every 6 hours at 5 minutes past the hour e.g. 00:05, 06:05, 12:05, 18:05 (note that all times in Saturn Cloud are GMT). When it runs, it will:
+
++ download your complete generation data for yesterday and uploads this to PV Ouptut
++ download your partial generation data for today and uploads this to PV Output
+
+
