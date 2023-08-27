@@ -47,10 +47,10 @@ If there is a fault, check your username and password are setup correctly in you
 
 ## What does the job do?
 
-The job is scheduled to run at 8am, 12 noon, 4pm, 8pm and 10pm at 5 minutes past the hour (note that times in Saturn Cloud are GMT, so the run times will be 1 hour later during BST). When the job runs, it will:
+The job is scheduled to run at 8am, 1pm, 6pm and 11pm at 5 minutes past the hour (note that times in Saturn Cloud are GMT, so the run times will be 1 hour later during BST). When the job runs, it will:
 
 + download your complete generation data for yesterday and uploads this to PV Ouptut
 + download your partial generation data for today and uploads this to PV Output
-+ when run at 10pm, it will check your battery condition and your consumption and work out if you need to enable charge from grid for tomorrow. It will then update your inverter settings appropriately
++ when run after 10pm, it will check your battery condition and your consumption and work out if you need to enable charge from grid for tomorrow. It will then update your inverter settings appropriately
 
 
