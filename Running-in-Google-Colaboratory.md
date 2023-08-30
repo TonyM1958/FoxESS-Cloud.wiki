@@ -1,6 +1,8 @@
-This page explains how you can get data from Fox ESS Cloud and create data for PV Output using Google Drive and Colaboratory. All you will need is a Google account (and your login details for Fox ESS Cloud and PV Output).
+This page explains how you can get data from Fox ESS Cloud and upload it to PV Output using Google Drive and Colaboratory. All you will need is a Google account with access to Google Drive.
 
-Before you generate upload data, setup your account on pvoutput.org and configure your system - this is described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/PV-Output). As you are loading data that is split by time of use (TOU), you should go to Settings, select your System, Edit, Additional Settings and configure your Energy Tariff by setting your Debit Rates, Credit Rates and Time Periods before you upload data:
+Before you upload data, you need to setup your account on [pvoutput.org](http://pvoutput.org) and configure your PV system. This is described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/PV-Output).
+
+As you will be loading data that is split by time of use (TOU), you should go to your PV Output Settings, select your System, Edit, Additional Settings and configure your Energy Tariff by setting your Debit Rates, Credit Rates and Time Periods before you upload data:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/83069f27-2ef3-4478-b539-a67920d99cc3)
 
