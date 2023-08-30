@@ -18,49 +18,81 @@ Click on the file, click the 3 dots and select Open With, Google Colaboratory
 
 You see this screen:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/52818f34-f84b-46d0-abd6-97d37bf50322)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8421ec43-4cb7-4389-bb6b-c4e1c75e930a)
 
 Edit the file to add your details. Make sure you keep the quotes around each item:
 
 + \<your username\>: the user name you use to login to the Fox ESS app
 + \<your password\>: the password you use to login to the Fox ESS app
 + \<your serial number\>: the serial number of the inverter you want to connect to
+
 + \<your api key\>: the API key you copied from PV Output
 + \<your system id\>: the System ID you copied from your Registered Systems
 
+You don't need to setup details for Solcast just yet, so ignore the next section for now.
+
 Save your file using the Colaboratory menu: File, Save or Ctrl+S
 
-Run the code in the first cell by clicking the 'play' button or clicking on the cell and pressing Shift+Enter. If there are no errors, you now have a working environment that can access your Fox Cloud data. If there are errors, check the trouble shooting information below.
+Run the code in the first cell by clicking the 'play' button or clicking on the cell and pressing Shift+Enter. If there are no errors, you now have a working environment that can access your Fox Cloud data. If there are errors, see the trouble shooting information below.
 
 
 ## Generate CSV upload data for PV Output
 
 Running the next cell will generate data in CSV format that you can upload to PV output:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/47c4921e-81a3-4ac2-919e-0e1762d01bfd)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/48028f1b-af33-4e66-8ff2-9fdf8ce1c86e)
 
 Before running, you should edit the start date. The day your inverter was installed is a good place to start. The format of the date must be 'YYYY-MM-DD'. If you then run this cell, it should return data for each day from the start date.
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/07730d49-62d7-43f5-b41e-9cf9b26387fa)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f2a0decf-32e4-4afc-bea4-e8144a39f4cd)
 
-If you want to get more data, change the limit - you can get data for up to 200 days if you wish - although this will take some time.
+By default, the limit in the file is 10 days. If you want to get more data, change the line that says limit = 10 to a higher value. If you set limit = None, it will produce data for a month. You can alter the start_date, limit or span and run the cell to get data for up to 200 days if you wish - although this will take some time.
 
-The results can be copied (select the lines you want from the cell output and press ctrl+C) and pasted into the PV Output CSV Upload tool text window (click in the window and press ctrl+V). You must use these settings to match the data format:
+The CSV results can be copied (select the lines you want from the cell output and press ctrl+C) and pasted into the [PV Output CSV Upload tool](https://pvoutput.org/load.jsp) text window (click in the window and press ctrl+V). You must use these settings to match the data format:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/21459cdc-a943-4e9d-a204-7efd45a422d8)
 
-After you copy and upload some data, you can edit the cell data and re-run it to generate more data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes. You can generate and upload up to 200 days at a time by changing or removing the parameters.
+After you copy and upload some data, you can edit the date and run it again to generate more data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes. You can generate and upload up to 200 days at a time by changing or removing the parameters.
 
 ## Upload Daily data
 
-The last cell in the notebook generates data for a day and uploads it directly to PV Output. There is a rate limit, so you can only do a few days at a time before the PV Output API starts to reject your uploads.
+The next cell in the notebook generates PV Ouptut data for yesterday and today and uploads it directly to PV Output. For this to work, your PV Output API credentials need to be entered into the first cell and then run.
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/7e011a19-adcd-4c1e-b730-890a41fbb8bf)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/d4e5d649-1b09-4ceb-887c-12148c50c53a)
 
 If you run this cell as is, it will upload complete data for yesterday and partial data for today. You can also set a specific date using d = 'YYYY-MM-DD'.
+
+There is a rate limit, so you can only do around 10 days at a time before the PV Output API starts to reject your uploads.
+
+## Charge Needed
+
+The last cell in the notebook gets data from your inverter about your battery, generation and consumption and works out if you need to enable charging from grid:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/26c47eb7-9a74-4e16-8791-eba176618933)
+
+There are various parameters you can set in this cell to adjust how it works (that are described [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)). To start with, just run it with the default parameters and it will try to analyse your system, your battery state, your generation and consumption and advise whether you need to charge, as shown in the example above.
+
+
+## Using Solcast for forecasting
+
+If you setup a Solcast hobby account and configure your PV system ([described here]()), you can add your credentials to your notebook in the first cell. Once this is done, when you run charge_needed, it will try to get your forecast generation from Solcast.
+
+To setup Solcast, you need to do the following:
+
++ Register a hobbyist account on the [Solcast web site](https://solcast.com/free-rooftop-solar-forecasting)
++ Create and configure a solar array for each string (by default, the hobbyist account is limited to 2 arrays)
++ Under your account details, take a copy of your API key and paste this into the first cell in your notebook
++ Take a copy of the Resource Id (rid) for each array you created and paste these into the first cell
+
+The first cell should now look like this:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/12a4b6a2-94b0-4b9d-9e16-addb7b0df085)
+
+Now, when you run the last cell, you should see a 5 day forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
+
 
 
 ## Troubleshooting
 
-+ If there is a problem logging in to Fox Cloud or PV Output, check your have the correct credentials
++ If there is a problem logging in to Fox Cloud, PV Output or Solcast, check your have the correct credentials
 + If there is a python error running the scripts (such as name 'f' is not defined), restart Colaboratory from the top menu: Runtine, Restart runtime and then re-run the first cell to re-initialise the environment
