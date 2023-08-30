@@ -51,19 +51,27 @@ The first cell should now look like this:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/12a4b6a2-94b0-4b9d-9e16-addb7b0df085)
 
-Now, when you run the last cell, you should see a 5 day forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
+After changing any values, re-run the cell to update.
+
+Now, when you run the cell with charge_needed, it should add a 5 day forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364)
 
 
-
 ## Generate CSV upload data for PV Output
 
-Running the next cell will generate data in CSV format that you can upload to PV output:
+Before running, you should add your PV Output credentials to the first cell:
+
++ replace _pv_api_key_ with the API key you download from the PV Output Settings, API
++ replace _pv_system_id_ with the System Id shown under PV Output, Settings, Registered Systems
+
+Re-run the first cell to update your settings.
+
+Now, the next cell will generate data in CSV format that you can upload to PV output:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/48028f1b-af33-4e66-8ff2-9fdf8ce1c86e)
 
-Before running, you should edit the start date. The day your inverter was installed is a good place to start. The format of the date must be 'YYYY-MM-DD'. If you then run this cell, it should return data for each day from the start date.
+Edit the start date. The day your inverter was installed is a good place to start. The format of the date must be 'YYYY-MM-DD'. If you run this cell, it should return data for each day from the start date.
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f2a0decf-32e4-4afc-bea4-e8144a39f4cd)
 
