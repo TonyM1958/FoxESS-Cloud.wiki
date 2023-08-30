@@ -3,7 +3,7 @@ This page explains how you can get data from Fox ESS Cloud and upload it to PV O
 
 ## Setup Colaboratory
 
-Download the file [pvoutput.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/pvoutput.ipynb) and copy this to your Google Drive.
+Download the file [foxess.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/foxess.ipynb) and copy this to your Google Drive.
 
 Click on the file, click the 3 dots and select Open With, Google Colaboratory
 
@@ -11,18 +11,15 @@ Click on the file, click the 3 dots and select Open With, Google Colaboratory
 
 You see this screen:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8421ec43-4cb7-4389-bb6b-c4e1c75e930a)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ea50808d-53a2-4cf4-b176-18574d3a8d8f)
 
 Edit the file to add your details. Make sure you keep the quotes around each item:
 
-+ \<your username\>: the user name you use to login to the Fox ESS app
-+ \<your password\>: the password you use to login to the Fox ESS app
-+ \<your serial number\>: the serial number of the inverter you want to connect to
++ _my.fox_username_: the user name you use to login to the Fox ESS app
++ _my.fox_password_: the password you use to login to the Fox ESS app
++ _my.fox_device_sn_: the serial number of the inverter you want to connect to
 
-+ \<your api key\>: the API key you copied from PV Output
-+ \<your system id\>: the System ID you copied from your Registered Systems
-
-You don't need to setup details for Solcast just yet, so ignore the next section for now.
+You can also setup details for PV Output and Solcast, or leave these for now and come back to them later.
 
 Save your file using the Colaboratory menu: File, Save or Ctrl+S
 
