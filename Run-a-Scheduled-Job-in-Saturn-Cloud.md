@@ -29,7 +29,7 @@ Click on 'Resources' in your account and you will see the following options:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ccfaaae9-942c-4805-90d0-843a801ff8fc)
 
-Click on New Job and then click 'Start from a recipe'. Go to [this page](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/pv_update-job-recipe.json) and click 'copy raw file' (icon in the top right hand corner with 2 boxes) and then paste this (ctrl+V) in the Recipe window and click 'Create'.
+Click on New Job and then click 'Start from a recipe'. Go to [this page](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/foxess-job-recipe.json) and click 'copy raw file' (icon in the top right hand corner with 2 boxes) and then paste this (ctrl+V) in the Recipe window and click 'Create'.
 
 You should now be able to access the job in your Resource and see the overview:
 
