@@ -1,4 +1,4 @@
-This page explains how you can get data from Fox ESS Cloud and upload it to PV Output using Google Drive and Colaboratory. All you will need is a Google account with access to Google Drive.
+This page explains how you can get data from Fox ESS Cloud and process it using Google Drive and Colaboratory. All you will need is a Google account with access to Google Drive.
 
 
 ## Setup Colaboratory
