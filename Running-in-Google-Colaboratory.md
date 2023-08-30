@@ -27,7 +27,7 @@ Run the code in the first cell by clicking the 'play' button or clicking on the 
 
 ## Charge Needed
 
-The next cell in the notebook gets data from your inverter about your battery, generation and consumption and works out if you need to enable charging from grid:
+This cell in the notebook gets data from your inverter about your battery, generation and consumption and works out if you need to enable charging from grid:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/26c47eb7-9a74-4e16-8791-eba176618933)
 
@@ -44,14 +44,20 @@ To setup Solcast, you need to do the following:
 
 + Register a hobbyist account on the [Solcast web site](https://solcast.com/free-rooftop-solar-forecasting)
 + Create and configure a solar array for each string (by default, the hobbyist account is limited to 2 arrays)
-+ Under your account details, take a copy of your API key and paste this into the first cell in your notebook
-+ Take a copy of the Resource Id (rid) for each array you created and paste these into the first cell
++ Under your account details, take a copy of your API key
++ Take a copy of the Resource Id (rid) for each array you created
+
+Now edit the first cell in your notebook:
+
++ replace _my.solcast_api_key_ with your Solcast API key
++ replace _my_solcast_rid1_ with your first Solcast Resource Id
++ replace _my_solcast_rid2_ with your second Solcast Resource Id
 
 The first cell should now look like this:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/12a4b6a2-94b0-4b9d-9e16-addb7b0df085)
 
-After changing any values, re-run the cell to update.
+Re-run the first cell to update your settings.
 
 Now, when you run the cell with charge_needed, it should add a 5 day forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
 
@@ -60,14 +66,7 @@ Now, when you run the cell with charge_needed, it should add a 5 day forecast fr
 
 ## Generate CSV upload data for PV Output
 
-Before running, you should add your PV Output credentials to the first cell:
-
-+ replace _pv_api_key_ with the API key you download from the PV Output Settings, API
-+ replace _pv_system_id_ with the System Id shown under PV Output, Settings, Registered Systems
-
-Re-run the first cell to update your settings.
-
-Now, the next cell will generate data in CSV format that you can upload to PV output:
+This cell will generate data in CSV format that you can upload to PV output:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/48028f1b-af33-4e66-8ff2-9fdf8ce1c86e)
 
@@ -92,7 +91,14 @@ After you copy and upload some data, you can edit the date and run it again to g
 
 ## Upload Daily data
 
-The next cell in the notebook generates PV Ouptut data for yesterday and today and uploads it directly to PV Output. For this to work, your PV Output API credentials need to be entered into the first cell and then run.
+Before uploading data, you should add your PV Output credentials to the first cell:
+
++ replace _pv_api_key_ with the API key you download from the PV Output Settings, API
++ replace _pv_system_id_ with the System Id shown under PV Output, Settings, Registered Systems
+
+Re-run the first cell to update your settings.
+
+This cell generates PV Ouptut data for yesterday and today and uploads it directly to PV Output. For this to work, your PV Output API credentials need to be entered into the first cell and then run.
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/d4e5d649-1b09-4ceb-887c-12148c50c53a)
 
