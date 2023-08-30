@@ -28,6 +28,37 @@ Save your file using the Colaboratory menu: File, Save or Ctrl+S
 
 Run the code in the first cell by clicking the 'play' button or clicking on the cell and pressing Shift+Enter. If there are no errors, you now have a working environment that can access your Fox Cloud data. If there are errors, see the trouble shooting information below.
 
+## Charge Needed
+
+The next cell in the notebook gets data from your inverter about your battery, generation and consumption and works out if you need to enable charging from grid:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/26c47eb7-9a74-4e16-8791-eba176618933)
+
+There are various parameters you can set in this cell to adjust how it works (that are described [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)). To start with, just run it with the default parameters and it will try to analyse your system, your battery state, your generation and consumption and advise whether you need to charge, as shown in the example above.
+
+If you wish, you can update the charge time settings on your inverter: change 'update_settings=False' to 'update_settings=True' to allow this.
+
+
+## Using Solcast for forecasting
+
+If you setup a Solcast hobby account and configure your PV system ([described here]()), you can add your credentials to your notebook in the first cell. Once this is done, when you run charge_needed, it will try to get your forecast generation from Solcast.
+
+To setup Solcast, you need to do the following:
+
++ Register a hobbyist account on the [Solcast web site](https://solcast.com/free-rooftop-solar-forecasting)
++ Create and configure a solar array for each string (by default, the hobbyist account is limited to 2 arrays)
++ Under your account details, take a copy of your API key and paste this into the first cell in your notebook
++ Take a copy of the Resource Id (rid) for each array you created and paste these into the first cell
+
+The first cell should now look like this:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/12a4b6a2-94b0-4b9d-9e16-addb7b0df085)
+
+Now, when you run the last cell, you should see a 5 day forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364)
+
+
 
 ## Generate CSV upload data for PV Output
 
@@ -63,34 +94,6 @@ The next cell in the notebook generates PV Ouptut data for yesterday and today a
 If you run this cell as is, it will upload complete data for yesterday and partial data for today. You can also set a specific date using d = 'YYYY-MM-DD'.
 
 There is a rate limit, so you can only do around 10 days at a time before the PV Output API starts to reject your uploads.
-
-## Charge Needed
-
-The last cell in the notebook gets data from your inverter about your battery, generation and consumption and works out if you need to enable charging from grid:
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/26c47eb7-9a74-4e16-8791-eba176618933)
-
-There are various parameters you can set in this cell to adjust how it works (that are described [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)). To start with, just run it with the default parameters and it will try to analyse your system, your battery state, your generation and consumption and advise whether you need to charge, as shown in the example above.
-
-
-## Using Solcast for forecasting
-
-If you setup a Solcast hobby account and configure your PV system ([described here]()), you can add your credentials to your notebook in the first cell. Once this is done, when you run charge_needed, it will try to get your forecast generation from Solcast.
-
-To setup Solcast, you need to do the following:
-
-+ Register a hobbyist account on the [Solcast web site](https://solcast.com/free-rooftop-solar-forecasting)
-+ Create and configure a solar array for each string (by default, the hobbyist account is limited to 2 arrays)
-+ Under your account details, take a copy of your API key and paste this into the first cell in your notebook
-+ Take a copy of the Resource Id (rid) for each array you created and paste these into the first cell
-
-The first cell should now look like this:
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/12a4b6a2-94b0-4b9d-9e16-addb7b0df085)
-
-Now, when you run the last cell, you should see a 5 day forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364)
 
 
 ## Troubleshooting
