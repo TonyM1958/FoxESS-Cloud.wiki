@@ -90,6 +90,7 @@ The first cell should now look like this:
 
 Now, when you run the last cell, you should see a 5 day forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
 
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364)
 
 
 ## Troubleshooting
