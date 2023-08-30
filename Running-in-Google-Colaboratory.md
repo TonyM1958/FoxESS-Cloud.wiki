@@ -1,12 +1,5 @@
 This page explains how you can get data from Fox ESS Cloud and upload it to PV Output using Google Drive and Colaboratory. All you will need is a Google account with access to Google Drive.
 
-Before you upload data, you need to setup your account on [pvoutput.org](http://pvoutput.org) and configure your PV system. This is described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/PV-Output).
-
-As you will be loading data that is split by time of use (TOU), you should go to your PV Output Settings, select your System, Edit, Additional Settings and configure your Energy Tariff by setting your Debit Rates, Credit Rates and Time Periods before you upload data:
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/83069f27-2ef3-4478-b539-a67920d99cc3)
-
-
 
 ## Setup Colaboratory
 
@@ -48,11 +41,21 @@ Before running, you should edit the start date. The day your inverter was instal
 
 By default, the limit in the file is 10 days. If you want to get more data, change the line that says limit = 10 to a higher value. If you set limit = None, it will produce data for a month. You can alter the start_date, limit or span and run the cell to get data for up to 200 days if you wish - although this will take some time.
 
-The CSV results can be copied (select the lines you want from the cell output and press ctrl+C) and pasted into the [PV Output CSV Upload tool](https://pvoutput.org/load.jsp) text window (click in the window and press ctrl+V). You must use these settings to match the data format:
+Before you upload data, you need to setup your account on [pvoutput.org](http://pvoutput.org) and configure your PV system. This is described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/PV-Output).
+
+As you will be loading data that is split by time of use (TOU), you should go to your PV Output Settings, select your System, Edit, Additional Settings and configure your Energy Tariff by setting your Debit Rates, Credit Rates and Time Periods before you upload data:
+
+The CSV results can then be copied (select the lines you want from the cell output and press ctrl+C) and pasted into the [PV Output CSV Upload tool](https://pvoutput.org/load.jsp) text window (click in the window and press ctrl+V). You must use these settings to match the data format:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/21459cdc-a943-4e9d-a204-7efd45a422d8)
 
 After you copy and upload some data, you can edit the date and run it again to generate more data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes. You can generate and upload up to 200 days at a time by changing or removing the parameters.
+
+
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/83069f27-2ef3-4478-b539-a67920d99cc3)
+
+
 
 ## Upload Daily data
 
