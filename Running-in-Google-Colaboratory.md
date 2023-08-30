@@ -13,11 +13,11 @@ You see this screen:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ea50808d-53a2-4cf4-b176-18574d3a8d8f)
 
-Edit the file to add your details. Make sure you keep the quotes around each item:
+Edit the file to add your details. Make sure you keep the double quotes around each item or you will get a syntax error:
 
-+ _my.fox_username_: the user name you use to login to the Fox ESS app
-+ _my.fox_password_: the password you use to login to the Fox ESS app
-+ _my.fox_device_sn_: the serial number of the inverter you want to connect to
++ replace _my.fox_username_ with the user name you use to login to the Fox ESS app
++ replace _my.fox_password_ with the password you use to login to the Fox ESS app
++ replace _my.fox_device_sn_ with the serial number of the inverter you want to connect to
 
 You can also setup details for PV Output and Solcast, or leave these for now and come back to them later.
 
