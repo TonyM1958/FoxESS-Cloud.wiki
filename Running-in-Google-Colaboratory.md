@@ -33,7 +33,7 @@ This cell in the notebook gets data from your inverter about your battery, gener
 
 There are various parameters you can set in this cell to adjust how it works (that are described [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)). To start with, just run it with the default parameters and it will try to analyse your system, your battery state, your generation and consumption and advise whether you need to charge, as shown in the example above.
 
-If you wish, you can update the charge time settings on your inverter: change 'update_settings=False' to 'update_settings=True' to allow this.
+If you wish, you can update the charge time settings on your inverter: change 'update_settings=0' to 'update_settings=1' to allow this.
 
 
 ## Using Solcast for forecasting
