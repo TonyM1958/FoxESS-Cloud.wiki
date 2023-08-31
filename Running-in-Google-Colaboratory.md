@@ -63,6 +63,8 @@ Now, when you run the cell with charge_needed, it should add a 5 day forecast fr
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364)
 
+If you use Solcast, it is advisable to update your notebook so charge_needed only runs later in the day. To do this, change run_after=0 to run_after=21, for example. This will stop it getting your forecast until after 9pm.
+
 
 ## Generate CSV upload data for PV Output
 
