@@ -29,7 +29,7 @@ Run the code in the first cell by clicking the 'play' button or clicking on the 
 
 This cell in the notebook gets data from your inverter about your battery, generation and consumption and works out if you need to enable charging from grid:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/26c47eb7-9a74-4e16-8791-eba176618933)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/2bcaa4f8-b3ff-4313-b8f2-c98bf16a375b)
 
 There are various parameters you can set in this cell to adjust how it works (that are described [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)). To start with, just run it with the default parameters and it will try to analyse your system, your battery state, your generation and consumption and advise whether you need to charge, as shown in the example above.
 
