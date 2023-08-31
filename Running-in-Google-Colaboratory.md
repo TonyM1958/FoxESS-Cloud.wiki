@@ -68,7 +68,7 @@ Now, when you run the cell with charge_needed, it should add a 5 day forecast fr
 
 This cell will generate data in CSV format that you can upload to PV output:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/48028f1b-af33-4e66-8ff2-9fdf8ce1c86e)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c93140be-42cb-4516-ac66-634d11db5892)
 
 Edit the start date. The day your inverter was installed is a good place to start. The format of the date must be 'YYYY-MM-DD'. If you run this cell, it should return data for each day from the start date.
 
@@ -84,7 +84,7 @@ As you will be loading data that is split by time of use (TOU), you should go to
 
 The CSV results can then be copied (select the lines you want from the cell output and press ctrl+C) and pasted into the [PV Output CSV Upload tool](https://pvoutput.org/load.jsp) text window (click in the window and press ctrl+V). You must use these settings to match the data format:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/21459cdc-a943-4e9d-a204-7efd45a422d8)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/79ac735c-ca9e-4633-81e4-ddfdc8c274a7)
 
 After you copy and upload some data, you can edit the date and run it again to generate more data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes. You can generate and upload up to 200 days at a time by changing or removing the parameters.
 
@@ -100,7 +100,7 @@ Re-run the first cell to update your settings.
 
 This cell generates PV Ouptut data for yesterday and today and uploads it directly to PV Output. For this to work, your PV Output API credentials need to be entered into the first cell and then run.
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/d4e5d649-1b09-4ceb-887c-12148c50c53a)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/2a8e8f61-4353-4180-adf7-b592dfc25488)
 
 If you run this cell as is, it will upload complete data for yesterday and partial data for today. You can also set a specific date using d = 'YYYY-MM-DD'.
 
