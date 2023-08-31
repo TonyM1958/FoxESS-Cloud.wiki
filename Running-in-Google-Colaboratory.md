@@ -78,10 +78,6 @@ By default, the limit in the file is 10 days. If you want to get more data, chan
 
 Before you upload data, you need to setup your account on [pvoutput.org](http://pvoutput.org) and configure your PV system. This is described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/PV-Output).
 
-If you are uploading data that is split by time of use (TOU), you should go to your PV Output Settings, select your System, Edit, Additional Settings and configure your Energy Tariff by setting your Debit Rates, Credit Rates and Time Periods before you upload data:
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/83069f27-2ef3-4478-b539-a67920d99cc3)
-
 Before uploading data, go to the [PV Output CSV Upload tool](https://pvoutput.org/load.jsp) and enter these settings to match the CSVdata format:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e4fa3624-789c-4cb6-9a87-384c1a3397ec)
@@ -89,7 +85,6 @@ Before uploading data, go to the [PV Output CSV Upload tool](https://pvoutput.or
 Once the format is setup, CSV data can be copied out of Colaboratory (select the lines you want from the cell output and press ctrl+C) and pasted into the CSV Upload tool text window (click in the window and press ctrl+V). Press Load to process the data.
 
 You can generate and upload up to 200 days at a time by changing or removing the parameters. After you copy and upload some data, you can edit the date and run it again to generate more CSV data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes.
-
 
 ## Upload Daily data
 
@@ -108,6 +103,13 @@ If you run this cell as is, it will upload complete data for yesterday and parti
 
 There is a rate limit, so you can only do around 10 days at a time before the PV Output API starts to reject your uploads.
 
+## Time of Use
+
+If you want to upload data that is split by time of use (TOU), you should go to your PV Output Settings, select your System, Edit, Additional Settings and configure your Energy Tariff by setting your Debit Rates, Credit Rates and Time Periods before you upload data:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/83069f27-2ef3-4478-b539-a67920d99cc3)
+
+After doing this, add the parameter tou=1 to the get_pvoutput() and set_pvoutput() to generate data with TOU for Octopus Flux. You can setup other tariff settings if you wish, as described in the [README](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/README.md#time-of-use)
 
 ## Troubleshooting
 
