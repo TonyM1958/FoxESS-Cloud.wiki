@@ -5,7 +5,7 @@ This page explains how you can get data from Fox ESS Cloud and process it using 
 
 Open the github page for the file [foxess.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/foxess.ipynb), download the file (click the button shown below) and then copy this file from your Downloads to your Google Drive. Press \<back\> to return here.
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/3fbcfc5a-cee3-4fed-a621-a80a444bb854)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/36585af7-0a96-414b-b9ca-b577f9a1c93d)
 
 Click on the file, click the 3 dots and select Open With, Google Colaboratory
 
