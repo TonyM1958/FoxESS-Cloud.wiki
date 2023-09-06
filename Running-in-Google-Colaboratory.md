@@ -15,7 +15,7 @@ Right click on the file in Google Drive or click the 3 dots shown on the left an
 
 You see this screen:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ea50808d-53a2-4cf4-b176-18574d3a8d8f)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/9ca8c49b-0b65-4b5e-920d-dc302df3b1f6)
 
 Edit the file to add your details. Make sure you keep the double quotes around each item or you will get a syntax error:
 
@@ -88,25 +88,22 @@ To setup Solcast, you need to do the following:
 + Register a hobbyist account on the [Solcast web site](https://solcast.com/free-rooftop-solar-forecasting)
 + Create and configure a solar array for each string (by default, the hobbyist account is limited to 2 arrays)
 + Under your account details, take a copy of your API key
-+ Take a copy of the Resource Id (rid) for each array you created
 
 Now edit the first cell in your notebook:
 
 + replace _my.solcast_api_key_ with your Solcast API key
-+ replace _my_solcast_rid1_ with your first Solcast Resource Id
-+ replace _my_solcast_rid2_ with your second Solcast Resource Id
 
 The first cell should now look like this:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/12a4b6a2-94b0-4b9d-9e16-addb7b0df085)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/db89d103-0c3e-4696-9322-698aee943605)
 
 Re-run the first cell to update your settings.
 
-Now, when you run the cell with charge_needed, it should add a 5 day forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
+Now, when you run the cell with charge_needed after 9pm, it should add a 5 day forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364)
 
-If you use Solcast, it is advisable to update the cell in your notebook so charge_needed only runs later in the day. To do this, change run_after=0 to run_after=21, for example. This will stop it from getting your forecast and checking your battery before 9pm.
+charge_needed only gets your forecast after 9pm so you don't run out of API calls if you run it at other times in the day. When run earlier, it forecasts your generation using your history for the last 7 days.
 
 
 ## Time of Use
