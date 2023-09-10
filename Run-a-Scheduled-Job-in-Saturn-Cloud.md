@@ -8,18 +8,18 @@ Go to [SaturnCloud](https://saturncloud.io/) and register for a free Saturn Clou
 
 ## Add your secrets
 
-You can store personal information using the Secrets store in your account. This information is not shared with anyone else but can be made available when you run a scheduled job so it do things like login to the Fox ESS Cloud account to retrieve data or update inverter settings.
+You can store personal information using the Secrets store in your account. This information is not shared with anyone else but can be made available when you run a scheduled job so it can do things like login to the Fox ESS Cloud account to retrieve data or update inverter settings.
 
 Each secret has an upper case name and a parameter value must be enclosed in double quotes. You add Secrets by clicking on 'Secrets' in your account menu bar and then clicking 'New', entering the name and value and then clicking 'Add'. Add the following secrets:
 
-+ **FOX_USERNAME** - the name you use to login to your Fox ESS account. The value must be in double quotes e.g. "<your username>"
-+ **FOX_PASSWORD** - the password you use to login to your Fox ESS account e.g. "<your password>"
-+ **FOX_DEVICE_SN** - the serial number of your inverter e.g. "<your serial number>"
-+ **PV_API_KEY** - the API key created to allow data to be uploaded to your account in pvoutput.org e.g. "<your api key>"
-+ **PV_SYSTEM_ID** - the System ID for your PV output data e.g. "<your system id>"
++ **FOX_USERNAME** - the name you use to login to your Fox ESS account. The value must be in double quotes e.g. "\<your username\>"
++ **FOX_PASSWORD** - the password you use to login to your Fox ESS account e.g. "\<your password\>"
++ **FOX_DEVICE_SN** - the serial number of your inverter e.g. "\<your serial number\>"
++ **PV_API_KEY** - the API key created to allow data to be uploaded to your account in pvoutput.org e.g. "\<your api key\>"
++ **PV_SYSTEM_ID** - the System ID for your PV output data e.g. "\<your system id\>"
 
 These are optional:
-+ **SOLCAST_API_KEY** - the API key to access forecast data from the solcast.com account e.g. "<your api key>"
++ **SOLCAST_API_KEY** - the API key to access forecast data from the solcast.com account e.g. "\<your api key\>"
 
 When you have finished, your Secrets should look like this:
 
@@ -78,8 +78,11 @@ You can alter the settings here to change how charge_needed() works.
 
 # Troubleshooting
 
+## Syntax Error
+This happens if a parameter or secret is not configured correctly. Please ensure all of the values you entered for your Secrets are contained in double quotes.
+
 ### Time-out error accessing Fox ESS cloud
-This happens becasue, by default, access to the internet for free accounts is blocked. This can be unblocked by contacting support@saturncloud.io and asking them to unblock the following URLs:
+This happens becasue access to the internet for jobs running under free accounts is blocked. Email support@saturncloud.io and ask them to unblock the following URLs:
 
 ```
 https://www.foxesscloud.com/*
