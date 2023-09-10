@@ -75,6 +75,10 @@ You can alter the settings here to change how charge_needed() works.
 + force_charge: setting this parameter to 1 will enable charge from grid or force charge across all of your tariff charging time window. This ensures your battery does not discharge during your cheap rate period if, for example, you are charging an EV at the same time. If set to 0, your house will be supplied from the battery once charging is complete
 + charge_power: this setting tells charge_needed about any charging limits you may have set. By default, charge_needed will work out how long to enable charging based on the charge power of your inverter model e.g. H1-6.0-E has a charge_power of 6.0kW. If you specifically limit charging (by reducing the Max Charge Current setting on the inverter) you will need to set charge_power appropriately to allow the correct time for charging. For example, if you have limited charge current to 13A and your battery voltage is 308v, the max charge power would be 4kW.
 
+After you have made changes, click the 'Save' button at the bottom of the page.
+
+You can test your changes by going to Overview and clicking 'Start'.
+
 
 # Troubleshooting
 
