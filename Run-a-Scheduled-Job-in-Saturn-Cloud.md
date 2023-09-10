@@ -53,4 +53,14 @@ The job is scheduled to run at 8am, 1pm, 6pm and 11pm at 5 minutes past the hour
 + download your partial generation data for today and uploads this to PV Output
 + when run after 10pm, it will check your battery condition and your consumption and work out if you need to enable charge from grid for tomorrow. It will then update your inverter settings appropriately
 
+## Troubleshooting
 
+### Time-out error accessing Fox ESS cloud
+This happens becasue, by default, access to the internet for free accounts is blocked. This can be unblocked by contacting support@saturncloud.io and asking them to unblock the following URLs:
+
+```
+https://www.foxesscloud.com/*
+https://pvoutput.org/*
+https://api.solcast.com.au/*
+https://api.octopus.energy//*
+```
