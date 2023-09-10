@@ -18,6 +18,9 @@ Each secret has an upper case name and a parameter value must be enclosed in dou
 + **PV_API_KEY** - the API key created to allow data to be uploaded to your account in pvoutput.org e.g. "<your api key>"
 + **PV_SYSTEM_ID** - the System ID for your PV output data e.g. "<your system id>"
 
+These are optional:
++ **SOLCAST_API_KEY** - the API key to access forecast data from the solcast.com account e.g. "<your api key>"
+
 When you have finished, your Secrets should look like this:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/579276b8-642d-44ae-b6fb-313cb3ceb97e)
@@ -41,19 +44,39 @@ Move the slider by 'Schedule' to On and click 'Start'. After a few minutes, the 
 
 You can click on 'Logs' and expand the main entry to see what happened:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f7fbe926-3aa6-413f-9a2e-c8dfec975451)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/0c7a5d97-5fe9-425e-9e0b-5d36eca29be6)
 
 If there is a fault, check your username and password are setup correctly in your Secrets.
 
 ## What does the job do?
 
-The job is scheduled to run at 8am, 1pm, 6pm and 11pm at 5 minutes past the hour (note that times in Saturn Cloud are GMT, so the run times will be 1 hour later during BST). When the job runs, it will:
+The job is scheduled to run at 7am, 12 noon, 5pm and 9pm at 5 minutes past the hour (note that times in Saturn Cloud are GMT, so the run times will be 1 hour later during BST). When the job runs, it will:
 
-+ download your complete generation data for yesterday and uploads this to PV Ouptut
++ download your complete generation data for yesterday and upload this to PV Ouptut
 + download your partial generation data for today and uploads this to PV Output
-+ when run after 10pm, it will check your battery condition and your consumption and work out if you need to enable charge from grid for tomorrow. It will then update your inverter settings appropriately
++ it will check your battery charge and your consumption and work out if you need to enable charge from grid for tomorrow. You can alter the settings via CHARGE_PARAMS (see below)
 
-## Troubleshooting
+## Setting Charge Parameters
+
+If you go to Resources and click on the job foxess, there is an 'Edit' button in the top right hand corner. Click this and you will see Overview, Schedule and Environment settings for your job. Under Environment, there is a section Environment Variables:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/75964e26-3abc-497f-a799-c74eb6e3f59f)
+
+You can alter the settings here to change how charge_needed() works.
+
+**TARIFF** configures the time windows where you get access to cheap rate energy for battery charging. You can use the following values:
++ octopus_flux: charging from 02:00 to 05:00
++ intelligent_octopus: charging from 23.30 to 05.30
++ octopus_cosy: charging from 04:00 to 07:00
++ octopus_go: charging from 00:30 to 04:30.
+
+**CHARGE_PARAMS** configures charge_needed:
++ update_settings: setting this to 1 will allow charge_needed to change the charge settings of your inverter. No changes will be made if this parameter is set to 0
++ force_charge: setting this parameter to 1 will enable charge from grid or force charge across all of your tariff charging time window. This ensures your battery does not discharge during your cheap rate period if, for example, you are charging an EV at the same time. If set to 0, your house will be supplied from the battery once charging is complete
++ charge_power: this setting tells charge_needed about any charging limits you may have set. By default, charge_needed will work out how long to enable charging based on the charge power of your inverter model e.g. H1-6.0-E has a charge_power of 6.0kW. If you specifically limit charging (by reducing the Max Charge Current setting on the inverter) you will need to set charge_power appropriately to allow the correct time for charging. For example, if you have limited charge current to 13A and your battery voltage is 308v, the max charge power would be 4kW.
+
+
+# Troubleshooting
 
 ### Time-out error accessing Fox ESS cloud
 This happens becasue, by default, access to the internet for free accounts is blocked. This can be unblocked by contacting support@saturncloud.io and asking them to unblock the following URLs:
