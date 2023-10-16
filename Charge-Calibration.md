@@ -53,7 +53,7 @@ The setting for charge_needed is 'volt_swing' and the default value is 3.0.
 ## Grid Charge Loss
 When charging, the inverter takes in AC power and produces DC power for battery charging. The AC power input is called Grid Consumption Power (RPower in HA) and the DC power output to the battery is Charge Power (Battery Discharge Power in HA). You can check the values for these when the battery is charging from the grid. They vary slightly as the battery charges so I generally choose the mid point:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f267e78a-3ba1-40eb-839c-72f3302d6bbb)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/efe9ddd4-aeb8-4556-b901-55ddfaa162ff)
 
 In this case, RPower is -5.33kW and Battery Discharge Power is -5.16kW. The discharge loss is the ratio Battery Discharge Power / RPower = 0.97
 
