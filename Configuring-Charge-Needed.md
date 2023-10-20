@@ -17,8 +17,11 @@ The default value for this is the max charge current from the data sheet for you
 
 If you reduce the Max Charge Current setting on the inverter, use 'charge_current' to tell charge_needed() what you have set so it can work out the correct time to allow for charging.
 
+## Battery Voltage / Battery Count
+The overall battery voltage is the total of each of the batteries connected in series. Charge_needed uses the settings 'bat_volt' as the nominal voltage of each battery. The default value is 53. This is used to work out the number of batteries, by dividing the overall battery voltage by the nominal voltage and rounding the result to a whole number.
+
 ## Battery Resistance
-The battery can be modelled as an ideal battery cell (with an open circuit voltage or OCV) and an internal resistance.
+The batteries can be modelled as an ideal battery cell (with an open circuit voltage or OCV) and an internal resistance.
 
 Here's how you can work out the internal resistance using the Battery Voltage (InvBatVolt) and Battery Current (InvBatCurrent). Find the time when the battery started charging from the grid:
 
@@ -26,9 +29,9 @@ Here's how you can work out the internal resistance using the Battery Voltage (I
 
 The battery current changes from 08.A to -16A, so the current change is 16.8A. The voltage changes from 313.3V to 321.2V due to the change in current, giving a voltage change of 7.9V. As no charge has been added to the battery, this change represents the change in terminal voltage due to the internal resistance. The battery internal resistance is dV/dI (change in voltage / change in resistance).
 
-In this example, the effective internal resistance of the battery is 7.9 / 16.8  = 0.47 ohms.
+In this example, the internal resistance of the batteries is 7.9 / 16.8  = 0.47 ohms and there are 6 batteries in series, so the average battery resistance is 0.078 ohms.
 
-The setting for charge_needed is 'bat_resistance' and the default value is 0.47.
+The setting for charge_needed is 'bat_resistance' and the default value is 0.075. This is multiplied by the battery count to give the overall internal resistance of the batteries.
 
 ## Open Circuit Voltage (OCV)
 Open circuit voltage is the voltage produced by the battery before the internal resistance. Using the internal resistance, you can work out the open circuit voltage. Using the examples above:
