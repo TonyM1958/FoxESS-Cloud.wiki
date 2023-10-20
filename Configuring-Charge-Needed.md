@@ -18,7 +18,7 @@ The default value for this is the max charge current from the data sheet for you
 If you reduce the Max Charge Current setting on the inverter, use 'charge_current' to tell charge_needed() what you have set so it can work out the correct time to allow for charging.
 
 ## Battery Voltage / Battery Count
-The overall battery voltage is the total of each of the batteries connected in series. Charge_needed uses the settings 'bat_volt' as the nominal voltage of each battery. The default value is 53. This is used to work out the number of batteries, by dividing the overall battery voltage by the nominal voltage and rounding the result to a whole number.
+The overall battery voltage is the sum of voltage of each battery (connected in series). Charge_needed uses the settings 'bat_volt' as the nominal voltage of a battery. The default value is 53. This number is used to work out how many batteries there are, by dividing the overall battery voltage by the nominal voltage and rounding the result to a whole number.
 
 ## Battery Resistance
 The batteries can be modelled as an ideal battery cell (with an open circuit voltage or OCV) and an internal resistance.
@@ -29,9 +29,9 @@ Here's how you can work out the internal resistance using the Battery Voltage (I
 
 The battery current changes from 08.A to -16A, so the current change is 16.8A. The voltage changes from 313.3V to 321.2V due to the change in current, giving a voltage change of 7.9V. As no charge has been added to the battery, this change represents the change in terminal voltage due to the internal resistance. The battery internal resistance is dV/dI (change in voltage / change in resistance).
 
-In this example, the internal resistance of the batteries is 7.9 / 16.8  = 0.47 ohms and there are 6 batteries in series, so the average battery resistance is 0.078 ohms.
+In this example, the internal resistance of all of the batteries is 7.9 / 16.8  = 0.47 ohms. There are 6 batteries in series, so the average resistance of each battery is 0.078 ohms.
 
-The setting for charge_needed is 'bat_resistance' and the default value is 0.075. This is multiplied by the battery count to give the overall internal resistance of the batteries.
+The setting for charge_needed() is 'bat_resistance' and the default value is 0.075. This is multiplied by the battery count to give the overall internal resistance of the batteries.
 
 ## Open Circuit Voltage (OCV)
 Open circuit voltage is the voltage produced by the battery before the internal resistance. Using the internal resistance, you can work out the open circuit voltage. Using the examples above:
@@ -51,14 +51,28 @@ For example: recorded voltage at 100% SoC (after balancing) is 321.1V with no cu
 
 Volt swing is (OCVh - OCVl) * 200 / (OCVh + OCVl) = (321.1 - 311.6) * 200 / (321.1 + 311.6) = 3.0
 
-The setting for charge_needed is 'volt_swing' and the default value is 3.0.
+The setting for charge_needed() is 'volt_swing' and the default value is 3.0.
 
-## Grid Charge Loss
+## Grid Loss
 When charging, the inverter takes in AC power and produces DC power for battery charging. The AC power input is called Grid Consumption Power (RPower in HA) and the DC power output to the battery is Charge Power (Battery Discharge Power in HA). You can check the values for these when the battery is charging from the grid. They vary slightly as the battery charges so I generally choose the mid point:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/efe9ddd4-aeb8-4556-b901-55ddfaa162ff)
 
 In this case, RPower is -5.33kW and Battery Discharge Power is -5.16kW. The discharge loss is the ratio Battery Discharge Power / RPower = 0.97
 
-The setting for charge_needed is 'grid_charge_loss' and the default value is 0.97.
+The setting for charge_needed() is 'grid_loss' and the default value is 0.97.
 
+## PV Loss
+When charging from solar, the inverter takes DC power from the solar panels and converts this to a DC voltage suitable for charging the batteries.
+
+The setting for charge_needed() is 'pv_loss' and the default value is 0.95.
+
+## Discharge Loss
+When discharging the batteries, the inverter takes DC power from the batteries and converts this to AC.
+
+The setting for charge_needed() is 'discharge_loss' and the default value is 0.97.
+
+## Inverter and BMS Power
+Both the inverter and BMS consume power for their operation. This is most evident when the inverter is set to 'force-charge' and it is not producing any power, where the operating power is drawn from the battery. BMS power is also consumed from the batteries when charging and discharging.
+
+The settings for charge_needed() are 'inverter_power' and 'bms_power' respectively. The values are in watts (W) and the defaults are 120W and 50W.
