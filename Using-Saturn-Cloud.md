@@ -36,7 +36,18 @@ Click on New Job and then click 'Start from a recipe'. Go to [this page](https:/
 
 You should now be able to access the job in your Resource and see the overview:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fda54828-bf86-46ba-8040-d08018456613)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/eec199c0-467c-427c-85c8-4b7fa34044e6)
+
+Click 'Edit' and review the section 'Environment Variables':
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/353f96dd-6d83-44dc-af83-8223244d2522)
+
+You can edit any of these variables to configure the job for your system:
++ PV1 / PV2 are solar array settings for forecast.solar. These settings are explained [here](). You can update these settings or remove these variables if you don't want to use forecast.solar
++ TARIFF_PARAMS are the parameters for set_tariff(). These parameters are explained [here]()
++ CHARGE_PARAMS are the parameters for charge_needed(). These parameters are explained [here]()
+
+If you have updated your environment variables, click 'Save' to save your changes and return to the Overview page.
 
 Move the slider by 'Schedule' to On and click 'Start'. After a few minutes, the job should complete and look like this:
 
