@@ -56,21 +56,22 @@ You can alter the settings here to configure your tariff and charging.
 
 **PV1 / PV2** configures your solar arrays for forecast.solar. The settings are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#forecastsolar). If you don't want to use forecast.solar, you can remove these variables.
 
-**TARIFF_PARAMS** configures the time when you get access to cheap rate energy for battery charging. The settings are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#tariffs).
-
-The first parameter is your tariff. You can use the following values:
+**TARIFF_PARAMS** configures the time when you get access to cheap rate energy for battery charging. The first parameter is your tariff. You can use the following values:
 + 'flux': Octopus Flux, charging from 02:00 to 05:00
 + 'agile': Agile Octopus, charging between 23:00 and 08:00 based on the lowest average price available
 + 'cosy': Octopus Cosy, charging from 04:00 to 07:00 and 13:00 to 16:00
 + 'go': Octopus Go, charging from 00:30 to 04:30.
-+ 'driver': BG Electric Driver, charging from 00:00 to 07:00
++ 'intelligent': Intelligent Octopus, charging from 23:30 to 05:30.
++ 'driver': British Gas Electric Driver, charging from 00:00 to 07:00
 
 If you are using Agile Octopus, you may also need to configure region and duration (details [here](https://github.com/TonyM1958/FoxESS-Cloud#tariffs)).
 
-**CHARGE_PARAMS** configures charging. The settings are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed). Things you may want to change include:
+**CHARGE_PARAMS** configures charging. The settings are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed).
+
+Settings you may want to change:
 + update_settings: setting this to 1 will allow charge_needed to change the charge settings of your inverter. No changes will be made if this parameter is set to 0
-+ force_charge: setting this parameter to 1 will enable charge from grid or force charge across all of your tariff charging time window. This ensures your battery does not discharge during your cheap rate period if, for example, you are charging an EV at the same time. If set to 0, your house will be supplied from the battery once charging is complete
 + charge_current: this setting tells charge_needed about any charging limits you may have set. By default, charge_needed will work out how long to enable charging based on the charge power of your inverter model e.g. H1-6.0-E has a charge_current of 35A. If you specifically limit charging (by reducing the Max Charge Current setting on the inverter) you will need to set charge_current to allow the correct time for charging. For example, if you have limited charge current to 16A, charge_current=16
++ force_charge: setting this parameter to 1 will enable charge from grid or force charge across all of your tariff charging time window. This ensures your battery does not discharge during your cheap rate period if, for example, you are charging an EV at the same time. If set to 0, your house will be supplied from the battery once charging is complete
 
 After you have made changes, click the 'Save' button at the bottom of the page.
 
