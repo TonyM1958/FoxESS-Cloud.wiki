@@ -25,7 +25,6 @@ When you have finished, your Secrets should look like this:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/579276b8-642d-44ae-b6fb-313cb3ceb97e)
 
-
 ## Create a New Job
 
 Click on 'Resources' in your account and you will see the following options:
@@ -47,23 +46,28 @@ The job is scheduled to run at 11am, 12 noon, 10pm and 11pm at 1 minute past the
 + download your complete generation data for yesterday and upload this to PV Ouptut
 + download your partial generation data for today and uploads this to PV Output
 
-## Setting Charge Parameters
+## Configuring the job
 
 If you go to Resources and click on the job foxess, there is an 'Edit' button in the top right hand corner. Click this and you will see Overview, Schedule and Environment settings for your job. Under Environment, there is a section Environment Variables:
 
-Click 'Edit' and review the section 'Environment Variables':
-
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/353f96dd-6d83-44dc-af83-8223244d2522)
 
-You can alter the settings here to change your tariff and configure how charge_needed() works.
+You can alter the settings here to configure your tariff and charging.
 
-**TARIFF_PARAMS** configures the time windows where you get access to cheap rate energy for battery charging. You can use the following values:
-+ 'flux': charging from 02:00 to 05:00
-+ 'agile': charging between 23:00 and 08:00 based on the lowest average price available
-+ 'cosy': charging from 04:00 to 07:00 and 13:00 to 16:00
-+ 'go': charging from 00:30 to 04:30.
+**PV1 / PV2** configures your solar arrays for forecast.solar. The settings are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#forecastsolar). If you don't want to use forecast.solar, you can remove these variables.
 
-**CHARGE_PARAMS** configures charge_needed:
+**TARIFF_PARAMS** configures the time when you get access to cheap rate energy for battery charging. The settings are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#tariffs).
+
+The first parameter is your tariff. You can use the following values:
++ 'flux': Octopus Flux, charging from 02:00 to 05:00
++ 'agile': Agile Octopus, charging between 23:00 and 08:00 based on the lowest average price available
++ 'cosy': Octopus Cosy, charging from 04:00 to 07:00 and 13:00 to 16:00
++ 'go': Octopus Go, charging from 00:30 to 04:30.
++ 'driver': BG Electric Driver, charging from 00:00 to 07:00
+
+If you are using Agile Octopus, you may also need to configure region and duration (details [here](https://github.com/TonyM1958/FoxESS-Cloud#tariffs)).
+
+**CHARGE_PARAMS** configures charging. The settings are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed). Things you may want to change include:
 + update_settings: setting this to 1 will allow charge_needed to change the charge settings of your inverter. No changes will be made if this parameter is set to 0
 + force_charge: setting this parameter to 1 will enable charge from grid or force charge across all of your tariff charging time window. This ensures your battery does not discharge during your cheap rate period if, for example, you are charging an EV at the same time. If set to 0, your house will be supplied from the battery once charging is complete
 + charge_current: this setting tells charge_needed about any charging limits you may have set. By default, charge_needed will work out how long to enable charging based on the charge power of your inverter model e.g. H1-6.0-E has a charge_current of 35A. If you specifically limit charging (by reducing the Max Charge Current setting on the inverter) you will need to set charge_current to allow the correct time for charging. For example, if you have limited charge current to 16A, charge_current=16
