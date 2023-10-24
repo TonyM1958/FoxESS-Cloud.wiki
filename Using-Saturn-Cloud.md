@@ -51,21 +51,22 @@ If you have updated your environment variables, click 'Save' to save your change
 
 Move the slider by 'Schedule' to On and click 'Start'. After a few minutes, the job should complete and look like this:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/b1274745-cb56-4044-9f00-462ddf7db0d6)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e3bde09a-7e8b-42bc-b7fb-4b0c6899c392)
 
-You can click on 'Logs' and expand the main entry to see what happened:
+Click on 'Logs' and expand the main entry to see what happened:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/0c7a5d97-5fe9-425e-9e0b-5d36eca29be6)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8b80fb40-21e3-42e9-94de-3dec08c65f72)
 
-If there is a fault, check your username and password are setup correctly in your Secrets.
+If there is an error, check your Secrets have been entered correctly (username and password) and also any changes to your Environment Variables.
 
 ## What does the job do?
 
-The job is scheduled to run at 7am, 12 noon, 5pm and 9pm at 5 minutes past the hour (note that times in Saturn Cloud are GMT, so the run times will be 1 hour later during BST). When the job runs, it will:
+The job is scheduled to run at 11am, 12 noon, 10pm and 11pm at 1 minute past the hour (note that times in Saturn Cloud are GMT, so the run times will be 1 hour later during BST). When the job runs, it will:
 
++ configure your tariff, including working out the best charge times if you are using Agile
++ check your battery charge, forecast generation and consumption and work out if you need to charge from grid
 + download your complete generation data for yesterday and upload this to PV Ouptut
 + download your partial generation data for today and uploads this to PV Output
-+ it will check your battery charge and your consumption and work out if you need to enable charge from grid for tomorrow. You can alter the settings via CHARGE_PARAMS (see below)
 
 ## Setting Charge Parameters
 
@@ -75,16 +76,16 @@ If you go to Resources and click on the job foxess, there is an 'Edit' button in
 
 You can alter the settings here to change how charge_needed() works.
 
-**TARIFF** configures the time windows where you get access to cheap rate energy for battery charging. You can use the following values:
-+ octopus_flux: charging from 02:00 to 05:00
-+ intelligent_octopus: charging from 23.30 to 05.30
-+ octopus_cosy: charging from 04:00 to 07:00
-+ octopus_go: charging from 00:30 to 04:30.
+**TARIFF_PARAMS** configures the time windows where you get access to cheap rate energy for battery charging. You can use the following values:
++ 'flux': charging from 02:00 to 05:00
++ 'agile': charging between 23:00 and 08:00 based on the lowest average price available
++ 'cosy': charging from 04:00 to 07:00 and 13:00 to 16:00
++ 'go': charging from 00:30 to 04:30.
 
 **CHARGE_PARAMS** configures charge_needed:
 + update_settings: setting this to 1 will allow charge_needed to change the charge settings of your inverter. No changes will be made if this parameter is set to 0
 + force_charge: setting this parameter to 1 will enable charge from grid or force charge across all of your tariff charging time window. This ensures your battery does not discharge during your cheap rate period if, for example, you are charging an EV at the same time. If set to 0, your house will be supplied from the battery once charging is complete
-+ charge_power: this setting tells charge_needed about any charging limits you may have set. By default, charge_needed will work out how long to enable charging based on the charge power of your inverter model e.g. H1-6.0-E has a charge_power of 6.0kW. If you specifically limit charging (by reducing the Max Charge Current setting on the inverter) you will need to set charge_power appropriately to allow the correct time for charging. For example, if you have limited charge current to 13A and your battery voltage is 308v, the max charge power would be 4kW.
++ charge_current: this setting tells charge_needed about any charging limits you may have set. By default, charge_needed will work out how long to enable charging based on the charge power of your inverter model e.g. H1-6.0-E has a charge_current of 35A. If you specifically limit charging (by reducing the Max Charge Current setting on the inverter) you will need to set charge_current to allow the correct time for charging. For example, if you have limited charge current to 16A, charge_current=16
 
 After you have made changes, click the 'Save' button at the bottom of the page.
 
