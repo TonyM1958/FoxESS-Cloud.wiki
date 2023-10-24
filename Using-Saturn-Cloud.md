@@ -46,7 +46,7 @@ The job is scheduled to run at 11am, 12 noon, 10pm and 11pm at 1 minute past the
 + download your complete generation data for yesterday and upload this to PV Ouptut
 + download your partial generation data for today and uploads this to PV Output
 
-## Configuring the job
+## Configure the job
 
 If you go to Resources and click on the job foxess, there is an 'Edit' button in the top right hand corner. Click this and you will see Overview, Schedule and Environment settings for your job. Under Environment, there is a section Environment Variables:
 
@@ -74,7 +74,7 @@ If you are using Agile Octopus, you may also need to configure region and durati
 
 After you have made changes, click the 'Save' button at the bottom of the page.
 
-## Running a job
+## Run the job
 
 Go to the Overview.
 
@@ -89,7 +89,6 @@ Click on 'Logs' and expand the main entry to see what happened:
 If there is an error, check your Secrets have been entered correctly (username and password) and also any changes to your Environment Variables.
 
 You can test your changes by going to Overview and clicking 'Start'.
-
 
 # Troubleshooting
 
