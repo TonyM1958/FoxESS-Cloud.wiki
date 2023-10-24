@@ -12,14 +12,14 @@ You can store personal information using the Secrets store in your account. This
 
 Each secret has an upper case name and a parameter value must be enclosed in double quotes. You add Secrets by clicking on 'Secrets' in your account menu bar and then clicking 'New', entering the name and value and then clicking 'Add'. Add the following secrets:
 
-+ **FOX_USERNAME** - the name you use to login to your Fox ESS account. The value must be in double quotes e.g. "\<your username\>"
-+ **FOX_PASSWORD** - the password you use to login to your Fox ESS account e.g. "\<your password\>"
-+ **FOX_DEVICE_SN** - the serial number of your inverter e.g. "\<your serial number\>"
-+ **PV_API_KEY** - the API key created to allow data to be uploaded to your account in pvoutput.org e.g. "\<your api key\>"
-+ **PV_SYSTEM_ID** - the System ID for your PV output data e.g. "\<your system id\>"
++ **FOX_USERNAME** the name you use to login to your Fox ESS account. The value must be in double quotes e.g. "\<your username\>"
++ **FOX_PASSWORD** the password you use to login to your Fox ESS account e.g. "\<your password\>"
++ **FOX_DEVICE_SN** the serial number of your inverter e.g. "\<your serial number\>"
++ **PV_API_KEY** the API key created to allow data to be uploaded to your account in pvoutput.org e.g. "\<your api key\>"
++ **PV_SYSTEM_ID** the System ID for your PV output data e.g. "\<your system id\>"
 
-These are optional:
-+ **SOLCAST_API_KEY** - the API key to access forecast data from the solcast.com account e.g. "\<your api key\>"
+Optional:
++ **SOLCAST_API_KEY** the API key to access forecast data from the solcast.com account e.g. "\<your api key\>"
 
 When you have finished, your Secrets should look like this:
 
