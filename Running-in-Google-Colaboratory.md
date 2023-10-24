@@ -139,7 +139,7 @@ If you want to upload data that is split by time of use (TOU), you should go to 
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/83069f27-2ef3-4478-b539-a67920d99cc3)
 
-After doing this, add the parameter tou=1 to the get_pvoutput() and set_pvoutput() to generate data with TOU for Octopus Flux. You can setup other tariff settings if you wish, as described in the [README](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/README.md#time-of-use)
+After doing this, add the parameter tou=1 to the get_pvoutput() and set_pvoutput() to generate data with TOU for Octopus Flux. You can setup other tariff settings if you wish, as described in the [README](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/README.md#tariff)
 
 ## Troubleshooting
 
