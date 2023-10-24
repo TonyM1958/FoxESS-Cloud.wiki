@@ -50,7 +50,7 @@ The job is scheduled to run at 11am, 12 noon, 10pm and 11pm at 1 minute past the
 
 If you go to Resources and click on the job foxess, there is an 'Edit' button in the top right hand corner. Click this and you will see Overview, Schedule and Environment settings for your job. Under Environment, there is a section Environment Variables:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/353f96dd-6d83-44dc-af83-8223244d2522)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/d5dc1bc8-88de-4733-990f-a26c42e6ba04)
 
 You can alter the settings here to configure your tariff and charging.
 
