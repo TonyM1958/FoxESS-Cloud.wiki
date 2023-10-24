@@ -15,15 +15,13 @@ Right click on the file in Google Drive or click the 3 dots shown on the left an
 
 You see this screen:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/9ca8c49b-0b65-4b5e-920d-dc302df3b1f6)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/cf6c1a75-f8d4-4166-a021-0297a5dcdd15)
 
 Edit the file to add your details. Make sure you keep the double quotes around each item or you will get a syntax error:
 
 + replace _my.fox_username_ with the user name you use to login to the Fox ESS app
 + replace _my.fox_password_ with the password you use to login to the Fox ESS app
 + replace _my.fox_device_sn_ with the serial number of the inverter you want to connect to
-
-You can also setup details for PV Output and Solcast, or leave these for now and come back to them later.
 
 Save your file using the Colaboratory menu: File, Save or Ctrl+S
 
@@ -52,7 +50,7 @@ You can use a short, unique name for the tariff, such as 'flux', 'agile', 'cosy'
 + 'N' = Southern Scotland
 + 'P' = Northern Scotland
 
-By default, this cell just reports the pricing and charging period. If you want to also change the active tariff, change 'update=0' to 'update=1'.
+By default, this cell just reports the pricing and charging period. If you want to also set the active tariff, remove the parameter 'update=0'.
 
 ## Charge Needed
 
@@ -63,6 +61,12 @@ Running this cell in the notebook will check for data from your inverter and get
 There are various parameters you can set in this cell to adjust how it works (that are described [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)). To start with, just run it with the default parameters and it will try to analyse your system, your battery state, your generation and consumption and advise whether you need to charge, as shown in the example above.
 
 If you wish, you can allow the charge time settings on your inverter to be updated: change 'update_settings=0' to 'update_settings=1' to allow this.
+
+Once you get used to how things work, you can configure a forecast, using Solcast to get more accurate data. Go back to cell 1 and add your Solcast API key to allow charge_needed() to get your forecast:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/6e99d5b0-1f32-4277-90fd-6a8664c6de4b)
+
+The number of API calls you can make to Solcast is limited to 10 per day and each run consumes 2 calls. To ration the number of calls, charge_needed() will only try to get a Solcast forecast between 22:00 and 23:59 each day.
 
 ## Generate CSV upload data for PV Output
 
