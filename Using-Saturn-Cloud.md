@@ -1,4 +1,4 @@
-This page describes how to setup a scheduled job to run in [SaturnCloud](https://saturncloud.io/) and provides scripts for uploading data to PV Output and setting battery charge times.
+This page describes how to setup a scheduled job to run in [SaturnCloud](https://saturncloud.io/) and provides scripts for configuring and setting battery charge times and uploading data to PV Output.
 
 ## Register your account and Login
 
