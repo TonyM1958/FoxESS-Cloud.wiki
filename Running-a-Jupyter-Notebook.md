@@ -1,7 +1,9 @@
 This page explains how you can get data from Fox ESS Cloud and process it using Google Drive and Colaboratory. All you will need is a Google account with access to Google Drive.
 
+If you have access to any other Jupyter Lab runtime environment, the same code will work there. This includes using the [JupyterLab Lite add-on for Home Assistant](https://community.home-assistant.io/t/home-assistant-community-add-on-jupyterlab-lite/87337)
 
-## Setup Colaboratory
+
+## Setting up Colaboratory
 
 Open the github page for the file [foxess.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/foxess.ipynb), download the file (click the button in the top right hand corner of the page, shown below) and press your browser back button to return here.
 
@@ -9,7 +11,7 @@ Open the github page for the file [foxess.ipynb](https://github.com/TonyM1958/Fo
 
 Now, open your **Downloads** folder and drag and drop the file called 'foxess.ipynb' into your **Google Drive**
 
-Right click on the file in Google Drive or click the 3 dots shown on the left and select **Open With, Google Colaboratory**
+Right click on the file in Google Drive or click the 3 dots shown on the left and select **Open With, Google Colaboratory** (You can also drop the file into Jupyter Lab, if you have this available)
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/683c647d-9110-4ebd-8511-f679fa791b9f)
 
