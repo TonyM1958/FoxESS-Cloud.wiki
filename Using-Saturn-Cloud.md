@@ -97,7 +97,7 @@ You can test your changes by going to Overview and clicking 'Start'.
 This happens if a parameter or secret is not configured correctly. Please ensure all of the values you entered for your Secrets are contained in double quotes.
 
 ### Time-out error accessing Fox ESS cloud
-This happens becasue access to the internet for jobs running under free accounts is blocked. Email support@saturncloud.io and ask them to unblock the following URLs:
+This happens because access to the internet for jobs running under free accounts is blocked. Email support@saturncloud.io and ask them to unblock the following URLs:
 
 ```
 https://www.foxesscloud.com/*
