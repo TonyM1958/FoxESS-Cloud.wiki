@@ -38,27 +38,6 @@ You should now be able to access the job in your Resource and see the overview:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/eec199c0-467c-427c-85c8-4b7fa34044e6)
 
-Click 'Edit' and review the section 'Environment Variables':
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/353f96dd-6d83-44dc-af83-8223244d2522)
-
-You can edit any of these variables to configure the job for your system:
-+ PV1 / PV2 are solar array settings for forecast.solar. These settings are explained [here](). You can update these settings or remove these variables if you don't want to use forecast.solar
-+ TARIFF_PARAMS are the parameters for set_tariff(). These parameters are explained [here]()
-+ CHARGE_PARAMS are the parameters for charge_needed(). These parameters are explained [here]()
-
-If you have updated your environment variables, click 'Save' to save your changes and return to the Overview page.
-
-Move the slider by 'Schedule' to On and click 'Start'. After a few minutes, the job should complete and look like this:
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e3bde09a-7e8b-42bc-b7fb-4b0c6899c392)
-
-Click on 'Logs' and expand the main entry to see what happened:
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8b80fb40-21e3-42e9-94de-3dec08c65f72)
-
-If there is an error, check your Secrets have been entered correctly (username and password) and also any changes to your Environment Variables.
-
 ## What does the job do?
 
 The job is scheduled to run at 11am, 12 noon, 10pm and 11pm at 1 minute past the hour (note that times in Saturn Cloud are GMT, so the run times will be 1 hour later during BST). When the job runs, it will:
@@ -72,9 +51,11 @@ The job is scheduled to run at 11am, 12 noon, 10pm and 11pm at 1 minute past the
 
 If you go to Resources and click on the job foxess, there is an 'Edit' button in the top right hand corner. Click this and you will see Overview, Schedule and Environment settings for your job. Under Environment, there is a section Environment Variables:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/75964e26-3abc-497f-a799-c74eb6e3f59f)
+Click 'Edit' and review the section 'Environment Variables':
 
-You can alter the settings here to change how charge_needed() works.
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/353f96dd-6d83-44dc-af83-8223244d2522)
+
+You can alter the settings here to change your tariff and configure how charge_needed() works.
 
 **TARIFF_PARAMS** configures the time windows where you get access to cheap rate energy for battery charging. You can use the following values:
 + 'flux': charging from 02:00 to 05:00
@@ -88,6 +69,20 @@ You can alter the settings here to change how charge_needed() works.
 + charge_current: this setting tells charge_needed about any charging limits you may have set. By default, charge_needed will work out how long to enable charging based on the charge power of your inverter model e.g. H1-6.0-E has a charge_current of 35A. If you specifically limit charging (by reducing the Max Charge Current setting on the inverter) you will need to set charge_current to allow the correct time for charging. For example, if you have limited charge current to 16A, charge_current=16
 
 After you have made changes, click the 'Save' button at the bottom of the page.
+
+## Running a job
+
+Go to the Overview.
+
+Move the slider by 'Schedule' to On and click 'Start'. After a few minutes, the job should complete and look like this:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e3bde09a-7e8b-42bc-b7fb-4b0c6899c392)
+
+Click on 'Logs' and expand the main entry to see what happened:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8b80fb40-21e3-42e9-94de-3dec08c65f72)
+
+If there is an error, check your Secrets have been entered correctly (username and password) and also any changes to your Environment Variables.
 
 You can test your changes by going to Overview and clicking 'Start'.
 
