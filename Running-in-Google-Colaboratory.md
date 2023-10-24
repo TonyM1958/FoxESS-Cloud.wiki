@@ -62,11 +62,7 @@ There are various parameters you can set in this cell to adjust how it works (th
 
 If you wish, you can allow the charge time settings on your inverter to be updated: change 'update_settings=0' to 'update_settings=1' to allow this.
 
-Once you get used to how things work, you can configure a forecast, using Solcast to get more accurate data. Go back to cell 1 and add your Solcast API key to allow charge_needed() to get your forecast:
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/6e99d5b0-1f32-4277-90fd-6a8664c6de4b)
-
-The number of API calls you can make to Solcast is limited to 10 per day and each run consumes 2 calls. To ration the number of calls, charge_needed() will only try to get a Solcast forecast between 22:00 and 23:59 each day.
+Once you get used to how things work, you can configure a forecast, using Solcast to get more accurate data. Setting this up is described [below](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Running-in-Google-Colaboratory#using-solcast-for-forecasting).
 
 ## Generate CSV upload data for PV Output
 
