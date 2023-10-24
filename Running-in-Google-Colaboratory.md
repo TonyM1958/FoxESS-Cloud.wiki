@@ -62,7 +62,35 @@ There are various parameters you can set in this cell to adjust how it works (th
 
 If you wish, you can allow the charge time settings on your inverter to be updated: change 'update_settings=0' to 'update_settings=1' to allow this.
 
-Once you get used to how things work, you can configure a forecast, using Solcast to get more accurate data. Setting this up is described [below](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Running-in-Google-Colaboratory#using-solcast-for-forecasting).
+Once you get used to how things work, you can configure a forecast, using Solcast to get more accurate data. Setting this up is described below.
+
+
+## Using Solcast for forecasting
+
+If you setup a Solcast hobby account and configure your PV system ([described here](https://solcast.com/free-rooftop-solar-forecasting)), you can add your credentials to your notebook in the first cell. Once this is done, when you run charge_needed, it will try to get your forecast from Solcast.
+
+To setup Solcast, you need to do the following:
+
++ Register a hobbyist account on the [Solcast web site](https://solcast.com/free-rooftop-solar-forecasting)
++ Create and configure a solar array for each string (by default, the hobbyist account is limited to 2 arrays)
++ Under your account details, take a copy of your API key
+
+Now edit the first cell in your notebook:
+
++ replace _my.solcast_api_key_ with your Solcast API key
+
+The first cell should now look like this:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/db89d103-0c3e-4696-9322-698aee943605)
+
+Re-run the first cell to update your settings.
+
+Now, when you run the cell with charge_needed beteen 22:00 and 23:59, it should get a forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364)
+
+charge_needed only gets your forecast after 22:00 so you don't run out of API calls if you run it at other times in the day. When run earlier, it forecasts your generation using your history for the last 3 days.
+
 
 ## Generate CSV upload data for PV Output
 
@@ -103,32 +131,6 @@ If you run this cell as is, it will upload complete data for yesterday and parti
 
 There is a rate limit, so you can only do around 10 days at a time before the PV Output API starts to reject your uploads.
 
-
-## Using Solcast for forecasting
-
-If you setup a Solcast hobby account and configure your PV system ([described here]()), you can add your credentials to your notebook in the first cell. Once this is done, when you run charge_needed, it will try to get your forecast from Solcast.
-
-To setup Solcast, you need to do the following:
-
-+ Register a hobbyist account on the [Solcast web site](https://solcast.com/free-rooftop-solar-forecasting)
-+ Create and configure a solar array for each string (by default, the hobbyist account is limited to 2 arrays)
-+ Under your account details, take a copy of your API key
-
-Now edit the first cell in your notebook:
-
-+ replace _my.solcast_api_key_ with your Solcast API key
-
-The first cell should now look like this:
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/db89d103-0c3e-4696-9322-698aee943605)
-
-Re-run the first cell to update your settings.
-
-Now, when you run the cell with charge_needed after 9pm, it should add a 5 day forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
-
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364)
-
-charge_needed only gets your forecast after 9pm so you don't run out of API calls if you run it at other times in the day. When run earlier, it forecasts your generation using your history for the last 7 days.
 
 
 ## Time of Use
