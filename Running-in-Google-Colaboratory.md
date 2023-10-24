@@ -29,6 +29,31 @@ Save your file using the Colaboratory menu: File, Save or Ctrl+S
 
 Run the code in the first cell by clicking the 'play' button or clicking on the cell and pressing Shift+Enter. If there are no errors, you now have a working environment that can access your Fox Cloud data. If there are errors, see the trouble shooting information below.
 
+## Set Tariff
+
+Running this cell will configure your tariff and, for Agile, will fetch pricing data and calculate your best charging period:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e31b3732-c578-403b-bd69-a881c9421586)
+
+You can use a short, unique name for the tariff, such as 'flux', 'agile', 'cosy' or 'go'. If you are in a different region, set your code as follows:
+
++ 'A' = Eastern England
++ 'B' = East Midlands
++ 'C' = London
++ 'D' = Merseyside and Northern Wales
++ 'E' = West Midlands
++ 'F' = North Eastern England
++ 'G' = North Western England
++ 'H' = Southern England (default)
++ 'J' = South Eastern England
++ 'K' = Southern Wales
++ 'L' = South Western England
++ 'M' = Yorkshire
++ 'N' = Southern Scotland
++ 'P' = Northern Scotland
+
+By default, this cell just reports the pricing and charging period. If you want to also change the active tariff, change 'update=0' to 'update=1'.
+
 ## Charge Needed
 
 Running this cell in the notebook will check for data from your inverter and get information about your battery, generation and consumption and work out if you need to enable charging from grid:
