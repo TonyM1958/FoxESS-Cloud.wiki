@@ -56,7 +56,7 @@ By default, this cell just reports the pricing and charging period. If you want 
 
 Running this cell in the notebook will check for data from your inverter and get information about your battery, generation and consumption and work out if you need to enable charging from grid:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/2bcaa4f8-b3ff-4313-b8f2-c98bf16a375b)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/abf90109-5395-4474-a917-7569ea3bfcbb)
 
 There are various parameters you can set in this cell to adjust how it works (that are described [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)). To start with, just run it with the default parameters and it will try to analyse your system, your battery state, your generation and consumption and advise whether you need to charge, as shown in the example above.
 
