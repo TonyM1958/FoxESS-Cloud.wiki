@@ -71,9 +71,10 @@ If you are using Agile Octopus, you may also need to configure region and durati
 Settings you may want to change:
 + update_settings: setting this to 1 will allow charge_needed to change the charge settings of your inverter. No changes will be made if this parameter is set to 0
 + charge_current: this setting tells charge_needed about any charging limits you may have set. By default, charge_needed will work out how long to enable charging based on the charge power of your inverter model e.g. H1-6.0-E has a charge_current of 35A. If you specifically limit charging (by reducing the Max Charge Current setting on the inverter) you will need to set charge_current to allow the correct time for charging. For example, if you have limited charge current to 16A, charge_current=16
-+ force_charge: setting this parameter to 1 will enable charge from grid or force charge across all of your tariff charging time window. This ensures your battery does not discharge during your cheap rate period if, for example, you are charging an EV at the same time. If set to 0, your house will be supplied from the battery once charging is complete
++ timed_mode: if you are using flux, setting timed_mode=1 tells charge_needed that your work mode is set to change to Self Use at 7am and to Feed In First at 4pm (e.g. using automations in Home Assistant). When timed_mode=0, charge_needed assumes your work mode is set to Self Use.
++ force_charge: adding force_charge=1 will enable charge from grid or force charge across all of your tariff charging time window. This ensures your battery does not discharge during your cheap rate period if, for example, you are charging an EV at the same time. If set to 0, your house will be supplied from the battery once charging is complete
 
-After you have made changes, click the 'Save' button at the bottom of the page.
+After you have made any changes, click the 'Save' button at the bottom of the page.
 
 ## Run the job
 
