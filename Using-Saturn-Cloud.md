@@ -104,5 +104,5 @@ This happens because access to the internet for jobs running under free accounts
 https://www.foxesscloud.com/*
 https://pvoutput.org/*
 https://api.solcast.com.au/*
-https://api.octopus.energy//*
+https://api.octopus.energy/*
 ```
