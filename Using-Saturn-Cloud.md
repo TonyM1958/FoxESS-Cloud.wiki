@@ -2,7 +2,7 @@ This page describes how to setup a scheduled job to run in [SaturnCloud](https:/
 
 ## Register your account and Login
 
-Go to [SaturnCloud](https://saturncloud.io/) and register for a free Saturn Cloud Hosted account. You will recieve up to 30 hours of compute time per month (150 initially, but this resets after some weeks to 30 hours) and can link your exiting Google or Github accounts or create a new account. 30 hours is sufficient to run daily scripts for basic inverter management.
+Go to [SaturnCloud](https://saturncloud.io/) and register for a free Saturn Cloud Hosted account. You will recieve a free allocation of runtime per month and can link your exiting Google or Github accounts or create a new account (alternatively, sign up for Saturn Cloud Pro, and the initial cost is $5 and the cost to run a daily scheduled job can be as low as $10 a year).
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/44400d35-9389-42d0-9afa-42bd1e0f6055)
 
