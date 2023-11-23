@@ -107,4 +107,4 @@ https://api.solcast.com.au/*
 https://api.octopus.energy/*
 ```
 
-Alternatively, if you sign up for SaturnCloud Pro, internet access will be unlocked. The basic charges are very low, with an initial payment of $5 and a charge of $0.06 for each hour of runtime using the medium instance. Consuming 15 hours per month should cost $10 a year. You can always downgrade back to free a well if you wish. 
+Alternatively, signing up to Saturn Cloud Pro, unlocks internet access from jobs. The charges are low, with an initial payment of $5 and a charge of $0.06 for each hour of runtime (using a medium instance). Consuming 15 hours per month should cost $10 a year. You can also downgrade back to free if you wish. 
