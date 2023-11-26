@@ -54,7 +54,7 @@ If you go to Resources and click on the job foxess, there is an 'Edit' button in
 
 You can alter the settings here to configure your tariff and charging.
 
-**PV1 / PV2** configures your solar arrays for forecast.solar. The settings are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#forecastsolar). If you don't want to use forecast.solar, you can remove these variables.
+**PV1 / PV2** configures your solar arrays for forecast.solar. The settings are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#forecastsolar). If you don't use forecast.solar, you can just delete these variables.
 
 **TARIFF_PARAMS** configures the time when you get access to cheap rate energy for battery charging. The first parameter is your tariff. You can use the following values:
 + 'flux': Octopus Flux, charging from 02:00 to 05:00
@@ -84,9 +84,11 @@ Move the slider by 'Schedule' to On and click 'Start'. After a few minutes, the 
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e3bde09a-7e8b-42bc-b7fb-4b0c6899c392">
 
+
 Click on 'Logs' and expand the main entry to see what happened:
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8b80fb40-21e3-42e9-94de-3dec08c65f72">
+
 
 If there is an error, check your Secrets have been entered correctly (username and password) and also any changes to your Environment Variables.
 
