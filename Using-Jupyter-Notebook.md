@@ -2,7 +2,6 @@ This page explains how you can get data from Fox ESS Cloud and process it using 
 
 If you have access to any other Jupyter Lab runtime environment, the same code will work there. This includes using the [JupyterLab Lite add-on for Home Assistant](https://community.home-assistant.io/t/home-assistant-community-add-on-jupyterlab-lite/87337)
 
-
 ## Setting up Colaboratory
 
 Open the github page for the file [foxess.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/foxess.ipynb), download the file (click the button in the top right hand corner of the page, shown below) and press your browser back button to return here.
@@ -13,13 +12,13 @@ Now, open your **Downloads** folder and drag and drop the file called 'foxess.ip
 
 Right click on the file in Google Drive or click the 3 dots shown on the left and select **Open With, Google Colaboratory**
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/683c647d-9110-4ebd-8511-f679fa791b9f)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/683c647d-9110-4ebd-8511-f679fa791b9f">
 
 (You can also drop the file into Jupyter Lab, if you have this available)
 
 You see this screen:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/cf6c1a75-f8d4-4166-a021-0297a5dcdd15)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/cf6c1a75-f8d4-4166-a021-0297a5dcdd15">
 
 Edit the file to add your details. Make sure you keep the double quotes around each item or you will get a syntax error:
 
@@ -35,7 +34,7 @@ Run the code in the first cell by clicking the 'play' button or clicking on the 
 
 Running this cell will configure your tariff and, for Agile, will fetch pricing data and calculate your best charging period:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e31b3732-c578-403b-bd69-a881c9421586)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e31b3732-c578-403b-bd69-a881c9421586">
 
 You can use a short, unique name for the tariff, such as 'flux', 'agile', 'cosy' or 'go'. If you are in a different region, set your code as follows:
 
@@ -60,7 +59,7 @@ By default, this cell just reports the pricing and charging period. If you want 
 
 Running this cell in the notebook will check for data from your inverter and get information about your battery, generation and consumption and work out if you need to enable charging from grid:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/abf90109-5395-4474-a917-7569ea3bfcbb)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/abf90109-5395-4474-a917-7569ea3bfcbb">
 
 There are various parameters you can set in this cell to adjust how it works (that are described [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)). To start with, just run it with the default parameters and it will try to analyse your system, your battery state, your generation and consumption and advise whether you need to charge, as shown in the example above.
 
@@ -85,13 +84,13 @@ Now edit the first cell in your notebook:
 
 The first cell should now look like this:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/db89d103-0c3e-4696-9322-698aee943605)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/db89d103-0c3e-4696-9322-698aee943605">
 
 Re-run the first cell to update your settings.
 
 Now, when you run the cell with charge_needed beteen 22:00 and 23:59, it should get a forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364">
 
 charge_needed only gets your forecast after 22:00 so you don't run out of API calls if you run it at other times in the day. When run earlier, it forecasts your generation using your history for the last 3 days.
 
@@ -100,11 +99,11 @@ charge_needed only gets your forecast after 22:00 so you don't run out of API ca
 
 This cell will generate data in CSV format that you can upload to PV output:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c93140be-42cb-4516-ac66-634d11db5892)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c93140be-42cb-4516-ac66-634d11db5892">
 
 Edit the start date. The day your inverter was installed is a good place to start. The format of the date must be 'YYYY-MM-DD'. If you run this cell, it should return data for each day from the start date.
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f2a0decf-32e4-4afc-bea4-e8144a39f4cd)
+img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f2a0decf-32e4-4afc-bea4-e8144a39f4cd">
 
 By default, the limit in the file is 10 days. If you want to get more data, change the line that says limit = 10 to a higher value. If you set limit = None, it will produce data for a month. You can alter the start_date, limit or span and run the cell to get data for up to 200 days if you wish - although this will take some time.
 
@@ -112,7 +111,7 @@ Before you upload data, you need to setup your account on [pvoutput.org](http://
 
 Before uploading data, go to the [PV Output CSV Upload tool](https://pvoutput.org/load.jsp) and enter these settings to match the CSVdata format:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e4fa3624-789c-4cb6-9a87-384c1a3397ec)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e4fa3624-789c-4cb6-9a87-384c1a3397ec">
 
 Once the format is setup, CSV data can be copied out of Colaboratory (select the lines you want from the cell output and press ctrl+C) and pasted into the CSV Upload tool text window (click in the window and press ctrl+V). Press Load to process the data.
 
@@ -129,7 +128,7 @@ Re-run the first cell to update your settings.
 
 This cell generates PV Ouptut data for yesterday and today and uploads it directly to PV Output. For this to work, your PV Output API credentials need to be entered into the first cell and then run.
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/2a8e8f61-4353-4180-adf7-b592dfc25488)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/2a8e8f61-4353-4180-adf7-b592dfc25488">
 
 If you run this cell as is, it will upload complete data for yesterday and partial data for today. You can also set a specific date using d = 'YYYY-MM-DD'.
 
@@ -140,7 +139,7 @@ There is a rate limit, so you can only do around 10 days at a time before the PV
 
 If you want to upload data that is split by time of use (TOU), you should go to your PV Output Settings, select your System, Edit, Additional Settings and configure your Energy Tariff by setting your Debit Rates, Credit Rates and Time Periods before you upload data:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/83069f27-2ef3-4478-b539-a67920d99cc3)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/83069f27-2ef3-4478-b539-a67920d99cc3">
 
 After doing this, add the parameter tou=1 to the get_pvoutput() and set_pvoutput() to generate data with TOU for the tariff you set earlier.
 
