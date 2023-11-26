@@ -25,7 +25,7 @@ The batteries can be modelled as an ideal battery cell (with an open circuit vol
 
 Here's how you can work out the internal resistance using the Battery Voltage (InvBatVolt) and Battery Current (InvBatCurrent). Find the time when the battery started charging from the grid:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/eb4e88bf-c190-41e5-ba1f-c6c3614bd2ff)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/eb4e88bf-c190-41e5-ba1f-c6c3614bd2ff">
 
 The battery current changes from 08.A to -16A, so the current change is 16.8A. The voltage changes from 313.3V to 321.2V due to the change in current, giving a voltage change of 7.9V. As no charge has been added to the battery, this change represents the change in terminal voltage due to the internal resistance. The battery internal resistance is dV/dI (change in voltage / change in resistance).
 
@@ -56,7 +56,7 @@ The setting for charge_needed() is 'volt_swing' and the default value is 3.0.
 ## Grid Loss
 When charging, the inverter takes in AC power and produces DC power for battery charging. The AC power input is called Grid Consumption Power (RPower in HA) and the DC power output to the battery is Charge Power (Battery Discharge Power in HA). You can check the values for these when the battery is charging from the grid. They vary slightly as the battery charges so I generally choose the mid point:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/efe9ddd4-aeb8-4556-b901-55ddfaa162ff)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/efe9ddd4-aeb8-4556-b901-55ddfaa162ff">
 
 In this case, RPower is -5.33kW and Battery Discharge Power is -5.16kW. The discharge loss is the ratio Battery Discharge Power / RPower = 0.97
 
