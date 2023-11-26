@@ -4,7 +4,7 @@ This page describes how to setup a scheduled job to run in [SaturnCloud](https:/
 
 Go to [SaturnCloud](https://saturncloud.io/) and register for a free Saturn Cloud Hosted account. You will recieve a free allocation of runtime per month and can link your exiting Google or Github accounts or create a new account (alternatively, sign up for Saturn Cloud Pro, and the initial cost is $5 and the cost to run a daily scheduled job can be as low as $10 a year).
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/44400d35-9389-42d0-9afa-42bd1e0f6055)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/44400d35-9389-42d0-9afa-42bd1e0f6055">
 
 ## Add your secrets
 
@@ -23,19 +23,19 @@ Optional:
 
 When you have finished, your Secrets should look like this:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/579276b8-642d-44ae-b6fb-313cb3ceb97e)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/579276b8-642d-44ae-b6fb-313cb3ceb97e">
 
 ## Create a New Job
 
 Click on 'Resources' in your account and you will see the following options:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ccfaaae9-942c-4805-90d0-843a801ff8fc)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ccfaaae9-942c-4805-90d0-843a801ff8fc">
 
 Click on New Job and then click 'Start from a recipe'. Go to [this page](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/foxess-job-recipe.json) and click 'copy raw file' (icon in the top right hand corner with 2 boxes) and then paste this (ctrl+V) in the Recipe window, give the job an owner and name and click 'Create'.
 
 You should now be able to access the job in your Resource and see the overview:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/eec199c0-467c-427c-85c8-4b7fa34044e6)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/eec199c0-467c-427c-85c8-4b7fa34044e6">
 
 ## What does the job do?
 
@@ -50,7 +50,7 @@ The job is scheduled to run at 11am, 12 noon, 10pm and 11pm at 1 minute past the
 
 If you go to Resources and click on the job foxess, there is an 'Edit' button in the top right hand corner. Click this and you will see Overview, Schedule and Environment settings for your job. Under Environment, there is a section Environment Variables:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/d5dc1bc8-88de-4733-990f-a26c42e6ba04)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/d5dc1bc8-88de-4733-990f-a26c42e6ba04">
 
 You can alter the settings here to configure your tariff and charging.
 
@@ -82,11 +82,11 @@ Go to the Overview.
 
 Move the slider by 'Schedule' to On and click 'Start'. After a few minutes, the job should complete and look like this:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e3bde09a-7e8b-42bc-b7fb-4b0c6899c392)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e3bde09a-7e8b-42bc-b7fb-4b0c6899c392">
 
 Click on 'Logs' and expand the main entry to see what happened:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8b80fb40-21e3-42e9-94de-3dec08c65f72)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8b80fb40-21e3-42e9-94de-3dec08c65f72">
 
 If there is an error, check your Secrets have been entered correctly (username and password) and also any changes to your Environment Variables.
 
