@@ -1,3 +1,8 @@
+**AS OF 20TH DECEMBER 2023, FOX ADDED HTTP REQUEST SIGNING AND LOCKED OUT 3RD PARTY APPS.<br>
+SORRY BUT THIS NOW MEANS THIS LIBRARY NO LONGER WORKS**
+
+------
+
 It's useful to understand how the parameters are used in charge_needed() when predicting charging / discharging. Here are explanations of some of the parameters:
 
 ## Contingency
