@@ -1,8 +1,3 @@
-**AS OF 20TH DECEMBER 2023, FOX ADDED HTTP REQUEST SIGNING AND LOCKED OUT 3RD PARTY APPS.<br>
-SORRY BUT THIS NOW MEANS THIS LIBRARY NO LONGER WORKS**
-
-----
-
 This page explains how you can get data from Fox ESS Cloud and process it using Google Drive and Colaboratory. All you will need is a Google account with access to Google Drive.
 
 If you have access to any other Jupyter Lab runtime environment, the same code will work there. This includes using the [JupyterLab Lite add-on for Home Assistant](https://community.home-assistant.io/t/home-assistant-community-add-on-jupyterlab-lite/87337)
