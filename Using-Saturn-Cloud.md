@@ -1,8 +1,17 @@
 This page describes how to setup a scheduled job to run in [SaturnCloud](https://saturncloud.io/) and provides scripts for configuring and setting battery charge times and uploading data to PV Output.
 
+## Get your Fox account API Key
+
+Go to [FoxESSCloud](https://foxesscloud.com). Login and click on your account and select Account Profile and then API Management. Generate an API Key. Copy and save your API key. You will need this when you conifgure any scripts or apps that need access to your Fox account.
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8259ad66-4144-4a41-a6c5-92238f633511)
+
+
 ## Register your account and Login
 
-Go to [SaturnCloud](https://saturncloud.io/) and register for a free Saturn Cloud Hosted account. You will recieve a free allocation of runtime per month and can link your exiting Google or Github accounts or create a new account (alternatively, sign up for Saturn Cloud Pro, and the initial cost is $5 and the cost to run a daily scheduled job can be as low as $10 a year).
+Go to [SaturnCloud](https://saturncloud.io/) and register for a free Saturn Cloud Hosted account. You will recieve a free allocation of runtime per month and can link your exiting Google or Github accounts or create a new account.
+
+Alternatively, sign up for Saturn Cloud Pro. The initial cost is just $5 and the cost to run a daily scheduled job is around $10 a year.
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/44400d35-9389-42d0-9afa-42bd1e0f6055">
 
@@ -22,7 +31,7 @@ Optional:
 
 When you have finished, your Secrets should look like this:
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/579276b8-642d-44ae-b6fb-313cb3ceb97e">
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e3411b50-5d99-4685-98f4-e2ecbca681ea)
 
 ## Create a New Job
 
@@ -30,15 +39,16 @@ Click on 'Resources' in your account and you will see the following options:
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ccfaaae9-942c-4805-90d0-843a801ff8fc">
 
-Click on New Job and then click 'Start from a recipe'. Go to [this page](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/foxess-job-recipe.json) and click 'copy raw file' (icon in the top right hand corner with 2 boxes) and then paste this (ctrl+V) in the Recipe window, give the job an owner and name and click 'Create'.
+Click on New Job and then click 'Start from a recipe'. Go to [this page](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/openapi-job-recipe.json) and click 'copy raw file' (icon in the top right hand corner with 2 boxes) and then paste this (ctrl+V) in the Recipe window, give the job an owner and name and click 'Create'.
 
 You should now be able to access the job in your Resource and see the overview:
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/eec199c0-467c-427c-85c8-4b7fa34044e6">
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f15f5019-fb3d-4161-999a-c75cafbf6ea2)
+
 
 ## What does the job do?
 
-The job is scheduled to run at 11am, 12 noon, 10pm and 11pm at 1 minute past the hour (note that times in Saturn Cloud are GMT, so the run times will be 1 hour later during BST). When the job runs, it will:
+The job is scheduled to run at 10pm and 11pm (note that times in Saturn Cloud are GMT, so the run times will be 1 hour later during BST). When the job runs, it will:
 
 + configure your tariff, including working out the best charge times if you are using Agile
 + check your battery charge, forecast generation and consumption and work out if you need to charge from grid
@@ -81,13 +91,12 @@ Go to the Overview.
 
 Move the slider by 'Schedule' to On and click 'Start'. After a few minutes, the job should complete and look like this:
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e3bde09a-7e8b-42bc-b7fb-4b0c6899c392">
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/52399614-521c-4518-90e8-ef8f1901bb16)
 
 
 Click on 'Logs' and expand the main entry to see what happened:
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8b80fb40-21e3-42e9-94de-3dec08c65f72">
-
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/06ea08a6-ec79-4776-97e0-5595dc56e9eb)
 
 If there is an error, check your Secrets have been entered correctly (username and password) and also any changes to your Environment Variables.
 
