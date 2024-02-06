@@ -1,4 +1,8 @@
-It's useful to understand how the parameters are used in charge_needed() when predicting charging / discharging. Here are explanations of some of the parameters:
+It's useful to understand how the parameters are used in charge_needed() when predicting charging / discharging.
+
+The model used for battery charging and losses is described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/How-does-it-work%3F)
+
+Here are explanations of some of the configuration parameters for charge_needed() that can be used in relation to this model:
 
 ## Contingency
 Contingency allows you to vary how conservative the battery charging is. Contingency allows for a variation in your consumption compared to the predicted value and provides a level of extra charge to allow for variations.
