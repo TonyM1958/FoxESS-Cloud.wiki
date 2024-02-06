@@ -4,26 +4,25 @@ If you have access to any other Jupyter Lab runtime environment, the same code w
 
 ## Setting up Colaboratory
 
-Open the github page for the file [foxess.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/foxess.ipynb), download the file (click the button in the top right hand corner of the page, shown below) and press your browser back button to return here.
+Open the github page for the file [openapi.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/openapi.ipynb), download the file (click the button in the top right hand corner of the page, shown below) and press your browser back button to return here.
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/36585af7-0a96-414b-b9ca-b577f9a1c93d" width="400">
 
-Now, open your **Downloads** folder and drag and drop the file called 'foxess.ipynb' into your **Google Drive**
+Now, open your **Downloads** folder and drag and drop the file called 'openapi.ipynb' into your **Google Drive**
 
 Right click on the file in Google Drive or click the 3 dots shown on the left and select **Open With, Google Colaboratory**
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/683c647d-9110-4ebd-8511-f679fa791b9f">
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/07bb8ac0-92e3-4179-94c8-79b092bf56a3)
 
 (You can also drop the file into Jupyter Lab, if you have this available)
 
 You see this screen:
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/cf6c1a75-f8d4-4166-a021-0297a5dcdd15">
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e85ab57b-91d5-413f-aa67-5240b4a2cfab)
 
 Edit the file to add your details. Make sure you keep the double quotes around each item or you will get a syntax error:
 
-+ replace _my.fox_username_ with the user name you use to login to the Fox ESS app
-+ replace _my.fox_password_ with the password you use to login to the Fox ESS app
++ replace _my.api_key_ with the API key for your Fox account
 + replace _my.fox_device_sn_ with the serial number of the inverter you want to connect to
 
 Save your file using the Colaboratory menu: File, Save or Ctrl+S
@@ -145,5 +144,5 @@ After doing this, add the parameter tou=1 to the get_pvoutput() and set_pvoutput
 
 ## Troubleshooting
 
-+ If there is a problem logging in to Fox Cloud, PV Output or Solcast, check your have the correct credentials
-+ If there is a python error running the scripts (such as name 'f' is not defined), restart Colaboratory from the top menu: Runtine, Restart runtime and then re-run the first cell to re-initialise the environment
++ If there is a problem logging in to Fox Cloud, PV Output or Solcast, check your have the correct API keys
++ If there is a python error running the scripts (such as name 'f' is not defined), restart Colaboratory from the top menu: Runtine, Restart session and then re-run the first cell to re-initialise the environment
