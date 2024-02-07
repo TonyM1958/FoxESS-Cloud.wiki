@@ -38,13 +38,13 @@ Run the code in the first cell by clicking the 'play' button or clicking on the 
 
 The subsequent cells are specific to the different notebooks and actions you might want to take. Review the following sections, where they are relevant and then run the cell to perform the action.
 
-## Getting Battery Information
+## Getting Battery Information (battery.ipynb)
 
 Simply run the cell to get your battery information. For example:
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/786eeee3-0948-4f67-b46c-2545863d7859">
 
-## Generate CSV upload data for PV Output
+## Generate CSV upload data for PV Output (pvoutput.ipynb)
 
 This cell will generate data in CSV format that you can upload to PV output:
 
@@ -66,7 +66,7 @@ Once the format is setup, CSV data can be copied out of Colaboratory (select the
 
 You can generate and upload up to 200 days at a time by changing or removing the parameters. After you copy and upload some data, you can edit the date and run it again to generate more CSV data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes.
 
-## Set Tariff
+## Set Tariff (daily.ipynb)
 
 Running this cell will configure your tariff and, for Agile, will fetch pricing data and calculate your best charging period:
 
@@ -91,7 +91,7 @@ You can use a short, unique name for the tariff, such as 'flux', 'agile', 'cosy'
 
 By default, this cell just reports the pricing and charging period. If you want to also set the active tariff, remove the parameter 'update=0'.
 
-## Charge Needed
+## Charge Needed (daily.ipynb)
 
 Running this cell in the notebook will check for data from your inverter and get information about your battery, generation and consumption and work out if you need to enable charging from grid:
 
@@ -103,7 +103,7 @@ If you wish, you can allow the charge time settings on your inverter to be updat
 
 Once you get used to how things work, you can configure a forecast, using Solcast to get more accurate data. Setting this up is described below.
 
-## Using Solcast for forecasting
+## Using Solcast for forecasting (daily.ipynb)
 
 If you setup a Solcast hobby account and configure your PV system ([described here](https://solcast.com/free-rooftop-solar-forecasting)), you can add your credentials to your notebook in the first cell. Once this is done, when you run charge_needed, it will try to get your forecast from Solcast.
 
@@ -129,7 +129,7 @@ Now, when you run the cell with charge_needed beteen 22:00 and 23:59, it should 
 
 charge_needed only gets your forecast after 22:00 so you don't run out of API calls if you run it at other times in the day. When run earlier, it forecasts your generation using your history for the last 3 days.
 
-## Upload Daily data to PV Output
+## Upload Daily data to PV Output (pvoutputipynb / daily.ipynb)
 
 Before uploading data, you should add your PV Output credentials to the first cell:
 
@@ -145,7 +145,6 @@ This cell generates PV Ouptut data for yesterday and today and uploads it direct
 If you run this cell as is, it will upload complete data for yesterday and partial data for today. You can also set a specific date using d = 'YYYY-MM-DD'.
 
 There is a rate limit, so you can only do around 10 days at a time before the PV Output API starts to reject your uploads.
-
 
 ## Troubleshooting
 
