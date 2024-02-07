@@ -128,7 +128,7 @@ Re-run the first cell to update your settings.
 
 Now, when you run the cell with charge_needed beteen 22:00 and 23:59, it should get a forecast from Solcast in addition to the other data. By default, the script will use your forecast to determine whether you need to charge your battery.
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364">
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/40c55da0-734b-4a43-8da0-9d12d3769952)
 
 charge_needed only gets your forecast after 22:00 so you don't run out of API calls if you run it at other times in the day. When run earlier, it forecasts your generation using your history for the last 3 days.
 
