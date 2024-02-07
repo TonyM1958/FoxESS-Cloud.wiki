@@ -39,7 +39,7 @@ Run the code in the first cell by clicking the 'play' button or clicking on the 
 The subsequent cells are specific to the different notebooks and actions you might want to take. Review the following sections, where they are relevant and then run the cell to perform the action.
 
 ## Getting Battery Information
-Relevant to : battery.ipynb
+*Relevant to : battery.ipynb*
 
 Simply run the cell to get your battery information. For example:
 
@@ -68,7 +68,7 @@ Once the format is setup, CSV data can be copied out of Colaboratory (select the
 You can generate and upload up to 200 days at a time by changing or removing the parameters. After you copy and upload some data, you can edit the date and run it again to generate more CSV data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes.
 
 ## Set Tariff
-Relevant to: daily.ipynb
+*Relevant to: daily.ipynb*
 
 Running this cell will configure your tariff and, for Agile, will fetch pricing data and calculate your best charging period:
 
@@ -94,7 +94,7 @@ You can use a short, unique name for the tariff, such as 'flux', 'agile', 'cosy'
 By default, this cell just reports the pricing and charging period. If you want to also set the active tariff, remove the parameter 'update=0'.
 
 ## Charge Needed
-Relevant to: daily.ipynb
+*Relevant to: daily.ipynb*
 
 Running this cell in the notebook will check for data from your inverter and get information about your battery, generation and consumption and work out if you need to enable charging from grid:
 
@@ -133,7 +133,7 @@ Now, when you run the cell with charge_needed beteen 22:00 and 23:59, it should 
 charge_needed only gets your forecast after 22:00 so you don't run out of API calls if you run it at other times in the day. When run earlier, it forecasts your generation using your history for the last 3 days.
 
 ## Upload Daily data to PV Output
-Relevant to: pvoutputipynb and daily.ipynb
+*Relevant to: pvoutputipynb and daily.ipynb*
 
 Before uploading data, you should add your PV Output credentials to the first cell:
 
