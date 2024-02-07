@@ -36,6 +36,46 @@ Run the code in the first cell by clicking the 'play' button or clicking on the 
 
 The subsequent cells are specific to the different notebooks and actions you might want to take. Review the following sections, where they are relevant and then run the cell to perform the action.
 
+
+## Generate CSV upload data for PV Output
+
+This cell will generate data in CSV format that you can upload to PV output:
+
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c93140be-42cb-4516-ac66-634d11db5892">
+
+Edit the start date. The day your inverter was installed is a good place to start. The format of the date must be 'YYYY-MM-DD'. If you run this cell, it should return data for each day from the start date.
+
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c42d85ff-5f7c-4c1b-9f00-746db743a2b9">
+
+By default, the limit in the file is 10 days. If you want to get more data, change the line that says limit = 10 to a higher value. If you set limit = None, it will produce data for a month. You can alter the start_date, limit or span and run the cell to get data for up to 200 days if you wish - although this will take some time.
+
+Before you upload data, you need to setup your account on [pvoutput.org](http://pvoutput.org) and configure your PV system. This is described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/PV-Output).
+
+Before uploading data, go to the [PV Output CSV Upload tool](https://pvoutput.org/load.jsp) and enter these settings to match the CSVdata format:
+
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e4fa3624-789c-4cb6-9a87-384c1a3397ec">
+
+Once the format is setup, CSV data can be copied out of Colaboratory (select the lines you want from the cell output and press ctrl+C) and pasted into the CSV Upload tool text window (click in the window and press ctrl+V). Press Load to process the data.
+
+You can generate and upload up to 200 days at a time by changing or removing the parameters. After you copy and upload some data, you can edit the date and run it again to generate more CSV data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes.
+
+## Upload Daily data
+
+Before uploading data, you should add your PV Output credentials to the first cell:
+
++ replace _pv_api_key_ with the API key you download from the PV Output Settings, API
++ replace _pv_system_id_ with the System Id shown under PV Output, Settings, Registered Systems
+
+Re-run the first cell to update your settings.
+
+This cell generates PV Ouptut data for yesterday and today and uploads it directly to PV Output. For this to work, your PV Output API credentials need to be entered into the first cell and then run.
+
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/2a8e8f61-4353-4180-adf7-b592dfc25488">
+
+If you run this cell as is, it will upload complete data for yesterday and partial data for today. You can also set a specific date using d = 'YYYY-MM-DD'.
+
+There is a rate limit, so you can only do around 10 days at a time before the PV Output API starts to reject your uploads.
+
 ## Set Tariff
 
 Running this cell will configure your tariff and, for Agile, will fetch pricing data and calculate your best charging period:
@@ -73,7 +113,6 @@ If you wish, you can allow the charge time settings on your inverter to be updat
 
 Once you get used to how things work, you can configure a forecast, using Solcast to get more accurate data. Setting this up is described below.
 
-
 ## Using Solcast for forecasting
 
 If you setup a Solcast hobby account and configure your PV system ([described here](https://solcast.com/free-rooftop-solar-forecasting)), you can add your credentials to your notebook in the first cell. Once this is done, when you run charge_needed, it will try to get your forecast from Solcast.
@@ -86,7 +125,7 @@ To setup Solcast, you need to do the following:
 
 Now edit the first cell in your notebook:
 
-+ replace _my.solcast_api_key_ with your Solcast API key
++ remove # from the start of the line and replace _my.solcast_api_key_ with your Solcast API key
 
 The first cell should now look like this:
 
@@ -100,54 +139,19 @@ Now, when you run the cell with charge_needed beteen 22:00 and 23:59, it should 
 
 charge_needed only gets your forecast after 22:00 so you don't run out of API calls if you run it at other times in the day. When run earlier, it forecasts your generation using your history for the last 3 days.
 
+## Getting Battery Information
 
-## Generate CSV upload data for PV Output
+Edit the file to add your details. Make sure you keep the double quotes around each item or you will get a syntax error:
 
-This cell will generate data in CSV format that you can upload to PV output:
++ replace _my.fox_username_ with the username for your Fox account
++ replace _my.fox_password_ with the password for your Fox account
++ replace _my.fox_device_sn_ with the serial number of the inverter you want to connect to
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c93140be-42cb-4516-ac66-634d11db5892">
+Run the cell to get your battery information. For example:
 
-Edit the start date. The day your inverter was installed is a good place to start. The format of the date must be 'YYYY-MM-DD'. If you run this cell, it should return data for each day from the start date.
-
-img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f2a0decf-32e4-4afc-bea4-e8144a39f4cd">
-
-By default, the limit in the file is 10 days. If you want to get more data, change the line that says limit = 10 to a higher value. If you set limit = None, it will produce data for a month. You can alter the start_date, limit or span and run the cell to get data for up to 200 days if you wish - although this will take some time.
-
-Before you upload data, you need to setup your account on [pvoutput.org](http://pvoutput.org) and configure your PV system. This is described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/PV-Output).
-
-Before uploading data, go to the [PV Output CSV Upload tool](https://pvoutput.org/load.jsp) and enter these settings to match the CSVdata format:
-
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e4fa3624-789c-4cb6-9a87-384c1a3397ec">
-
-Once the format is setup, CSV data can be copied out of Colaboratory (select the lines you want from the cell output and press ctrl+C) and pasted into the CSV Upload tool text window (click in the window and press ctrl+V). Press Load to process the data.
-
-You can generate and upload up to 200 days at a time by changing or removing the parameters. After you copy and upload some data, you can edit the date and run it again to generate more CSV data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes.
-
-## Upload Daily data
-
-Before uploading data, you should add your PV Output credentials to the first cell:
-
-+ replace _pv_api_key_ with the API key you download from the PV Output Settings, API
-+ replace _pv_system_id_ with the System Id shown under PV Output, Settings, Registered Systems
-
-Re-run the first cell to update your settings.
-
-This cell generates PV Ouptut data for yesterday and today and uploads it directly to PV Output. For this to work, your PV Output API credentials need to be entered into the first cell and then run.
-
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/2a8e8f61-4353-4180-adf7-b592dfc25488">
-
-If you run this cell as is, it will upload complete data for yesterday and partial data for today. You can also set a specific date using d = 'YYYY-MM-DD'.
-
-There is a rate limit, so you can only do around 10 days at a time before the PV Output API starts to reject your uploads.
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/786eeee3-0948-4f67-b46c-2545863d7859">
 
 
-## Time of Use
-
-If you want to upload data that is split by time of use (TOU), you should go to your PV Output Settings, select your System, Edit, Additional Settings and configure your Energy Tariff by setting your Debit Rates, Credit Rates and Time Periods before you upload data:
-
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/83069f27-2ef3-4478-b539-a67920d99cc3">
-
-After doing this, add the parameter tou=1 to the get_pvoutput() and set_pvoutput() to generate data with TOU for the tariff you set earlier.
 
 ## Troubleshooting
 
