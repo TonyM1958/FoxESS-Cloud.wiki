@@ -21,7 +21,7 @@ Right click on a notebook in Google Drive or click the 3 dots shown on the left 
 
 (You can also drop the file into Jupyter Lab, if you have this available)
 
-You see this screen:
+You see a screen similar to this:
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c7816b24-3464-43c9-a81a-31d9acf0f11e)
 
