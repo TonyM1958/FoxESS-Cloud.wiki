@@ -4,21 +4,26 @@ If you have access to any other Jupyter Lab runtime environment, the same code w
 
 ## Setting up Colaboratory
 
-Open the github page for the file [openapi.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/openapi.ipynb), download the file (click the button in the top right hand corner of the page, shown below) and press your browser back button to return here.
+A number of example notebooks are available [here](https://github.com/TonyM1958/FoxESS-Cloud/tree/main/notebooks). These include:
++ [pvoutput.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/pvoutput.ipynb): upload PV history data to pvoutput.org
++ [daily.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/daily.ipynb): run daily to configure battery charging based on forecast PV generation and also upload data to pvoutput.org
++ [battery.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/battery.ipynb): get information on your battery including cell voltage and temperatures
+
+Click on the notebook(s) you wish to use, download the file (click the button in the top right hand corner of the page, shown below) and press your browser back button to return here.
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/36585af7-0a96-414b-b9ca-b577f9a1c93d" width="400">
 
-Now, open your **Downloads** folder and drag and drop the file called 'openapi.ipynb' into your **Google Drive**
+Now, open your **Downloads** folder and drag and drop the notebook(s) into your **Google Drive**
 
-Right click on the file in Google Drive or click the 3 dots shown on the left and select **Open With, Google Colaboratory**
+Right click on a notebook in Google Drive or click the 3 dots shown on the left and select **Open With, Google Colaboratory**
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/07bb8ac0-92e3-4179-94c8-79b092bf56a3)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/76ccd491-f79d-4eda-b049-c8e80db59571)
 
 (You can also drop the file into Jupyter Lab, if you have this available)
 
 You see this screen:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e85ab57b-91d5-413f-aa67-5240b4a2cfab)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c7816b24-3464-43c9-a81a-31d9acf0f11e)
 
 Edit the file to add your details. Make sure you keep the double quotes around each item or you will get a syntax error:
 
@@ -28,6 +33,8 @@ Edit the file to add your details. Make sure you keep the double quotes around e
 Save your file using the Colaboratory menu: File, Save or Ctrl+S
 
 Run the code in the first cell by clicking the 'play' button or clicking on the cell and pressing Shift+Enter. If there are no errors, you now have a working environment that can access your Fox Cloud data. If there are errors, see the trouble shooting information below.
+
+The subsequent cells are specific to the different notebooks and actions you might want to take. Review the following sections, where they are relevant and then run the cell to perform the action.
 
 ## Set Tariff
 
