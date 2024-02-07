@@ -39,7 +39,7 @@ Click on 'Resources' in your account and you will see the following options:
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ccfaaae9-942c-4805-90d0-843a801ff8fc">
 
-Click on New Job and then click 'Start from a recipe'. Go to [this page](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/openapi-job-recipe.json) and click 'copy raw file' (icon in the top right hand corner with 2 boxes) and then paste this (ctrl+V) in the Recipe window, give the job an owner and name and click 'Create'.
+Click on New Job and then click 'Start from a recipe'. Go to [this page](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/jobs/daily-recipe.json) and click 'copy raw file' (icon in the top right hand corner with 2 boxes) and then paste this (ctrl+V) in the Recipe window, give the job an owner and name and click 'Create'.
 
 You should now be able to access the job in your Resource and see the overview:
 
@@ -59,11 +59,9 @@ The job is scheduled to run at 10pm and 11pm (note that times in Saturn Cloud ar
 
 If you go to Resources and click on the job foxess, there is an 'Edit' button in the top right hand corner. Click this and you will see Overview, Schedule and Environment settings for your job. Under Environment, there is a section Environment Variables:
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/d5dc1bc8-88de-4733-990f-a26c42e6ba04">
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/49058d9b-f5c6-4c36-944a-24946a5b81ba)
 
 You can alter the settings here to configure your tariff and charging.
-
-**PV1 / PV2** configures your solar arrays for forecast.solar. The settings are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#forecastsolar). If you don't use forecast.solar, you can just delete these variables.
 
 **TARIFF_PARAMS** configures the time when you get access to cheap rate energy for battery charging. The first parameter is your tariff. You can use the following values:
 + 'flux': Octopus Flux, charging from 02:00 to 05:00
