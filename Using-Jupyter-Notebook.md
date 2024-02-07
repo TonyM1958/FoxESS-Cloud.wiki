@@ -59,23 +59,6 @@ Once the format is setup, CSV data can be copied out of Colaboratory (select the
 
 You can generate and upload up to 200 days at a time by changing or removing the parameters. After you copy and upload some data, you can edit the date and run it again to generate more CSV data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes.
 
-## Upload Daily data
-
-Before uploading data, you should add your PV Output credentials to the first cell:
-
-+ replace _pv_api_key_ with the API key you download from the PV Output Settings, API
-+ replace _pv_system_id_ with the System Id shown under PV Output, Settings, Registered Systems
-
-Re-run the first cell to update your settings.
-
-This cell generates PV Ouptut data for yesterday and today and uploads it directly to PV Output. For this to work, your PV Output API credentials need to be entered into the first cell and then run.
-
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/2a8e8f61-4353-4180-adf7-b592dfc25488">
-
-If you run this cell as is, it will upload complete data for yesterday and partial data for today. You can also set a specific date using d = 'YYYY-MM-DD'.
-
-There is a rate limit, so you can only do around 10 days at a time before the PV Output API starts to reject your uploads.
-
 ## Set Tariff
 
 Running this cell will configure your tariff and, for Agile, will fetch pricing data and calculate your best charging period:
@@ -138,6 +121,25 @@ Now, when you run the cell with charge_needed beteen 22:00 and 23:59, it should 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/fd5d31da-7051-4f36-9057-2bff66cb0364">
 
 charge_needed only gets your forecast after 22:00 so you don't run out of API calls if you run it at other times in the day. When run earlier, it forecasts your generation using your history for the last 3 days.
+
+## Upload Daily data to PV Output
+
+Before uploading data, you should add your PV Output credentials to the first cell:
+
++ replace _pv_api_key_ with the API key you download from the PV Output Settings, API
++ replace _pv_system_id_ with the System Id shown under PV Output, Settings, Registered Systems
+
+Re-run the first cell to update your settings.
+
+This cell generates PV Ouptut data for yesterday and today and uploads it directly to PV Output. For this to work, your PV Output API credentials need to be entered into the first cell and then run.
+
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/2a8e8f61-4353-4180-adf7-b592dfc25488">
+
+If you run this cell as is, it will upload complete data for yesterday and partial data for today. You can also set a specific date using d = 'YYYY-MM-DD'.
+
+There is a rate limit, so you can only do around 10 days at a time before the PV Output API starts to reject your uploads.
+
+
 
 ## Getting Battery Information
 
