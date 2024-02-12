@@ -43,7 +43,7 @@ The subsequent cells are specific to the different notebooks and actions you mig
 
 Simply run the cell to get your battery information. For example:
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/786eeee3-0948-4f67-b46c-2545863d7859">
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c86d6a24-928a-4ea0-bb4e-395809e6b992">
 
 ## Generate CSV upload data for PV Output (pvoutput.ipynb)
 
