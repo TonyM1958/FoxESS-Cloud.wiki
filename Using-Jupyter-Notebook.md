@@ -7,6 +7,7 @@ If you have access to any other Jupyter Lab runtime environment, the same code w
 A number of example notebooks are available [here](https://github.com/TonyM1958/FoxESS-Cloud/tree/main/notebooks). These include:
 + [battery.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/battery.ipynb): get information on your battery including cell voltage and temperatures
 + [pvoutput.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/pvoutput.ipynb): upload PV history data to pvoutput.org
++ [pvoutput_tou.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/pvoutput_tou.ipynb): upload PV history data to pvoutput.org (with tariff based time of use for import / export)
 + [daily.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/daily.ipynb): run daily to configure battery charging based on forecast PV generation and also upload data to pvoutput.org
 
 Click on the notebook(s) you wish to use, download the file (click the button in the top right hand corner of the page, shown below) and press your browser back button to return here.
@@ -45,7 +46,8 @@ Simply run the cell to get your battery information. For example:
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c86d6a24-928a-4ea0-bb4e-395809e6b992">
 
-## Generate CSV upload data for PV Output (pvoutput.ipynb)
+## Generate CSV upload data for PV Output
+*Relevant to:  pvoutput.ipynb, pvoutput_tou.ipynb*
 
 This cell will generate data in CSV format that you can upload to PV output:
 
@@ -68,7 +70,7 @@ Once the format is setup, CSV data can be copied out of Colaboratory (select the
 You can generate and upload up to 200 days at a time by changing or removing the parameters. After you copy and upload some data, you can edit the date and run it again to generate more CSV data for upload. PV Output has a limit of 1 CSV upload every 5 minutes so, if you try to upload again, you may be told to try again in a few minutes.
 
 ## Set Tariff
-*Relevant to: daily.ipynb*
+*Relevant to: daily.ipynb, pvoutput_tou.ipynb*
 
 Running this cell will configure your tariff and, for Agile, will fetch pricing data and calculate your best charging period:
 
