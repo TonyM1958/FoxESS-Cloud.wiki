@@ -1,6 +1,6 @@
 Information about how the new Fox App works
 
-## Battery Temperature
+## Battery Information
 
 
 ## Self Consumption
