@@ -1,4 +1,4 @@
-Information about how the new Fox App works
+Information based on frequent questions about how the new Fox App works.
 
 ## Production and Consumption
 
