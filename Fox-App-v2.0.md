@@ -10,3 +10,6 @@ The second statistic is Consumption: Consumption is amount of energy you used; G
 
 ## Battery Info
 
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/00ecace3-1a2e-4250-af7e-01b70dc02944.jpg" width=600>
+
+The new battery information screen now shows the lowest cell temperature, as opposed to the previous battery (BMS) temperature. This gives a much better measure of the actual operating temperature. The effect of temperature on battery performance is explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#battery-temperature)
