@@ -6,7 +6,7 @@ If you have access to any other Jupyter Lab runtime environment, the same code w
 
 A number of example notebooks are available [here](https://github.com/TonyM1958/FoxESS-Cloud/tree/main/notebooks). These include:
 + [battery.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/battery.ipynb): get information on your battery including cell voltage and temperatures
-+ [pvoutput.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/pvoutput.ipynb): upload PV history data to pvoutput.org, or use [pvoutput_tou.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/pvoutput_tou.ipynb) to upload PV history data to pvoutput.org including tariff based time of use for grid import / export
++ [pvoutput.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/pvoutput.ipynb): upload PV history data to pvoutput.org, or use [pvoutput_tou.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/pvoutput_tou.ipynb) to upload data with tariff based time of use for grid import / export
 + [daily.ipynb](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/notebooks/daily.ipynb): run daily to configure battery charging based on forecast PV generation and also upload data to pvoutput.org
 
 Click on the notebook(s) you wish to use, download the file (click the button in the top right hand corner of the page, shown below) and press your browser back button to return here.
