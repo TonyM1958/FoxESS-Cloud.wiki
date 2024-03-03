@@ -1,5 +1,5 @@
+## Open API Error Codes
 This table lists the Fox ESS Cloud error codes and the English language messages:
-
 
 | Error Code | Message |
 |----|----|
@@ -124,3 +124,9 @@ This table lists the Fox ESS Cloud error codes and the English language messages
 |**46204**|Charge pile offline|
 |**46205**|The charging pile serial number has been bound|
 |**46206**|Invalid Charge Pile Serial Number|
+
+## HTTP Error Codes
+HTTP response code are listed here: https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
+
+## Internal Error Codes
+HTTP response code 999 is reported by this module if an exception occurs during an HTTP requests. The reason describes the exception.
