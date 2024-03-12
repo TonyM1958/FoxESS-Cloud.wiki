@@ -28,10 +28,11 @@ Optional:
 + **PV_API_KEY** the API key created to allow data to be uploaded to your account in pvoutput.org e.g. "\<your api key\>"
 + **PV_SYSTEM_ID** the System ID for your PV output data e.g. "\<your system id\>"
 + **SOLCAST_API_KEY** the API key to access forecast data from the solcast.com account e.g. "\<your api key\>"
++ **PUSHOVER_USER_KEY** the user key to send messages to your pushover.net account e.g. "\<your user key\>"
 
 When you have finished, your Secrets should look like this:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e3411b50-5d99-4685-98f4-e2ecbca681ea)
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/0dfec32c-4829-4b2f-b519-2c18869089ad)
 
 ## Create a New Job
 
@@ -99,6 +100,17 @@ Click on 'Logs' and expand the main entry to see what happened:
 If there is an error, check your Secrets have been entered correctly (username and password) and also any changes to your Environment Variables.
 
 You can test your changes by going to Overview and clicking 'Start'.
+
+## Pushover
+Pushover is a short messaging app (up to 1024 characters) that can be installed on your Android or Apple phone or tablet. It looks like this:
+
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/81416dc2-dea7-40a1-8bfa-bbf2f4708131" width="800">
+
+You can register for an account at [pushover.net](https://pushover.net/) to get a user key.
+
+Download the Pushover app from the Google or Apple or App Stores for your phone or tablet. Pushover is a free 30-day trial with a cost of $5 per platform (up to 10 Android or 10 Apple devices) for a perpetual licence.
+
+Once you install the app and setup your user key, the jobs you run will send a summary to your Pushover account when they run.
 
 # Troubleshooting
 
