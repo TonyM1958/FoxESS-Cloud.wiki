@@ -1,6 +1,6 @@
 # Welcome to the FoxESS-Cloud wiki
 
-These pages contains information related to using the code. 
+These pages contain information related to using the code. 
 
 Please click on an item in the menu bar on the right hand side.
 
