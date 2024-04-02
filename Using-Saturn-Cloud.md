@@ -113,7 +113,7 @@ Pushover is a short messaging app (up to 1024 characters) that can be installed 
 <br><br>
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/81416dc2-dea7-40a1-8bfa-bbf2f4708131" width="800">
 <br><br>
-You can register for an account at [pushover.net](https://pushover.net/) to get a user key.
+You can register for an account at [pushover.net](https://pushover.net/) and get a user key.
 
 Download the Pushover app from the Google or Apple or App Stores for your phone or tablet. Pushover is a free 30-day trial with a cost of $5 per platform (up to 10 Android or 10 Apple devices) for a perpetual licence.
 
