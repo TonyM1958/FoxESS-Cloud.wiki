@@ -44,8 +44,7 @@ Click on New Job and then click 'Start from a recipe'. Go to [this page](https:/
 
 You should now be able to access the job in your Resource and see the overview:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f15f5019-fb3d-4161-999a-c75cafbf6ea2)
-
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/3f358a66-357c-48c2-9774-b6ced6756599)
 
 ## What does the job do?
 
@@ -90,8 +89,7 @@ Go to the Overview.
 
 Move the slider by 'Schedule' to On and click 'Start'. After a few minutes, the job should complete and look like this:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/52399614-521c-4518-90e8-ef8f1901bb16)
-
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/6fe416c0-e5af-4778-93f0-d557f60abaa4)
 
 Click on 'Logs' and expand the main entry to see what happened:
 
@@ -100,6 +98,16 @@ Click on 'Logs' and expand the main entry to see what happened:
 If there is an error, check your Secrets have been entered correctly (username and password) and also any changes to your Environment Variables.
 
 You can test your changes by going to Overview and clicking 'Start'.
+
+## Cron Schedule
+The time that the job runs is set by the Cron Schedule in the job details. You can alter this if you wish:
+
+![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/b1e217a7-2e08-4986-9563-bef5490846ea)
+
+The Cron Schedule consists of 5 elements, explained [here](https://pkg.go.dev/gopkg.in/robfig/cron.v2). Saturn Cloud system time is UTC, so the default schedule runs the job at 22:01 UTC every day. This means the job runs at 22:01 GMT in Winter time and 23:01 BST in Summer time by default.
+
+If you want the job to also run at 22:01 in Summer time, change 21 to 22 when the clocks go forward in Spring and revert to 22 when the clocks go back in Autumn. 
+
 
 ## Pushover
 Pushover is a short messaging app (up to 1024 characters) that can be installed on your Android or Apple phone or tablet. It looks like this:
