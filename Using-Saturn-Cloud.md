@@ -104,10 +104,9 @@ The time that the job runs is set by the Cron Schedule in the job details. You c
 
 ![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/b1e217a7-2e08-4986-9563-bef5490846ea)
 
-The Cron Schedule consists of 5 elements, explained [here](https://pkg.go.dev/gopkg.in/robfig/cron.v2). Saturn Cloud system time is UTC, so the default schedule runs the job at 22:01 UTC every day. This means the job runs at 22:01 GMT in Winter time and 23:01 BST in Summer time by default.
+The Cron Schedule consists of 5 elements, explained [here](https://en.wikipedia.org/wiki/Cron). Saturn Cloud's Cron runs with UTC system time so the default schedule runs the job at 22:01 UTC every day. This means, in the UK, the job will run at 22:01 in Winter time and 23:01 in Summer time.
 
-If you want the job to also run at 22:01 in Summer time, change 21 to 22 when the clocks go forward in Spring and revert to 22 when the clocks go back in Autumn. 
-
+If you want the job to run at 22:01 in Summer time, change the Cron Schedule from 22 to 21 when the clocks go forward in Spring and revert to 22 when the clocks go back in Autumn. 
 
 ## Pushover
 Pushover is a short messaging app (up to 1024 characters) that can be installed on your Android or Apple phone or tablet. It looks like this:
