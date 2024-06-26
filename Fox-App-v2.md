@@ -8,6 +8,8 @@ The first statistic is Production: Production is the amount of energy generated 
 
 The second statistic is Consumption: Consumption is amount of energy you used; Grid Purchase is the amount of energy you purchased from the grid. Self-sufficiency is simply the difference i.e. the amount of energy you consumed that did not come from the grid. In the chart above, 27% of my consumption did not come from the grid (and so, 73% did come from the grid).
 
+You can calculate system efficiency from the figures: the energy input is Production + Grid Purchase (56.0 + 272.7 = 328.7); the energy output is Export + Consumption (20.4 + 374.4 = 367.8). The difference is the system losses (
+
 ## Battery Info
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/00ecace3-1a2e-4250-af7e-01b70dc02944.jpg" width=600>
