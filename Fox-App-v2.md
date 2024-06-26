@@ -1,6 +1,7 @@
 Information based on frequent questions about how the new Fox App works.
 
 ## Production and Consumption
+![Screenshot_20240626-161114_FoxCloud20](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/6732eae4-246d-4672-aec4-62aaa2df9541)
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ef13ee84-765f-440e-96e7-a671b9bf3597.jpg" width=400>
 
