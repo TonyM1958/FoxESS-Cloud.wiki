@@ -1,11 +1,13 @@
 Information based on frequent questions about how the new Fox App works.
 
 <h2>Yield</h2>
-Fox uses different names and numbers in the their apps and web site that can cause confusion.
+Fox uses different metrics in their v1 and v2 apps and web site:
 
-+ Fox App v1 and the web site uses Total Yield. This is the energy output by the inverter, generated from the solar panels and battery.
++ Fox App v1 and the web site show Total Yield. This is the energy output by the inverter, generated from the solar panels and battery.
 
-+ Fox App v2 uses PV Yield and Production. These both refer purely to the energy input to the inverter from your solar panels.
++ Fox App v2 show PV Yield and Production. These both refer to the energy input to the inverter from your solar panels.
+
+Obviously, as these are measuring different things, the numbers are not the same.
 
 
 <h2>Production and Consumption</h2>
