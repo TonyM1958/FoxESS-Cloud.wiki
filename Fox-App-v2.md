@@ -35,3 +35,27 @@ The new battery information screen now shows the lowest cell temperature, as opp
 Fox has updated the way that Charge Times work in the App v2 so that you can enable / disable a time using the sliders shown above. Note that the sliders shown above do NOT enable / disable Charge from Grid; you need to enable / disable Charge from Grid by tapping on the time and changing the setting inside the time period.
 <br><br>
 When a time period is disabled, the time is cleared (00:00-00:00) and Charge from Grid is disabled, regardless of what is shown in the App. For a time period to be used, you must set the sliders shown above to Enable and then tap Submit.
+
+<h2>Problems setting schedules</h2>
+You may see the following errors when trying to set schedules:
+
++ Write Failure when trying to set a schedule that contains a period with Force Charge work mode
++ Parameter does not meet expectations when trying to set a schedule
+
+These errors occur after you have used Open API to configure a schedule (normally using Energy Stats, but through anything that uses Open API) and your inverter has been updated to firmware that allows you to set Max Soc as part of a schedule. This problem happens because Fox has updated the way they store schedules in the cloud but did not update Open API. As a result, using Open API corrupts the Fox API data and stops the Fox API from working.
+
+You can check for this problem by looking at the schedules that the Fox apps and web site display:
+
++ The Fox apps display Max Soc as 0% when only values between 10% and 100% are valid.
++ The Fox web site displays Max Soc as blank and will not allow you to save the schedules until you change all the time periods to a valid Max Soc. After you do this, you then get the error parameter does not meet expectations.
+
+There is a workaround for this:
+
++ Stop using Open API to configure schedules until this problem is fixed
++ After using Open API, wait 3 hours before using the Fox apps or we site
++ Configure a schedule that contains exactly 8 non over-lapping time periods, with valid values for all parameters. For example, 8 time periods that differ in times and do not overlap, set SelfUse work mode, 10% Min Soc, 100% Max Soc, 10% FDSoc and 0 FDPwr. Do not set any time segment with Force Charge work mode.
++ Submit this schedule and it should be accepted. Now, close the apps and re-open it, or refresh the web page and check that the values for Max Soc are read back correctly as 100%
+
+You have not reset the Fox back end by over-writing all of the corrupted time periods. Once you can read Max Soc correctly in the Fox apps, you should be able to set a schedule normally with fewer time periods and different work mode and Min Soc / Max Soc etc.
+
+If you use Open API again to set a schedule, you need to wait 3 hours again and repeat this process. You can use Open API normally for all other operations, including reading the schedules, as long as you do not try to save the schedules. Max Soc will not be displayed as Open API does not currently support reading this value.
