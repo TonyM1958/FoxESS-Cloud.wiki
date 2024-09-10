@@ -42,7 +42,17 @@ You may see the following errors when trying to set schedules:
 + Write Failure when trying to set a schedule that contains a period with Force Charge work mode
 + Parameter does not meet expectations when trying to set a schedule
 
-These errors occur after you have used Open API to configure a schedule (normally using Energy Stats, but through anything that uses Open API) and your inverter has been updated to firmware that allows you to set Max Soc as part of a schedule. This problem happens because Fox has updated the way they store schedules in the cloud but did not update Open API. As a result, using Open API corrupts the Fox API data and stops the Fox API from working.
+The second error may be because:
+
++ you have overlapping times or a time period that passes through midnight
++ Min SoC is not between 10 and 100
++ Fd SoC is less than Min SoC
++ Max SoC is not between 10 and 100 and higher than Min SoC
++ Fd Pwr is more than 6000 when using Force Discharge
+
+If all the parameters are correct, you may still get these errors after you have used Open API to configure a schedule (normally using Energy Stats, but through anything that uses Open API) and your inverter has been updated to firmware that allows you to set Max Soc as part of a schedule.
+
+This problem happens because Fox has updated the way they store schedules in the cloud but did not update Open API. As a result, using Open API corrupts the Fox API data and stops the Fox API from working.
 
 You can check for this problem by looking at the schedules that the Fox apps and web site display:
 
