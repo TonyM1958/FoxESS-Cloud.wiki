@@ -62,10 +62,10 @@ You can check for this problem by looking at the schedules that the Fox apps and
 There is a workaround for this:
 
 + Stop using Open API to configure schedules until this problem is fixed
-+ After using Open API, wait 3 hours before using the Fox apps or we site
++ After using Open API, wait up to 3 hours before using the Fox apps or web site
 + Configure a schedule that contains exactly 8 non over-lapping time periods, with valid values for all parameters. For example, 8 time periods that differ in times and do not overlap, set SelfUse work mode, 10% Min Soc, 100% Max Soc, 10% FDSoc and 0 FDPwr. Do not set any time segment with Force Charge work mode.
 + Submit this schedule and it should be accepted. Now, close the apps and re-open it, or refresh the web page and check that the values for Max Soc are read back correctly as 100%
 
-You have not reset the Fox back end by over-writing all of the corrupted time periods. Once you can read Max Soc correctly in the Fox apps, you should be able to set a schedule normally with fewer time periods and different work mode and Min Soc / Max Soc etc.
+You have now reset the Fox back end by over-writing all of the corrupted time periods. Once you can read Max Soc correctly in the Fox apps, you should be able to set a schedule normally with fewer time periods and different work mode and Min Soc / Max Soc etc.
 
-If you use Open API again to set a schedule, you need to wait 3 hours again and repeat this process. You can use Open API normally for all other operations, including reading the schedules, as long as you do not try to save the schedules. Max Soc will not be displayed as Open API does not currently support reading this value.
+If you use Open API again to set a schedule, you need to wait up to 3 hours again and repeat this process. You can use Open API normally for all other operations, including reading the schedules, as long as you do not try to save the schedules. Max Soc will not be displayed as Open API does not currently support reading this value.
