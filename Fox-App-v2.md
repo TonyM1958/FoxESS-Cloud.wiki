@@ -18,7 +18,7 @@ The first statistic is Production: Production is the amount of energy generated 
 <br><br>
 The second statistic is Consumption: Consumption is amount of energy you used; Grid Purchase is the amount of energy you purchased from the grid. Self-sufficiency is simply the difference i.e. the amount of energy you consumed that did not come from the grid. In the chart above, 99% of my consumption did not come from the grid (and so, 1% did come from the grid).
 <br><br>
-You can calculate system efficiency from the figures: the energy input is Production + Grid Purchase (698.5 + 2.3 = 700.8kWh); the energy output is Export + Consumption (373.3 + 264.1 = 637.4kWh); the difference between the input and output energy is the System Losses (63.4kWh); this is 9% of the input energy (63.4/700.8) so the system is 91% efficient.
+You can calculate system efficiency from the figures: the energy input is Production + Grid Purchase (698.5 + 2.3 = 700.8kWh); the energy output is Export + Consumption (373.3 + 264.1 = 637.4kWh); the difference between the input and output energy is the System Losses (63.4kWh); this is 9% of the input energy (63.4/700.8) so the system is 91% efficient. This assumes that the battery has the same charge at the beginning and end of the measurement period so it's best to do this using Monthly data. The variations in charge for Daily data are too great to give worthwhile results.
 <br><br>
 Note: if you have more than 1 inverter, the Consumption is not measured correctly and you cannot work out your Consumption or System Losses from the data presented by Fox.
 
@@ -35,6 +35,25 @@ The new battery information screen now shows the lowest cell temperature, as opp
 Fox has updated the way that Charge Times work in the App v2 so that you can enable / disable a time using the sliders shown above. Note that the sliders shown above do NOT enable / disable Charge from Grid; you need to enable / disable Charge from Grid by tapping on the time and changing the setting inside the time period.
 <br><br>
 When a time period is disabled, the time is cleared (00:00-00:00) and Charge from Grid is disabled, regardless of what is shown in the App. For a time period to be used, you must set the sliders shown above to Enable and then tap Submit.
+
+<h2>Agile Integration</h2>
+Fox has added a tab for Agile Integration into the App under Mode Scheduler. This is configured with your Octopus account information so it can lookup pricing. The integration provides 2 modes of operating:
+<br><br>
+
++ price: charging slots are setup when the price drops below a trigger price each day
++ time: a fixed number of 30 minute charging slots are setup using the lowest prices available each day
+
+When you enable the Agile Integration, Fox takes over control of the your inverter from the cloud. The inverter is set into schedule mode and schedules are downloaded and updated by Fox. When you do this, you are locked out of making changes. This means you can no longer make:
+
++ changes in work mode
++ changes in Min Soc and Min Soc On Grid
++ setting charge times
+
+In addition to this, the way the Agile Integration operates is very crude. For example, if you set price mode and the price is not met, your battery will not be charged and you will left with an empty battery on dull days. If you use time mode, the battery will charge for a fixed amount of time every day, regardless of the price and whether you need to charge or not. During the charge times, your house load will also be running from the grid. Prices may not be completely correct, as the integration also uses a fixed region when getting prices.
+
+Because of these issues, in my opinion, you should not configure Agile Integration for your inverter. If you have done this and want to disable it, you need to remove your Octopus account information from the app / web site.
+
+For an alternative, have a look at 'daily.ipynb' <a href="https://github.com/TonyM1958/FoxESS-Cloud/wiki/Using-Jupyter-Notebook">here</a>. You can also run this as a scheduled job using Saturn Cloud as described <a href="https://github.com/TonyM1958/FoxESS-Cloud/wiki/Using-Saturn-Cloud">here</a>
 
 <h2>Problems setting schedules</h2>
 You may see the following errors when trying to set schedules:
