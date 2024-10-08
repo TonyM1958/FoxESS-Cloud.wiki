@@ -36,6 +36,12 @@ Fox has updated the way that Charge Times work in the App v2 so that you can ena
 <br><br>
 When a time period is disabled, the time is cleared (00:00-00:00) and Charge from Grid is disabled, regardless of what is shown in the App. For a time period to be used, you must set the sliders shown above to Enable and then tap Submit.
 
+<h2>Times are incorrect</h2>
+
+The times in the power and SoC charts in the App do not use the same time axes, so it may look like the times are wrong. If you tapthe chart, a dotted line appears and the time is shown. Note that the dotted line that denotes the times is in different places on the top and bottom chart.
+
+<img src="https://github.com/user-attachments/assets/1cdf8371-6101-4947-9451-667112fae0a0.jpg" width=600>
+
 <h2>Agile Integration</h2>
 Fox has added a tab for Agile Integration into the App under Mode Scheduler. This is configured with your Octopus account information so it can lookup pricing. The integration provides 2 modes of operating:
 <br><br>
