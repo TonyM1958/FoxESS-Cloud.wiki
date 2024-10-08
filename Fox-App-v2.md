@@ -38,9 +38,10 @@ When a time period is disabled, the time is cleared (00:00-00:00) and Charge fro
 
 <h2>Times are incorrect</h2>
 
-The times in the power and SoC charts in the App do not use the same time axes, so it may look like the times are wrong. If you tapthe chart, a dotted line appears and the time is shown. Note that the dotted line that denotes the times is in different places on the top and bottom chart.
+The times in the power and SoC charts in the App do not use the same time axes, so it may look like the times are wrong. If you tap the chart, a dotted line appears and the time is shown. Note that the dotted line that denotes the times is in different places on the top and bottom chart.
 
-<img src="https://github.com/user-attachments/assets/1cdf8371-6101-4947-9451-667112fae0a0.jpg" width=600>
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8b743447-1631-4e68-a494-209132b748c2.jpg" width=600>
+<br><br>
 
 <h2>Agile Integration</h2>
 Fox has added a tab for Agile Integration into the App under Mode Scheduler. This is configured with your Octopus account information so it can lookup pricing. The integration provides 2 modes of operating:
