@@ -38,7 +38,7 @@ When a time period is disabled, the time is cleared (00:00-00:00) and Charge fro
 
 <h2>Times are incorrect</h2>
 
-The times in the power and SoC charts in the App do not use the same time axes, so it may look like the times are wrong. If you tap the chart, a dotted line appears and the time is shown. Note that the dotted line that denotes the times is in different places on the top and bottom chart.
+The times in the power and SoC charts in the App do not use the same time axes, so it may look like the times are wrong. If you tap the chart, a dotted line appears and the time is shown. Note that the dotted line that denotes the times is in different places on the top and bottom chart and do not line up correctly with the time shown.
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8b743447-1631-4e68-a494-209132b748c2.jpg" width=600>
 <br><br>
