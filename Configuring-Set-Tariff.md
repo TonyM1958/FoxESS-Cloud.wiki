@@ -38,23 +38,6 @@ Region codes include:
 + 'N' = Southern Scotland
 + 'P' = Northern Scotland
 
-
-## Agile
-
-Pricing for tomorrow is updated around 5pm each day. If run before this time, prices from yesterday are used. By default, prices for tomorrow are fetched after 5pm. The setting for this is:
-+ f.agile_update_time = 17
-
-The best charging period is determined based on the weighted average of the 30 minute prices over the duration. The default is flat (all prices are weighted equally, except the last slot, which is pro rata to the charge duration used). You can over-ride the default weighting by providing a list of 30 minute values to apply.
-
-## Customising the Times
-
-set_tariff() can configure multiple off-peak and peak periods for any tariff using the 'times' parameter. Times is a list of tuples containing values for key, 'start', 'end' and optional 'force'.
-+ recongnised keys are: 'off_peak1', 'off_peak2', 'off_peak3', 'off_peak4', 'peak1', 'peak2'
-+ a tuple containing a key with no values will remove the time period from the tariff.
-
-For example, this parameter configures an AM charging period between 11pm and 8am and a PM charging period between 12 noon and 4pm and removes the time period 'peak2':
-+ times=[("off_peak1", "23:00", "8:00"), ("off_peak2", "12:00", "16:00"), ("peak2")]
-
 ## Configuring Strategies
 
 Strategies are used to change the work mode of the inverter over time, when timed_mode is set to 1 or 2:
@@ -70,7 +53,7 @@ The 'strategy' parameter configures the times when work modes will be changed. T
 
 For example, this line configures the inverter for SelfUse between 7am and noon and FeedIn between 4pm and 7pm:
 ```
-f.set_tariff('agile', region='H', strategy = [{'start': 7, 'end': 12, 'mode': 'SelfUse'}, {'start': 16, 'end': 19, 'mode': 'FeedIn'}])
+f.set_tariff( ..., strategy = [{'start': 7, 'end': 12, 'mode': 'SelfUse'}, {'start': 16, 'end': 19, 'mode': 'FeedIn'}], ... )
 ```
 
 ## Plunge Pricing
@@ -84,5 +67,14 @@ The parameters are:
 For example, these parameters set the price threshold to 3p/kWh between 7am and 7pm and 10p/kWh between 7pm and 7am. This reduces the use of plunge slots in the day, when PV generation is more likely to be active.
 
 ```
-f.set_tariff('agile', region='H', plunge_prices = [3, 10])
+f.set_tariff( ..., plunge_prices = [3, 10], ... )
 ```
+
+## Customising the Times
+
+Multiple off-peak and peak periods can be configured using the 'times' parameter. Times is a list of tuples containing values for key, 'start', 'end' and optional 'hold'.
++ recongnised keys are: 'off_peak1', 'off_peak2', 'off_peak3', 'off_peak4', 'peak1', 'peak2'
++ a tuple containing a key with no values will remove the time period from the tariff.
+
+For example, this parameter configures an AM charging period between 11pm and 8am and a PM charging period between 12 noon and 4pm and removes the time period 'peak2':
++ times=[("off_peak1", "23:00", "8:00"), ("off_peak2", "12:00", "16:00"), ("peak2")]
