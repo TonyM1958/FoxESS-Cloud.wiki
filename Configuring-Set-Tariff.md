@@ -74,7 +74,7 @@ When a list of prices is used, the values are spread over 24 hours starting with
 + if 3 prices are provided, each covers 8 hours so the time slots are 7am-3pm, 3pm-11pm and 11pm-7am
 + with 4 prices, each covers 6 hours so the time periods are 7am-1pm, 1pm-7pm, 7pm-1am, 1am-7am etc
 
-For example, these parameters set the price threshold to 3p/kWh between 7am and 7pm and 10p/kWh between 7pm and 7am. This reduces the use of plunge slots in the day, when PV generation is more likely to be active.
+For example, these parameters set the price threshold to 3p/kWh between 7am and 7pm and 10p/kWh between 7pm and 7am. The aim is to increases the likelyhood of plunge slots at night without more adding more day time plunge slots as these could conflict with PV generation, stop the battery being used and cause clipping.
 
 ```
 f.set_tariff( ..., plunge_pricing = [3, 10], ... )
