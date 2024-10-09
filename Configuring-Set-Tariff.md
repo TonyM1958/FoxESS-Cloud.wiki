@@ -53,7 +53,10 @@ The 'strategy' parameter configures the times when work modes will be changed. T
 
 For example, this line configures the inverter for SelfUse between 7am and noon and FeedIn between 4pm and 7pm:
 ```
-f.set_tariff( ..., strategy = [{'start': 7, 'end': 12, 'mode': 'SelfUse'}, {'start': 16, 'end': 19, 'mode': 'FeedIn'}], ... )
+f.set_tariff( ..., strategy = [
+    {'start': 7, 'end': 12, 'mode': 'SelfUse'},
+    {'start': 16, 'end': 19, 'mode': 'FeedIn'}],
+ ... )
 ```
 
 ## Plunge Pricing
