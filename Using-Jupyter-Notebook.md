@@ -74,7 +74,7 @@ You can generate and upload up to 200 days at a time by changing or removing the
 
 Running this cell will configure your tariff and, for Agile, will fetch pricing data and calculate your best charging period:
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e31b3732-c578-403b-bd69-a881c9421586">
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/4a0dd3c7-65aa-4768-8684-9682f104fd30">
 
 You can use a short, unique name for the tariff, such as 'flux', 'agile', 'cosy' or 'go'. If you are in a different region, set your code as follows:
 
@@ -100,7 +100,9 @@ By default, this cell just reports the pricing and charging period. If you want 
 
 Running this cell in the notebook will check for data from your inverter and get information about your battery, generation and consumption and work out if you need to enable charging from grid:
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/e851b00a-2ce4-4c1b-8144-61f3f6ae3d4c">
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f3e80b1f-f9cf-4205-ad4e-070044aeff4e">
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/cb5d1999-af3f-49e2-ae79-d69f4f80280f">
+
 
 There are various parameters you can set in this cell to adjust how it works (that are described [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)). To start with, just run it with the default parameters and it will try to analyse your system, your battery state, your generation and consumption and advise whether you need to charge, as shown in the example above.
 
