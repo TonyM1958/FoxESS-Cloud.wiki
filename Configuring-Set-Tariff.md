@@ -1,4 +1,4 @@
-set_tariff() is used to setup the tariff details to be used that determine the charge times, peak and off-peak times and prices and other parameters.
+set_tariff() is used to set the tariff details that determine the charge times, peak and off-peak times and prices and other parameters.
 
 ## Tariffs
 
