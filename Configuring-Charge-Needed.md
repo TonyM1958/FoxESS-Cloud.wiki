@@ -23,7 +23,6 @@ Contingency allows you to vary how conservative the battery charging is. Conting
 
 The setting for charge_needed is 'contingency' and the default value is [15,10,5,10], which means 15% in Winter (Dec, Jan, Feb), 10% in Spring (Mar, Apr, May), 5% in Summer (Jun, Jul, Aug) and 10% in Autumn (Sep, Oct, Nov).
 
-## Special Contingency
 There are days when consumption might vary more than normal, so charge_needed() has a facility for 'special_days' and 'special_contingency'. Special days are a list of MM-DD values that should use special contingency.
 
 The default values for special days are ['12-25', 12-26', '01-01'] and special contingency is 33 (33%).
