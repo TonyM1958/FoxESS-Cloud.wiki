@@ -76,24 +76,7 @@ Running this cell will configure your tariff and, for Agile, will fetch pricing 
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/4a0dd3c7-65aa-4768-8684-9682f104fd30">
 
-You can use a short, unique name for the tariff, such as 'flux', 'agile', 'cosy' or 'go'. If you are in a different region, set your code as follows:
-
-+ 'A' = Eastern England
-+ 'B' = East Midlands
-+ 'C' = London
-+ 'D' = Merseyside and Northern Wales
-+ 'E' = West Midlands
-+ 'F' = North Eastern England
-+ 'G' = North Western England
-+ 'H' = Southern England (default)
-+ 'J' = South Eastern England
-+ 'K' = Southern Wales
-+ 'L' = South Western England
-+ 'M' = Yorkshire
-+ 'N' = Southern Scotland
-+ 'P' = Northern Scotland
-
-By default, this cell just reports the pricing and charging period. If you want to also set the active tariff, remove the parameter 'update=0'.
+More information on configuring tariffs and how they work is provided [here](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Configuring-Set-Tariff)
 
 ## Charge Needed
 *Relevant to: daily.ipynb*
