@@ -100,7 +100,7 @@ By default, this cell just reports the pricing and charging period. If you want 
 
 Running this cell in the notebook will check for data from your inverter and get information about your battery, generation and consumption and work out if you need to enable charging from grid:
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f3e80b1f-f9cf-4205-ad4e-070044aeff4e">
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ac3bc593-1e83-4aa6-aa76-f300c15354b2">
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/cb5d1999-af3f-49e2-ae79-d69f4f80280f">
 
 
