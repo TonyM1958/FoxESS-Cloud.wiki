@@ -59,6 +59,8 @@ f.set_tariff( ..., strategy = [
  ... )
 ```
 
+Strategies can include periods for Force Charge and Force Discharge if required. It is best not to put Force Charge times into the strategy unless absolutely necessary as this will reduce the ability of charge_needed() to configure optimal charge times.
+
 ## Plunge Pricing
 
 Plunge pricing allows for the automatic configuration of charging periods when Agile prices are low.
