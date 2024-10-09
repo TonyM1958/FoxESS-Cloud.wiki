@@ -72,7 +72,7 @@ The parameters are:
 For example, these parameters set the price threshold to 3p/kWh between 7am and 7pm and 10p/kWh between 7pm and 7am. This reduces the use of plunge slots in the day, when PV generation is more likely to be active.
 
 ```
-f.set_tariff( ..., plunge_prices = [3, 10], ... )
+f.set_tariff( ..., plunge_pricing = [3, 10], ... )
 ```
 
 ## Customising the Times
