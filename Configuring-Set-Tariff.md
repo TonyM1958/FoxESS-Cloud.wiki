@@ -20,7 +20,7 @@ The first parameter for set_tariff() selects from a list of different pre-config
 Custom periods can be configured for specific times if required:
 + Custom: off-peak from 02:00 to 05:00, peak from 16:00 to 18:59, forecasts from 22:00 to 23:59
 
-##Region
+## Region
 
 Region codes include:
 + 'A' = Eastern England
@@ -38,19 +38,6 @@ Region codes include:
 + 'N' = Southern Scotland
 + 'P' = Northern Scotland
 
-
-
-
-
-```
-f.set_tariff('agile', product, region, times, forecast_times, strategy, update, weighting, time_shift)
-```
-
-This gets the latest 30 minute pricing and uses this to work out the best off peak charging period.
-+ forecast_times: a list of times when a forecast can be obtained from Solcast / forecast.solar, aligned with the host system time
-+ strategy: an optional list of times and work modes (see below)
-+ plunge_price: list of prices in p/kWh when plunge pricing is used (see below). The default is [0, 5].
-+ plunge_slots: the number of 30 minute slots to use for plunge pricing. The default is 6, allowing up to 3 hours.
 
 ## Agile
 
