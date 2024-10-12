@@ -31,6 +31,7 @@ Edit the file to add your details. Make sure you keep the double quotes around e
 
 + replace _my.fox_username_ with the username of your Fox account (if required)
 + replace _my.fox_password_ with the password of your Fox account (if required)
++ replace _my.api_key_ with your Open API key (if required)
 + replace _my.fox_device_sn_ with the serial number of the inverter you want to connect to
 
 Save your file using the Colaboratory menu: File, Save or Ctrl+S
