@@ -24,11 +24,11 @@ Right click on a notebook in Google Drive or click the 3 dots shown on the left 
 
 You see a screen similar to this:
 
-![image](https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c7816b24-3464-43c9-a81a-31d9acf0f11e)
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c1eb8ea4-1add-4174-9162-d4068465a5c9" width=800>
+
 
 Edit the file to add your details. Make sure you keep the double quotes around each item or you will get a syntax error. Newer notebooks use your Fox account API key, while some older notebooks use your Fox username and password. Add the relevant details:
 
-+ replace _my.api_key_ with the API key for your Fox account (if required)
 + replace _my.fox_username_ with the username of your Fox account (if required)
 + replace _my.fox_password_ with the password of your Fox account (if required)
 + replace _my.fox_device_sn_ with the serial number of the inverter you want to connect to
@@ -38,6 +38,12 @@ Save your file using the Colaboratory menu: File, Save or Ctrl+S
 Run the code in the first cell by clicking the 'play' button or clicking on the cell and pressing Shift+Enter. If there are no errors, you now have a working environment that can access your Fox Cloud data. If there are errors, see the trouble shooting information below.
 
 The subsequent cells are specific to the different notebooks and actions you might want to take. Review the following sections, where they are relevant and then run the cell to perform the action.
+
+If you have more than 1 inverter and use Meter2/CT2 to monitor the second inverter, the load energy values provided by Fox may be wrong. If this is the case, uncomment this line and the script will re-integrate your load power to give more accurate load energy values:
+
+```
+f.integrate_load_power = 1
+```
 
 ## Getting Battery Information
 *Relevant to : battery.ipynb*
