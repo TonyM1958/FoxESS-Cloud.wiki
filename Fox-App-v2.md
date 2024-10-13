@@ -36,6 +36,12 @@ Fox has updated the way that Charge Times work in the App v2 so that you can ena
 <br><br>
 When a time period is disabled, the time is cleared (00:00-00:00) and Charge from Grid is disabled, regardless of what is shown in the App. For a time period to be used, you must set the sliders shown above to Enable and then tap Submit.
 
+<h2>Unsupported Function Code</h2>
+
+When you try to change Min Soc On Grid (Battery Reserve), Min Soc or Work Mode, you may get the error "Unsupported Function Code". This happens when Mode Scheduler is Enabled and is because those settings are currently being controlled via the schedules and cannot be changed. To make changes, you must set Mode Scheduler to Disabled.
+
+You may also get this error when setting Charge Times. It's the same reason, you cannot set Charge Times when Mode Scheduler is enabled as the schedules are controlling charging. In addition, when Mode Scheduler is enabled, any Charge Times that you have set will be removed from the inverter.
+
 <h2>Times are incorrect</h2>
 
 The times in the power and SoC charts in the App do not use the same time axes, so it may look like the times are wrong. If you tap the chart, a dotted line appears and the time is shown. Note that the dotted line that denotes the times is in different places on the top and bottom chart and do not line up correctly with the time shown.
