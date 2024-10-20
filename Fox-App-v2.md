@@ -3,7 +3,7 @@ Information based on frequent questions about how the new Fox App works.
 <h2>Yield</h2>
 Fox uses different metrics in their v1 and v2 apps and web site:
 
-+ Fox App v1 and the web site show Total Yield. This is the energy output by the inverter, generated from the solar panels and battery.
++ Fox App v1 and the web site show Total Yield. This is the energy output by the inverter, generated from the solar panels and battery. The yield is used as the basis for the inverter revenue shown. This is just a notional figure indicating Return On Investment (ROI).
 
 + Fox App v2 show PV Yield and Production. These both refer to the energy input to the inverter from your solar panels.
 
