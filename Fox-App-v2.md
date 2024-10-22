@@ -1,4 +1,4 @@
-Information based on frequent questions about how the new Fox App works.
+Information based on frequent questions about how the new Fox App works. For a quick tour of the app, go to Me, Links and select the Tutorials tab.
 
 <h2>Yield</h2>
 Fox uses different metrics in their v1 and v2 apps and web site:
