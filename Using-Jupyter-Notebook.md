@@ -151,6 +151,11 @@ This cell get your PV production data for yesterday and displays the amount gene
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/f417a671-0b0c-4989-8dbc-6c334053b876.jpg">
 
+If you have more than 2 PV strings, you can amend the list of PV Power variables that are fetched to include additional strings. For example, if you have 4 PV strings:
+
+```
+v=['pv1Power', 'pv2Power', 'pv3Power', 'pv4Power']
+```
 
 ## Troubleshooting
 
