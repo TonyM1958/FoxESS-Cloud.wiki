@@ -51,6 +51,7 @@ The times in the power and SoC charts in the App do not use the same time axes, 
 
 <h2>Deleted time segments come back</h2>
 Fox holds up to 8 time segments that can be enabled or disabled. When you save a schedule, previously used time segments are set to disabled but are not deleted.
+<br><br>
 
 This means, when you reload your schedule, you may see a mix of enabled and disabled time segments. The disabled time segments can be random and confusing. If you swipe left on a disabled time segment, it can be deleted to clean up what you see.
 
