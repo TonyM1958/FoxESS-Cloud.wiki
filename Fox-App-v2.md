@@ -49,6 +49,11 @@ The times in the power and SoC charts in the App do not use the same time axes, 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8b743447-1631-4e68-a494-209132b748c2.jpg" width=600>
 <br><br>
 
+<h2>Deleted time segments come back</h2>
+Fox holds up to 8 time segments that can be enabled or disabled. When you save a schedule, previously used time segments are set to disabled but are not deleted.
+
+This means, when you reload your schedule, you may see a mix of enabled and disabled time segments. The disabled time segments can be random and confusing. If you swipe left on a disabled time segment, it can be deleted to clean up what you see.
+
 <h2>Agile Integration</h2>
 Fox has added a tab for Agile Integration into the App under Mode Scheduler. This is configured with your Octopus account information so it can lookup pricing. The integration provides 2 modes of operating:
 <br><br>
