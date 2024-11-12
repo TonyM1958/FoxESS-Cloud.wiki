@@ -90,22 +90,11 @@ The second error may be because:
 + Max SoC is not between 10 and 100 and higher than Min SoC
 + Fd Pwr is more than 6000 when using Force Discharge
 
-If all the parameters are correct, you may still get these errors after you have used Open API to configure a schedule (normally using Energy Stats, but through anything that uses Open API) and your inverter has been updated to firmware that allows you to set Max Soc as part of a schedule.
+If all the parameters are correct, you may still get these errors when you use Open API to configure a schedule (normally using Energy Stats, but through anything that uses Open API) and your inverter has been updated to firmware that allows you to set Max Soc as part of a schedule.
 
-This problem happens because Fox has updated the way they store schedules in the cloud but did not update Open API. As a result, using Open API corrupts the Fox API data and stops the Fox API from working.
-
-You can check for this problem by looking at the schedules that the Fox apps and web site display:
+This problem happens because Fox has updated the way they store schedules in the cloud but did not update Open API. You can check for this problem by looking at the schedules that the Fox apps and web site display:
 
 + The Fox apps display Max Soc as 0% when only values between 10% and 100% are valid.
 + The Fox web site displays Max Soc as blank and will not allow you to save the schedules until you change all the time periods to a valid Max Soc. After you do this, you then get the error parameter does not meet expectations.
 
-There is a workaround for this:
-
-+ Stop using Open API to configure schedules until this problem is fixed
-+ After using Open API, wait up to 3 hours before using the Fox apps or web site
-+ Configure a schedule that contains exactly 8 non over-lapping time periods, with valid values for all parameters. For example, 8 time periods that differ in times and do not overlap, set SelfUse work mode, 10% Min Soc, 100% Max Soc, 10% FDSoc and 0 FDPwr. Do not set any time segment with Force Charge work mode.
-+ Submit this schedule and it should be accepted. Now, close the apps and re-open it, or refresh the web page and check that the values for Max Soc are read back correctly as 100%
-
-You have now reset the Fox back end by over-writing all of the corrupted time periods. Once you can read Max Soc correctly in the Fox apps, you should be able to set a schedule normally with fewer time periods and different work mode and Min Soc / Max Soc etc.
-
-If you use Open API again to set a schedule, you need to wait up to 3 hours again and repeat this process. You can use Open API normally for all other operations, including reading the schedules, as long as you do not try to save the schedules. Max Soc will not be displayed as Open API does not currently support reading this value.
+The workaround for this is to avoid using Open API to configure schedules with Force Charge until this problem is fixed.
