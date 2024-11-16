@@ -26,7 +26,9 @@ Note: if you have more than 1 inverter, the Consumption is not measured correctl
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/00ecace3-1a2e-4250-af7e-01b70dc02944.jpg" width=600>
 <br><br>
-The new battery information screen now shows the lowest cell temperature, as opposed to the previous Battery Tempeerature (which was the BMS electronic temperature, up to 10C higher than the cell temperature). This nowgives a much better measure of the actual cell operating temperatures. The effect of temperature on battery performance is explained <a href="https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#battery-temperature">here</a>. Within a stack of batteries, the lowest cell temperature is usually the bottom battery and temperatures rise by a few degrees as you go up the stack.
+The new battery information screen now shows the lowest cell temperature, as opposed to the previous Battery Tempeerature (which was the BMS electronic temperature, up to 10C higher than the cell temperature). This nowgives a much better measure of the actual cell operating temperatures. The effect of temperature on battery performance is explained <a href="https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#battery-temperature">here</a>.
+<br><br>
+Within a stack of batteries, the lowest cell temperature is usually the bottom battery and temperatures rise by a few degrees as you go up the stack.
 <br><br>
 If your battery cells are cold, it may not charge or discharge as fast as expected because the current is limited. You can check what the current limits are in the app by tapping the inverter on the home page and then tapping Detailed Parameters and selecting Battery Information. You will see a screen like this:
 <br><br>
