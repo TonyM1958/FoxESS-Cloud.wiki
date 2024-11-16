@@ -36,6 +36,8 @@ If your battery cells are cold, they may not charge or discharge as fast as expe
 <br><br>
 The Battery temperature shown is the current lowest cell temperature. The Max charging and Max discharging current are the limits the BMS has set. To work out the effective battery charge power, multiple the Max charge current by the Battery voltage. Note that the BMS also limits the charging current when the battery SoC is above 97%, so you may also reduced charging due to this as well.
 
+When setting charge times in winter, it's important to allow time for the battery to heat up and also charge at reduced power. This oftens means you need to double the time you would normally allow for charging.
+
 <h2>Force Charge Times</h2>
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/14e52986-16f4-4fbc-a8e3-da8fd965573a.jpg" width=400>
