@@ -105,7 +105,7 @@ If all the parameters are correct, you may still get these errors when you use O
 This problem happens because Fox has updated the way they store schedules in the cloud but did not update Open API. You can check for this problem by looking at the schedules that the Fox apps and web site display:
 
 + The Fox apps display Max Soc as 0% when only values between 10% and 100% are valid.
-+ The Fox web site displays Max Soc as blank and will not allow you to save the schedules until you change all the time periods to a valid Max Soc. After you do this, you then get the error parameter does not meet expectations.
++ The Fox web site displays Max Soc as blank and will not allow you to save the schedules until you change all the time periods to a valid Max Soc. After you do this, the page refreshes and Max Soc is blank again.
 
 The workaround for this is to avoid using Open API to configure schedules with Force Charge until this problem is fixed. If you have already used Open API to set a schedule, you may need to do this using the Fox apps or web site:
 
