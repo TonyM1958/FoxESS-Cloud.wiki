@@ -100,16 +100,18 @@ The second error may be because:
 + Max SoC is not between 10 and 100 and higher than Min SoC
 + Fd Pwr is more than 6000 when using Force Discharge
 
-If all the parameters are correct, you may still get these errors when you use Open API to configure a schedule (normally using Energy Stats, but through anything that uses Open API) and your inverter has been updated to firmware that allows you to set Max Soc as part of a schedule.
+If all the parameters are correct, you may still get the write failure error when you use Open API to configure a schedule (normally using Energy Stats, but through anything that uses Open API) and your inverter has been updated to firmware that allows you to set Max Soc as part of a schedule.
 
 This problem happens because Fox has updated the way they store schedules in the cloud but did not update Open API. You can check for this problem by looking at the schedules that the Fox apps and web site display:
 
-+ The Fox apps display Max Soc as 0% when only values between 10% and 100% are valid.
-+ The Fox web site displays Max Soc as blank and will not allow you to save the schedules until you change all the time periods to a valid Max Soc. After you do this, the page refreshes and Max Soc is blank again.
++ The Fox apps display Max Soc as 0% when only values between 10% and 100% are valid. You have to change Max Soc to 100% before you can save the schedule. After you save and refresh the page, the Max Soc values go back to 0%.
++ The Fox web site displays Max Soc as blank and will not allow you to save the schedules until you change all the time periods to a valid Max Soc. After you save the schedule, the page refreshes and Max Soc is blank again.
 
-The workaround for this is to avoid using Open API to configure schedules with Force Charge until this problem is fixed. If you have already used Open API to set a schedule, you may need to do this using the Fox apps or web site:
+The workaround for this is to avoid using Open API to configure schedules with Force Charge until this problem is fixed.
 
-+ Wait up to 3 hours before trying to set a schedule
-+ Set a dummy schedule with 8 time segments, all with different times with SelfUse work mode and min soc.
-+ Refresh the home page in the app and check that Max Soc is displayed correctly. If the value is 0 or blank, you need to wait longer before you will be able to set all 8 segments without getting an error.
-+ When Max Soc displays correctly, you can remove the dummy schedule times and set your schedule times.
+If you have used Open API to set a schedule, you need to do the following to get your schedules to work again using the Fox apps or web site:
+
++ Wait up to 3 hours before trying to set a schedule in the Fox apps or web site.
++ Setup a dummy schedule with exactly 8 time segments, all with different, non-overlapping times, SelfUse work mode, 10% min soc, 10% FD Soc and 0 FD Pwr. Save this schedule.
++ Refresh the home page in the app and check that Max Soc is displayed correctly. If the value is 0 or blank, you need to wait longer and then set all 8 segments again.
++ When Max Soc displays correctly after a refresh, you can remove the dummy schedule times and set your desired schedule times and modes.
