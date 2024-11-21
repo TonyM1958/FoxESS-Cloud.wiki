@@ -22,6 +22,19 @@ You can calculate system efficiency from the figures: the energy input is Produc
 <br><br>
 Note: if you have more than 1 inverter, the Consumption is not measured correctly and you cannot work out your Consumption or System Losses from the data presented by Fox.
 
+<h2>Total Revenue</h2>
+Fox displays a Total Revenue figure in Fox app v2 that is different to the Total Income figure shown in Fox app v1 and the cloud web site.
+<br><br>
+Both of these are based on the Feed In or Unit Income value you set in your site (or plant) settings. I have this set to 15p/kWh.
+<br><br>
+The figures displayed are calculated based on the energy counters held by the inverter. These start at 0 when you system is installed and count up through the life of your inverter. Here are examples of my current counter values (as read directly from my inverter over Modbus):
+<br><br>
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/61dde2db-0206-470c-b972-d98761c19d5c.jpg" width=400>
+<br><br>
+In Fox app v1 and the web site, the Total Income is based on the total energy output by the inverter to date (shown as Total Yield in the app and called Output Energy Total above). In my case, this reads 10,973.3kWh and so the Total Income shown in the app and web site is £1,645.9 (10,973.3 x 0.15).
+<br><br>
+In Fox app v2, the Total Revenue is based on the total PV energy generated to date (Lifetime Production in the app and called From Solar above). In my case, this reads 9,668.9kWh and so the Total Revenue shown in the app is £1,450.3 (9688.9 x 0.15).
+
 <h2>Battery Info</h2>
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/00ecace3-1a2e-4250-af7e-01b70dc02944.jpg" width=400>
