@@ -33,7 +33,7 @@ The figures displayed are calculated based on the energy counters held by the in
 <br><br>
 In Fox app v1 and the web site, the Total Income is based on the total energy output by the inverter to date (shown as Total Yield in the app and called Output Energy Total above). In my case, this reads 10,973.3kWh and so the Total Income shown in the app and web site is £1,645.9 (10,973.3 x 0.15).
 <br><br>
-In Fox app v2, the Total Revenue is based on the total PV energy generated to date (Lifetime Production in the app and called From Solar above). In my case, this reads 9,668.9kWh and so the Total Revenue shown in the app is £1,450.3 (9688.9 x 0.15).
+In Fox app v2, the Total Revenue is based on the total PV energy generated to date (Lifetime Production in the app and called From Solar above). In my case, this reads 9,668.9kWh and so the Total Revenue shown in the app is £1,450.3 (9668.9 x 0.15).
 
 <h2>Battery Info</h2>
 
