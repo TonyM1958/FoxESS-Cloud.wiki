@@ -29,7 +29,7 @@ Both of these are based on the Feed In or Unit Income value you set in your site
 <br><br>
 The figures displayed are calculated based on the energy counters held by the inverter. These start at 0 when you system is installed and count up through the life of your inverter. Here are examples of my current counter values (as read directly from my inverter over Modbus):
 <br><br>
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/61dde2db-0206-470c-b972-d98761c19d5c.jpg" width=400>
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/61dde2db-0206-470c-b972-d98761c19d5c.jpg" width=480>
 <br><br>
 In Fox app v1 and the web site, the Total Income is based on the total energy output by the inverter to date (shown as Total Yield in the app and called Output Energy Total above). In my case, this reads 10,973.3kWh and so the Total Income shown in the app and web site is £1,645.9 (10,973.3 x 0.15).
 <br><br>
