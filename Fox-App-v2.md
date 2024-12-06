@@ -125,6 +125,6 @@ The workaround for this is to avoid using Open API to configure schedules with F
 If you have used Open API to set a schedule, you need to do the following to get your schedules to work again using the Fox apps or web site:
 
 + Wait up to 3 hours before trying to set a schedule in the Fox apps or web site.
-+ Setup a dummy schedule with exactly 8 time segments, all with different, non-overlapping times, SelfUse work mode, 10% min soc, 10% FD Soc and 0 FD Pwr. Save this schedule.
++ Setup a dummy schedule with exactly 8 time segments, all with different, non-overlapping times, SelfUse work mode, 100% Max Soc, 10% min soc, 10% FD Soc and 0 FD Pwr. Save this schedule.
 + Refresh the home page in the app and check that Max Soc is displayed correctly. If the value is 0 or blank, you need to wait longer and then set all 8 time segments again.
 + When Max Soc displays correctly after a refresh, you can remove the dummy schedule times and set your desired schedule times and modes.
