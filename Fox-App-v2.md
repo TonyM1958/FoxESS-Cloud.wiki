@@ -18,7 +18,9 @@ The first statistic is Production: Production is the amount of energy generated 
 <br><br>
 The second statistic is Consumption: Consumption is amount of energy you used; Grid Purchase is the amount of energy you purchased from the grid. Self-sufficiency is simply the difference i.e. the amount of energy you consumed that did not come from the grid. In the chart above, 99% of my consumption did not come from the grid (and so, 1% did come from the grid).
 <br><br>
-You can calculate system efficiency from the figures: the energy input is Production + Grid Purchase (698.5 + 2.3 = 700.8kWh); the energy output is Export + Consumption (373.3 + 264.1 = 637.4kWh); the difference between the input and output energy is the System Losses (63.4kWh); this is 9% of the input energy (63.4/700.8) so the system is 91% efficient. This assumes that the battery has the same charge at the beginning and end of the measurement period so it's best to do this using Monthly data. The variations in charge for Daily data are too great to give worthwhile results.
+You can calculate system efficiency from the figures: the energy input is Production + Grid Purchase (698.5 + 2.3 = 700.8kWh); the energy output is Export + Consumption (373.3 + 264.1 = 637.4kWh); the difference between the input and output energy is the System Losses (63.4kWh); this is 9% of the input energy (63.4/700.8) so the system is 91% efficient. June has 30 days (720 hours) so the average loss is 88W.
+<br><br>
+This assumes that the battery has the same charge at the beginning and end of the measurement period so it's best to do this using Monthly data. The variations in charge for Daily data are too great to give worthwhile results.
 <br><br>
 Note: if you have more than 1 inverter, the Consumption is not measured correctly and you cannot work out your Consumption or System Losses from the data presented by Fox.
 
