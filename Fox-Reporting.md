@@ -32,26 +32,28 @@ In addition to this, this library supports query by week - this returns and summ
 
 ## Accuracy
 
-The inverter energy counters are reasonably accurate. They may differ from Smart Meter readings because the integrate pulses of power in a slightly different way but you should find they roughly correspond. They may be significantly different if, for example, you have an EV charger that is hidden from your inverter as only your Smart Meter will record energy taken from the grid to charge the EV.
+The inverter energy counters are reasonably accurate. They may differ from Smart Meter readings because they integrate pulses of power in a slightly different way but you should find they roughly correspond. They may be significantly different if, for example, you have an EV charger that is hidden from your inverter as only your Smart Meter will record energy taken from the grid to charge the EV.
 
 The problem with accuracy occurs within the Fox cloud processing. When derriving values, the Fox data queries take the first and last inverter energy counter value within the specified interval and subtract these. This results in systematic errors in the values returned:
 
-* day - the data returned is for each hour but each hour uses the first and last counter values WITHIN the hour and this results in an error of 5 minutes for each 60 minutes. Over the day, this means the counters are out by 2 hours in 24 hours, or read around 92% of the correct value. The degree of error depends on how active the counters are. For example, if solar generation is 0 for 12 out of 24 hours, the error is 1 hour in 24 or 95%.
-* month - the data returns uses the first and last counter value for each day so the error is 5 minutes in each 24 hours or 99.6% of the correct value.
-* year - the data use the first and last counter value for each month so the error is just 5 minutes per month.
+* day - the data returned is for each hour but each hour uses the first and last counter values WITHIN the hour and this results in an error of 5 minutes for each 60 minutes. Over the day, this means the counters omimt 2 hours out of 24 hours, or read around 92% of the correct value. The degree of error depends on how active the counters are. For example, if solar generation is 0 for 12 out of 24 hours, the error is 1 hour in 24 or 95%.
+* month - the data returned uses the first and last counter value for each day so the error is 5 minutes in each 24 hours or 99.6% of the correct value.
+* year - the data uses the first and last counter value for each month so the error is 5 minutes per month.
 
-The way this manifests is, if you query the energy data for a day and sum the hours, the result will always less than the value you get by querying the energy data for the month and getting the corresponding day.
+The way this manifests is, if you query the energy data for a day and sum the hour values, the result will be less than the value you get by querying the energy data for the month and getting the corresponding day.
 
-The code in this library compensates for this when reporting values. When you query by day, it returns the values provided by Fox and gives a 'sum' of these values. However, it also queries the values by month and returns the value for the day as 'total'.
+This library compensates for this when reporting values. When you query by day, it returns the values provided by Fox and gives a 'sum' of these values. However, when query summary is enabled, it also queries the values by month and returns the value for the day as 'total'.
 
 ## Load Accuracy
 
 If you have more than 1 inverter (such as a solar inverter in addition to a hybrid inverter), then load power calculated by the inverter is not accurate. To fix this, you need to connect CT2 to monitor the output of the second inverter. When you do this, your load power is recalculated in the Fox cloud. However, as the load energy counter on the inverter does not record this, the load energy returned by the reporting API is incorrect.
 
-The code in this library compensates for this, when calculating load energy by re-integrating the corrected load power when calculating data for upload to pvoutput. This is controlled by the setting f.integrate_load_power.
+This library compensates for this, when calculating load energy by re-integrating the corrected load power when calculating data for upload to pvoutput. This is controlled by the setting f.integrate_load_power.
 
 ## PV Energy Accuracy
 
 Fox has recently added reports for the PV Energy / PV Yield in the API and apps. This appears to be accurate for most of 2025 but the historic data does not seem correct. Why the older data is not accurate or when it becomes accurate has not been worked out at this time.
+
+At present, this library integrates the PV Power values for each day to obtain reasonably accurate historic solar generation data.
 
 
