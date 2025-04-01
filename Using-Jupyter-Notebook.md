@@ -2,6 +2,8 @@ This page explains how you can get data from Fox ESS Cloud and process it using 
 
 If you have access to any other Jupyter Lab runtime environment, the same code will work there. This includes using the [JupyterLab Lite add-on for Home Assistant](https://community.home-assistant.io/t/home-assistant-community-add-on-jupyterlab-lite/87337). With this, you can run the battery charging predictions regardless of the integration or other add-ons you have installed. The notebook accesses all the data and changes settings on your inverter just using the Fox ESS Cloud.
 
+You can play about with the code interactively using the information this page. If you create a setup you want to use regularly, you can schedule it to run automatically using Saturn Cloud (see Wiki page for more details).
+
 ## Setting up Colaboratory
 
 A number of example notebooks are available [here](https://github.com/TonyM1958/FoxESS-Cloud/tree/main/notebooks). These include:
