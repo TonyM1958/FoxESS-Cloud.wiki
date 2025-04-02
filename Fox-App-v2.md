@@ -53,7 +53,7 @@ The Battery temperature shown is the current lowest cell temperature. The Max ch
 <br><br>
 When setting charge times in winter, it's important to allow time for the battery to heat up and also charge at reduced power. This oftens means you need to double the time you would normally allow for charging.
 
-<h2>Force Charge Times</h2>
+<h2>Charge Times</h2>
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/14e52986-16f4-4fbc-a8e3-da8fd965573a.jpg" width=400>
 <br><br>
