@@ -93,8 +93,6 @@ When you enable the Agile Integration, Fox takes over control of the your invert
 + changes in Min Soc and Min Soc On Grid
 + setting charge times
 
-In addition to this, the way the Agile Integration operates is very basic. For example, if you set price mode and the price is not met, your battery will not be charged and you will left with an empty battery on dull days. If you use time mode, the battery will charge for a fixed amount of time every day, regardless of the price and whether you need to charge or not. During the charge times, your house load will also be running from the grid. Prices may not be completely correct, as the integration also uses a fixed region when getting prices.
-
 When setting charge slots, the Agile integration may raise your Min Soc up to 100%. As a result, the battery isn't available when the charge slots end. To enable it again, you have to disable Mode Scheduler but it is automatically enabled again as long as you have the Agile integration configured...
 
 Because of these issues, in my opinion, you should not configure Agile Integration for your inverter. If you have done this and want to disable it, you need to remove your Octopus account information from the app / web site.
