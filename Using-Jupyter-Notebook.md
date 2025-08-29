@@ -131,7 +131,7 @@ Now, when you run the cell with charge_needed beteen 22:00 and 23:59, it should 
 charge_needed only gets your forecast after 22:00 so you don't run out of API calls if you run it at other times in the day. When run earlier, it forecasts your generation using your history for the last 3 days.
 
 ## Upload Daily data to PV Output
-*Relevant to: pvoutputipynb and daily.ipynb*
+*Relevant to: pvoutput.ipynb, pvoutput_tou.ipynb and daily.ipynb*
 
 Before uploading data, you should add your PV Output credentials to the first cell:
 
