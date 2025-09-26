@@ -40,7 +40,7 @@ Click on 'Resources' in your account and you will see the following options:
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/ccfaaae9-942c-4805-90d0-843a801ff8fc">
 
-Click on New Job and then click 'Start from a recipe'. Go to [this page](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/jobs/daily-recipe.json) and click 'copy raw file' (icon in the top right hand corner with 2 boxes) and then paste this (ctrl+V) in the Recipe window, give the job an owner and name and click 'Create'.
+Click on New Job and then click 'Start from a recipe'. Go to [this page](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/jobs/daily-recipe.yaml) and click 'copy raw file' (icon in the top right hand corner with 2 boxes) and then paste this (ctrl+V) in the Recipe window, give the job an owner and name and click 'Create'.
 
 You should now be able to access the job in your Resource and see the overview:
 
