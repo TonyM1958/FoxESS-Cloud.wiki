@@ -80,7 +80,7 @@ You can generate and upload up to 200 days at a time by changing or removing the
 
 If you have a solar inverter (such as T series) that does not provide energy stats, set tou=2. This will generate stats by integrating the grid consumption and feed in power values.
 
-Fox also limits historic access to stats so you may find that your grid consumption and feedin values are zero for dates that are more than 95 days old. However, you may still have access to inverter history. Set set tou=2 to generate stats by integrating the grid consumption and feedin power values.
+Fox also limits historic access to stats so you may find that your grid consumption and feedin values are zero for dates that are more than 95 days old. However, you may still have access to inverter history. Set tou=2 to generate stats by integrating the grid consumption and feedin power values.
 
 ## Set Tariff
 *Relevant to: daily.ipynb, pvoutput_tou.ipynb*
