@@ -72,16 +72,16 @@ f.solcast_api_key = ${SOLCAST_API_KEY:-None}
 f.pushover_user_key = ${PUSHOVER_USER_KEY:-None}
 f.plot_file = "plot###.png"
 f.residual_handling = 1
-f.set_tariff(''go'',region=''H'')
+f.set_tariff('go',region='H')
 f.charge_needed(update_settings=1,charge_current=15,timed_mode=0,force_charge=0)
 f.set_pvoutput(tou=1,push=2)
 
 EOF
 ```
 
-The first few lines read the script, start the Fox ESS cloud module and load the secrets you previously configured. 
+This creates the python script that will run. The script appears inline and loads the Fox ESS cloud module and secrets you previously configured before running various functions. 
 
-The main work follows this and you can edit the script to configure your tariff and charging.
+You can edit the script to configure your tariff and charging.
 + f.residual_handling is explained [here](https://github.com/TonyM1958/FoxESS-Cloud#setup): 
 + f.set_tariff parameters are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#tariffs).
 + f.charge_needed() parameters are explained [here](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed).
