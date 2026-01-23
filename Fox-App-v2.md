@@ -18,6 +18,9 @@ The first statistic is Production: Production is the amount of energy generated 
 <br><br>
 The second statistic is Consumption: Consumption is amount of energy you used; Grid Purchase is the amount of energy you purchased from the grid. Self-sufficiency is simply the difference i.e. the amount of energy you consumed that did not come from the grid. In the chart above, 99% of my consumption did not come from the grid (and so, 1% did come from the grid).
 <br><br>
+If you add up the inputs and subtract the outputs, the difference is the difference between the amount the battery charged and discharged. These figures are shown on the wfb site but are hidden in the app so that may also lead to to some confusion.
+<br><br>With the current version of the Fox v2 app, the consumption show is worked out from the other numbers and included system losses.
+<br><br>
 Note: if you have more than 1 inverter, the Consumption is not measured correctly and you cannot work out your Consumption from the data presented by Fox.
 
 <h2>Total Revenue</h2>
