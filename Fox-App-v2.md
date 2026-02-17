@@ -1,6 +1,6 @@
 Information based on frequent questions about how the new Fox App works. For a quick tour of the app, go to Me, Links and select the Tutorials tab.
 
-This section refers to old and new inverter models. Whilst these can vary with firmware updates, newer inverters are second generation designs (KH< H1-G2, H3 Pro, H3 Smart etc) and older inverters are first generation (H1, H3)
+This section refers to old and new inverter models. Whilst these can vary with firmware updates, newer inverters are second generation designs (KH, H1-G2, H3 Pro, H3 Smart etc) and older inverters are first generation (H1, H3)
 
 It also refers a) the website - this can be found [here](https://www.foxesscloud.com/v2/login). Use the same username and password as the Fox app, and b) the Energy Stats app. This can be found in your app store. You will need to generate an API key for this - details are given when you first open the app.
 
