@@ -12,7 +12,7 @@ This screen allows you to set some basic inverter operating parameters:
 
 <b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value and will need to disable Mode Scheduler first by setting one of the basic operating modes.
 
-<b>System Max. SOC</b>: sets the battery SoC where grid charging will stop. This does not limit charging from solar. Changing this will no effect when you are running Mode Scheduler. This only affects Grid Charging settings, which are not accessible via the app. You will need to manage the grid charging in the Fox ESS web site or using 3rd party apps, such as Energy Stats.
+<b>System Max. SOC</b>: sets the battery SoC where grid charging will stop. This does not limit charging from solar. Changing this will have no effect when you are running Mode Scheduler as it only affects Grid Charging settings, which are not accessible via the app. You will need to manage the grid charging in the Fox ESS web site or using 3rd party apps, such as Energy Stats.
 
 <b>Backup Cut-off SOC</b> (also know as Min SoC): this set the battery SoC where discharging will stop when the inverter is operating off-grid. WHen you reach this, EPS power from the inverter will stop.
 
