@@ -1,5 +1,7 @@
 Information based on frequent questions about how the new Fox App works. For a quick tour of the app, go to Me, Links and select the Tutorials tab.
 
+This section refers to old and new inverter models. Whilst these can vary with firmware updates, newer inverters are second generation designs (KH< H1-G2, H3 Pro, H3 Smart etc) and older inverters are first generation (H1, H3)
+
 <h2>Quick Settings</h2>
 
 <img width="555" height="280" alt="image" src="https://github.com/user-attachments/assets/1bcc2836-423d-494e-b596-3baee33aefa5" />
@@ -33,9 +35,7 @@ If you set the work mode to use Mode Scheduler, you can set and edit different t
 
 <img width="577" height="608" alt="image" src="https://github.com/user-attachments/assets/c4313744-5d51-4dc7-9223-b7056c30f1dd" />
 
-System Min. SOC and System Max. SOC are shown on the Mode Scheduler. Don't be fooled - these settings are nothing to with Mode Scheduler and are completely ignored. They only affect you when Mode Scheduler is not enabled.
-
-Instead, when setting time periods in Mode Scheduler, each time period is hard coded to set Min SoC to 10% and Max SoC to 100%. You cannot change these values within the Fox app.
+System Min. SOC and System Max. SOC are shown on the Mode Scheduler. Don't be fooled - these settings are nothing to with Mode Scheduler and are completely ignored. They only affect inverter operation when Mode Scheduler is NOT enabled. Instead, when setting time periods in Mode Scheduler, each time period is hard coded to set Min SoC to 10% and Max SoC to 100%. You cannot change these values within the Fox app.
 
 To add a time period, click Add a Schedule:
 
