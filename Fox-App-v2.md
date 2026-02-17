@@ -36,6 +36,8 @@ Tap the Work Mode on the Home page to access the work mode settings and then tap
 
 The basic work modes are explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes)
 
+If your work mode shows "VPP Controlled", then your inverter is being controlled by a cloud service (such as Amber) and you cannot make local changes to your settings. You need to contact your cloud service provider and ask them to off-board your inverter to regain control.
+
 <h2>Mode Scheduler</h2>
 
 If you set the work mode to use Mode Scheduler, you can set and edit different time periods. You see a screen similar to this:
