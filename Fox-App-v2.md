@@ -14,11 +14,11 @@ This screen allows you to set some basic inverter operating parameters:
 
 <b>System Max. SOC</b>: sets the battery SoC where grid charging will stop. This does not limit charging from solar. Changing this will have no effect when you are running Mode Scheduler as it only affects Grid Charging settings, which are not accessible via the app. You will need to manage the grid charging in the Fox ESS web site or using 3rd party apps, such as Energy Stats.
 
-<b>Backup Cut-off SOC</b> (also know as Min SoC): this set the battery SoC where discharging will stop when the inverter is operating off-grid. WHen you reach this, EPS power from the inverter will stop.
+<b>Backup Cut-off SOC</b> (also know as Min SoC): this sets the battery SoC where discharging will stop when the inverter is operating off-grid. When you reach this, EPS power from the inverter will stop.
 
-<b>Import Limit</b>: sets the maximum power that the inverter is allowed to be imported from the grid. Import limits are explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit)
+<b>Import Limit</b>: sets the maximum power (in Watts) that is allowed to be imported from the grid. Import limits are explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit)
 
-<b>Export Limit</b>: sets the maximum power (in Watts) that is allowed to be exported to the grid. This can be used to throttle exporting by the inverter but must not be set higher than the maximum export allowed by your network operator. Inverters also have an export current limit that should be set by your installer and that will take priority over the power limit.
+<b>Export Limit</b>: sets the maximum power (in Watts) that is allowed to be exported to the grid. This can be used to throttle exporting by the inverter but must not be set higher than the maximum export allowed by your network operator (DNO). Inverters also have an export current limit that should be set by your installer and that will take priority over the power limit.
 
 <b>StormSafe Charging</b>: enable or disable charging from the grid when there are weather warnings for your area.
 
@@ -26,7 +26,7 @@ This screen allows you to set some basic inverter operating parameters:
 
 <img width="572" height="467" alt="image" src="https://github.com/user-attachments/assets/6484f63c-b76c-47b1-89e7-c8d587c1b5ad" />
 
-There is no direct link the grid charge times in the latest Fox app. Previously, these settings could be accessed by tapping the battery on the home page. If you want to edit the simple grid charge times, you need to use the website (click Quick Settings) or Energy Stats app (Settings, Battery).
+There is no longer a direct link to the grid charge times in the latest Fox app. Previously, these settings could be accessed by tapping the battery on the home page. If you want to edit the simple grid charge times, you need to use the website (Quick Settings) or Energy Stats app (Settings, Battery).
 
 <h2>Work Mode</h2>
 
@@ -36,7 +36,7 @@ Tap the Work Mode on the Home page to access the work mode settings and then tap
 
 The basic work modes are explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes)
 
-If your work mode shows "VPP Controlled", then your inverter is being controlled by a cloud service (such as Amber) and you cannot make local changes to your settings. You need to contact your cloud service provider and ask them to off-board your inverter to regain control.
+If your work mode shows "VPP Controlled", then your inverter is being controlled by a cloud service (such as Amber) and you cannot make local changes to your settings. You need to contact your cloud service provider and ask them to off-board your inverter to regain control over the settings.
 
 <h2>Mode Scheduler</h2>
 
@@ -44,7 +44,11 @@ If you set the work mode to use Mode Scheduler, you can set and edit different t
 
 <img width="577" height="608" alt="image" src="https://github.com/user-attachments/assets/c4313744-5d51-4dc7-9223-b7056c30f1dd" />
 
-System Min. SOC and System Max. SOC are shown on the Mode Scheduler screen. Don't be fooled, these settings are nothing to with Mode Scheduler and are completely ignored. They only affect inverter operation when Mode Scheduler is NOT enabled. Instead, when setting time periods in Mode Scheduler, time periods you add are hard coded to set Min SoC to 10% and Max SoC to 100% and these will over-ride your system settings. You cannot change the values for a time period within the Fox app. You need to use the web site (Quick Settings) or Energy Stats app (Settings, Inverter) if you want to make changes.
+System Min. SOC and System Max. SOC are shown on the Mode Scheduler screen. Don't be fooled, these settings are nothing to with Mode Scheduler and are completely ignored. They only affect inverter operation when Mode Scheduler is NOT enabled.
+
+Instead, when setting time periods in Mode Scheduler, time periods are hard coded to set Min SoC to 10% and Max SoC to 100% and these over-ride your system settings.
+
+You cannot change the values for a time period within the Fox app. You need to use the web site (Quick Settings) or Energy Stats app (Settings, Inverter) if you want to make changes.
 
 To add a time period, click Add a Schedule:
 
@@ -54,16 +58,16 @@ You can now select a work mode - either one of the basic modes, Force Charge or 
 
 For force charge, you can also configure:
 
-<b>Charging Cut-Off SOC</b>: sets the battery SOC where charging from the grid should stop. This should work on later inverters but is not supported on older inverters. For older inverters, you need to use the web site or Energy Stats app to configure Max SoC to limit charging. In any case, when the max grid charge SoC is reached, the battery will continue to charge to 100% from solar.<br>
-<b>Charge Power from Grid</b>: sets the AC power to use for charging on later inverters. On older inverters, the charge power is fixed up to 5kW or the inverter rating and you cannot alter the charge rate.<br>
-<b>Charging from Grid Enabled</b>: if this switch is on, the charge power is used. If this switch is off, the charge power is set to 0W and the battery will not charge or discharge and your house will run from the grid. On older inverters, where charge power is not supported, the battery will charge even if charging is disabled.
+<b>Charging Cut-Off SOC</b>: sets the battery SoC where charging from the grid should stop. This should work on newer inverters but is not supported on older inverters. For older inverters, you need to use the web site or Energy Stats app to configure Max SoC within a time period to limit charging. In any case, once the grid charge SoC is reached, the battery will continue to charge to 100% from solar.<br>
+<b>Charge Power from Grid</b>: sets the AC power to use for charging on newer inverters. On older inverters, the charge power is fixed (up to 5kW or the inverter rating) and you cannot alter the charge rate within a time period.<br>
+<b>Charging from Grid Enabled</b>: if this is on, the charge power is used. If this switch is off, the charge power is 0W and the battery will not charge or discharge and your house will run from the grid. On older inverters, where charge power is not supported, the battery will charge even if charging is disabled.
 
 For Force discharge, you can also configure:
 
-<b>Discharge Cut-off SOC</b>: sets the battery SoC where discharging should stop. On newer inverters, battery discharge will stop when the SoC falls to this level and the house load will be met from the grid for the remainder of the time. On older inverter, the system will revert to self use mode and the battery will supply the house load until Min SoC.<br>
-<b>Forced Discharge Power</b>: sets the AC power by output by the inverter to supply the house load and export. If the house load exceeds this value, an excess will be drawn from the grid. If the house load is lower than this, an excess will be exported, up to the export limit. If this value is 0W, the battery will not discharge and the house load will be drawn from the grid.
+<b>Discharge Cut-off SOC</b>: sets the battery SoC where discharging should stop. On newer inverters, battery discharge will stop when the SoC falls to this level and the house load will be met from the grid for the remainder of the time. On older inverters, the system will revert to self use mode and the battery will supply the house load until Min SoC.<br>
+<b>Forced Discharge Power</b>: sets the AC power output by the inverter to supply the house load and export. If the house load exceeds this value, any excess will be drawn from the grid. If the house load is lower than this, any excess will be exported (up to the export limit). If this value is 0W, the battery will not discharge and the house load will be drawn from the grid.
 
-Mode Scheduler also now sets a default work mode, under Remaining Time Mode. It's important to understand how this works as it creates another, hidden time period that spans 00:00 to 23:59 with the work mode you select. This inherits a random Min SOC from the first time period in your schedules so can also have a random setting. If you edit your schedule using the web site or Energy Stats, you will need to delete this extra time period as they will not accept time periods that overlap.
+Mode Scheduler also now sets a default work mode, under Remaining Time Mode. It's important to understand how this works as it creates another, hidden time period that spans 00:00 to 23:59 with the work mode you select. This inherits a random Min SOC from the first time period in your schedules. If you edit your schedule using the web site or Energy Stats, you will need to delete this extra time period as they will not allow you to save time periods that overlap.
 
 <h2>Battery Info</h2>
 
