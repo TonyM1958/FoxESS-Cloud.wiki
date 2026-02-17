@@ -54,6 +54,8 @@ For Force discharge, you can also configure:
 <b>Discharge Cut-off SOC</b>: sets the battery SoC where discharging should stop. On newer inverters, battery discharge will stop when the SoC falls to this level and the house load will be met from the grid for the remainder of the time. On older inverter, the system will revert to self use mode and the battery will supply the house load until Min SoC.<br>
 <b>Forced Discharge Power</b>: sets the AC power by output by the inverter to supply the house load and export. If the house load exceeds this value, an excess will be drawn from the grid. If the house load is lower than this, an excess will be exported, up to the export limit. If this value is 0W, the battery will not discharge and the house load will be drawn from the grid.
 
+Mode Scheduler also now sets a default work mode, under Remaining Time Mode. It's important to understand how this works as it creates another, hidden time period that spans 00:00 to 23:59 with the work mode you select. This inherits a random Min SOC from the first time period in your schedules so can also have a random setting. If you edit your schedule using the web site or Energy Stats, you will need to delete this extra time period as they will not accept time periods that overlap.
+
 <h2>Battery Info</h2>
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/00ecace3-1a2e-4250-af7e-01b70dc02944.jpg" width=400>
@@ -62,42 +64,10 @@ The new battery information screen now shows the lowest cell temperature, as opp
 <br><br>
 Within a stack of batteries, the lowest cell temperature is usually the bottom battery and temperatures rise by a few degrees as you go up the stack.
 <br><br>
-If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited. You can check what the current limits are in the Fox app v2 by tapping your inverter on the home page and then selecting Detailed Parameters, Battery Information. You will see a screen like this:
-<br><br>
-<img width="560" height="759" alt="image" src="https://github.com/user-attachments/assets/5541bdbb-233e-4a14-8cc2-dbcf290753a7" />
-<br><br>
-The Battery temperature shown is the current lowest cell temperature. The Max charging and Max discharging current are the limits the BMS has set. To work out the effective battery charge power, multiple the Max charge current by the Battery voltage. Note that the BMS also limits the charging current when the battery SoC is above 97%, so you may also reduced charging due to this as well.
-<br><br>
-When setting charge times in winter, it's important to allow time for the battery to heat up and also charge at reduced power. This oftens means you need to double the time you would normally allow for charging.
-
-<h2>Charge Times</h2>
-
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/14e52986-16f4-4fbc-a8e3-da8fd965573a.jpg" width=400>
-<br><br>
-Fox has updated the way that Charge Times work in the App v2 so that you can enable / disable a time using the sliders shown above. Note that the sliders shown above do NOT enable / disable Charge from Grid; you need to enable / disable Charge from Grid by tapping on the time and changing the setting inside the time period.
-<br><br>
-When a time period is disabled, the time is cleared (00:00-00:00) and Charge from Grid is disabled, regardless of what is shown in the App. For a time period to be used, you must set the sliders shown above to Enable and then tap Submit.
-
-<h2>Unsupported Function Code</h2>
-
-When you try to change Min Soc On Grid (Battery Reserve), Min Soc or Work Mode, you may get the error "Unsupported Function Code". This happens when Mode Scheduler is Enabled and is because those settings are currently being controlled via the schedules and cannot be changed. To make changes, you must set Mode Scheduler to Disabled.
-
-You may also get this error when setting Charge Times. It's the same reason, you cannot set Charge Times when Mode Scheduler is enabled as the schedules are controlling charging. In addition, when Mode Scheduler is enabled, any Charge Times that you have set will be removed from the inverter.
-
-<h2>Times are incorrect</h2>
-
-The times in the power and SoC charts in the App do not use the same time axes, so it may look like the times are wrong. If you tap the chart, a dotted line appears and the time is shown. Note that the dotted line that denotes the times is in different places on the top and bottom chart and do not line up correctly with the time shown.
-
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/8b743447-1631-4e68-a494-209132b748c2.jpg" width=400>
-<br><br>
-
-<h2>Deleted time segments come back</h2>
-Fox holds up to 8 time segments that can be enabled or disabled. When you save a schedule, previously used time segments are set to disabled but are not deleted.
-<br><br>
-
-This means, when you reload your schedule, you may see a mix of enabled and disabled time segments. The disabled time segments can be random and confusing. If you swipe left on a disabled time segment, it can be deleted to clean up what you see.
+If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited.
 
 <h2>Agile Integration</h2>
+
 Fox has added a tab for Agile Integration into the App under Mode Scheduler. This is configured with your Octopus account information so it can lookup pricing. The integration provides 2 modes of operating:
 <br><br>
 
