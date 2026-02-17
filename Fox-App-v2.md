@@ -14,7 +14,7 @@ This screen allows you to set some basic inverter operating parameters:
 
 <b>System Max. SOC</b>: sets the battery SoC where grid charging will stop. This does not limit charging from solar. Changing this will have no effect when you are running Mode Scheduler as it only affects Grid Charging settings, which are not accessible via the app. You will need to manage the grid charging in the Fox ESS web site or using 3rd party apps, such as Energy Stats.
 
-<b>Backup Cut-off SOC</b> (also know as Min SoC): this sets the battery SoC where discharging will stop when the inverter is operating off-grid. When you reach this, EPS power from the inverter will stop.
+<b>Backup Cut-off SOC</b> (also know as Min SoC): this sets the battery SoC where discharging will stop when the inverter is operating off-grid. When you reach this, EPS power from the inverter will stop. The off-grid Min SoC must be the same or less than the on-grid Min SOC.
 
 <b>Import Limit</b>: sets the maximum power (in Watts) that is allowed to be imported from the grid. Import limits are explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit)
 
