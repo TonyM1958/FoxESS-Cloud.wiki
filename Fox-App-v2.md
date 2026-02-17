@@ -44,7 +44,7 @@ If you set the work mode to use Mode Scheduler, you can set and edit different t
 
 <img width="577" height="608" alt="image" src="https://github.com/user-attachments/assets/c4313744-5d51-4dc7-9223-b7056c30f1dd" />
 
-System Min. SOC and System Max. SOC are shown on the Mode Scheduler screen. Don't be fooled - these settings are nothing to with Mode Scheduler and are completely ignored. They only affect inverter operation when Mode Scheduler is NOT enabled. Instead, when setting time periods in Mode Scheduler, time periods you add are hard coded to set Min SoC to 10% and Max SoC to 100% and these will over-ride your system settings. You cannot change the time period values within the Fox app. You need to use the web site (Quick Settings) or Energy Stats app (Settings, Inverter) if you want to make changes.
+System Min. SOC and System Max. SOC are shown on the Mode Scheduler screen. Don't be fooled, these settings are nothing to with Mode Scheduler and are completely ignored. They only affect inverter operation when Mode Scheduler is NOT enabled. Instead, when setting time periods in Mode Scheduler, time periods you add are hard coded to set Min SoC to 10% and Max SoC to 100% and these will over-ride your system settings. You cannot change the values for a time period within the Fox app. You need to use the web site (Quick Settings) or Energy Stats app (Settings, Inverter) if you want to make changes.
 
 To add a time period, click Add a Schedule:
 
