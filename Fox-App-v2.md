@@ -56,6 +56,8 @@ To add a time period, click Add a Schedule:
 
 You can now select a work mode - either one of the basic modes, Force Charge or Force Discharge. You can also set a time period when this mode will be active.
 
+Each time period you set can be enabled or disabled. 
+
 For force charge, you can also configure:
 
 <b>Charging Cut-Off SOC</b>: sets the battery SoC where charging from the grid should stop. This should work on newer inverters but is not supported on older inverters. For older inverters, you need to use the web site or Energy Stats app to configure Max SoC within a time period to limit charging. In any case, once the grid charge SoC is reached, the battery will continue to charge to 100% from solar.<br>
