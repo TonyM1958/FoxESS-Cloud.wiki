@@ -2,6 +2,8 @@ Information based on frequent questions about how the new Fox App works. For a q
 
 This section refers to old and new inverter models. Whilst these can vary with firmware updates, newer inverters are second generation designs (KH< H1-G2, H3 Pro, H3 Smart etc) and older inverters are first generation (H1, H3)
 
+It also refers a) the website - this can be found [here](https://www.foxesscloud.com/v2/login). Use the same username and password as the Fox app, and b) the Energy Stats app. This can be found in your app store. You will need to generate an API key for this - details are given when you first open the app.
+
 <h2>Quick Settings</h2>
 
 <img width="555" height="280" alt="image" src="https://github.com/user-attachments/assets/1bcc2836-423d-494e-b596-3baee33aefa5" />
@@ -24,7 +26,7 @@ This screen allows you to set some basic inverter operating parameters:
 
 <img width="572" height="467" alt="image" src="https://github.com/user-attachments/assets/6484f63c-b76c-47b1-89e7-c8d587c1b5ad" />
 
-There is no direct link the grid charge times in the latest Fox app. Previously, these settings could be accessed by tapping the battery on the home page. If you want to edit the simple grid charge times, you need to use the [website](hhttps://www.foxesscloud.com/v2/login) or the Energy Stats app (check your app store).
+There is no direct link the grid charge times in the latest Fox app. Previously, these settings could be accessed by tapping the battery on the home page. If you want to edit the simple grid charge times, you need to use the website or Energy Stats app.
 
 <h2>Work Mode</h2>
 
