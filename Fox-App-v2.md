@@ -64,7 +64,7 @@ Within a stack of batteries, the lowest cell temperature is usually the bottom b
 <br><br>
 If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited. You can check what the current limits are in the Fox app v2 by tapping your inverter on the home page and then selecting Detailed Parameters, Battery Information. You will see a screen like this:
 <br><br>
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/7696a9d9-6da0-4f87-b4ce-01155bfc7960.jpg" width=400>
+<img width="560" height="759" alt="image" src="https://github.com/user-attachments/assets/5541bdbb-233e-4a14-8cc2-dbcf290753a7" />
 <br><br>
 The Battery temperature shown is the current lowest cell temperature. The Max charging and Max discharging current are the limits the BMS has set. To work out the effective battery charge power, multiple the Max charge current by the Battery voltage. Note that the BMS also limits the charging current when the battery SoC is above 97%, so you may also reduced charging due to this as well.
 <br><br>
