@@ -41,6 +41,7 @@ The basic work modes are explained [here](https://github.com/TonyM1958/HA-FoxESS
 If your work mode shows "VPP Controlled", then your inverter is being controlled by a cloud service (such as Amber) and you cannot make local changes to your settings. You need to contact your cloud service provider and ask them to off-board your inverter to regain control over the settings.
 
 <h2>Mode Scheduler</h2>
+
 If you don't see Mode Scheduler in the Advanced section, you may need to get your inverter firmware updated.
 
 
