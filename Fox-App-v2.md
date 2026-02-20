@@ -6,7 +6,7 @@ It also refers a) the website - this can be found [here](https://www.foxesscloud
 
 <h2>Quick Settings</h2>
 
-<img width="480" alt="image" src="https://github.com/user-attachments/assets/1bcc2836-423d-494e-b596-3baee33aefa5" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/1bcc2836-423d-494e-b596-3baee33aefa5" />
 
 This screen allows you to set some basic inverter operating parameters:
 
@@ -30,7 +30,7 @@ There is no longer a direct link to the grid charge times in the latest Fox app.
 
 <h2>Work Mode</h2>
 
-<img width="558" height="429" alt="image" src="https://github.com/user-attachments/assets/930a2a39-1fb4-44f1-9e3e-a5c42ca4c91d" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/930a2a39-1fb4-44f1-9e3e-a5c42ca4c91d" />
 
 Tap the Work Mode on the Home page to access the work mode settings and then tap the double arrows to make changes.
 
@@ -42,7 +42,7 @@ If your work mode shows "VPP Controlled", then your inverter is being controlled
 
 If you set the work mode to use Mode Scheduler, you can set and edit different time periods. You see a screen similar to this:
 
-<img width="577" height="608" alt="image" src="https://github.com/user-attachments/assets/c4313744-5d51-4dc7-9223-b7056c30f1dd" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/c4313744-5d51-4dc7-9223-b7056c30f1dd" />
 
 System Min. SOC and System Max. SOC are shown on the Mode Scheduler screen. Don't be fooled, these settings are nothing to with Mode Scheduler and are completely ignored. They only affect inverter operation when Mode Scheduler is NOT enabled.
 
@@ -52,7 +52,7 @@ You cannot change the values for a time period within the Fox app. You need to u
 
 To add a time period, click Add a Schedule:
 
-<img width="563" height="376" alt="image" src="https://github.com/user-attachments/assets/822fe84a-3007-43bb-be49-3877c7be6f1d" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/822fe84a-3007-43bb-be49-3877c7be6f1d" />
 
 You can now select a work mode - either one of the basic modes, Force Charge or Force Discharge. You can also set a time period when this mode will be active.
 
@@ -73,7 +73,7 @@ Mode Scheduler also now sets a default work mode, under Remaining Time Mode. It'
 
 <h2>Battery Info</h2>
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/00ecace3-1a2e-4250-af7e-01b70dc02944.jpg" width=400>
+<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/00ecace3-1a2e-4250-af7e-01b70dc02944.jpg" width=600>
 <br><br>
 The new battery information screen now shows the lowest cell temperature, as opposed to the previous Battery Temperature (which is the BMS electronics temperature, up to 10C higher than the cell temperature). This now gives a much better measure of the actual cell operating temperatures. The effect of temperature on battery performance is explained <a href="https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#battery-temperature">here</a>.
 <br><br>
