@@ -74,7 +74,7 @@ For Force discharge, you can also configure:
 <b>Discharge Cut-off SOC</b>: sets the battery SoC where discharging should stop. On newer inverters, battery discharge will stop when the SoC falls to this level and the house load will be met from the grid for the remainder of the time. On older inverters, the system will revert to self use mode and the battery will supply the house load until Min SoC.<br>
 <b>Forced Discharge Power</b>: sets the AC power output by the inverter to supply the house load and export. If the house load exceeds this value, any excess will be drawn from the grid. If the house load is lower than this, any excess will be exported (up to the export limit). If this value is 0W, the battery will not discharge and the house load will be drawn from the grid.
 
-Mode Scheduler also now sets a default work mode, under Remaining Time Mode. It's important to understand how this works as it creates another, hidden time period that spans 00:00 to 23:59 with the work mode you select. This inherits a random Min SOC from the first time period in your schedules. If you edit your schedule using the web site or Energy Stats, you will need to delete this extra time period as they will not allow you to save time periods that overlap.
+Mode Scheduler also now sets a default work mode, under Remaining Time Mode. This creates another hidden time period that spans 00:00 to 23:59 with the work mode you select and a random Min SOC from your schedules. When you edit your schedule using the web site or Energy Stats, <b>you need to delete this extra time period or your schedules may not work due to the overlapping timed</b>.
 
 <h2>Battery Info</h2>
 
