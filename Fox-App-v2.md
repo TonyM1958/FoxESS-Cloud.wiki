@@ -6,7 +6,7 @@ It also refers a) the website - this can be found [here](https://www.foxesscloud
 
 <h2>Quick Settings</h2>
 
-<img width="555" height="280" alt="image" src="https://github.com/user-attachments/assets/1bcc2836-423d-494e-b596-3baee33aefa5" />
+<img width="480" alt="image" src="https://github.com/user-attachments/assets/1bcc2836-423d-494e-b596-3baee33aefa5" />
 
 This screen allows you to set some basic inverter operating parameters:
 
@@ -24,7 +24,7 @@ This screen allows you to set some basic inverter operating parameters:
 
 <h2>Grid Charge Times</h2>
 
-<img width="572" height="467" alt="image" src="https://github.com/user-attachments/assets/6484f63c-b76c-47b1-89e7-c8d587c1b5ad" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/6484f63c-b76c-47b1-89e7-c8d587c1b5ad" />
 
 There is no longer a direct link to the grid charge times in the latest Fox app. Previously, these settings could be accessed by tapping the battery on the home page. If you want to edit the simple grid charge times, you need to use the website (Quick Settings) or Energy Stats app (Settings, Battery).
 
