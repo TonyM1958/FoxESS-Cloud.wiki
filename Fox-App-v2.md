@@ -85,23 +85,3 @@ The new battery information screen now shows the lowest cell temperature, as opp
 Within a stack of batteries, the lowest cell temperature is usually the bottom battery and temperatures rise by a few degrees as you go up the stack.
 <br><br>
 If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited.
-
-<h2>Agile Integration</h2>
-
-Fox has added a tab for Agile Integration into the App under Mode Scheduler. This is configured with your Octopus account information so it can lookup pricing. The integration provides 2 modes of operating:
-<br><br>
-
-+ price: charging slots are setup when the price drops below a trigger price each day
-+ time: a fixed number of 30 minute charging slots are setup using the lowest prices available each day
-
-When you enable the Agile Integration, Fox takes over control of the your inverter from the cloud. The inverter is set into schedule mode and schedules are downloaded and updated by Fox. When you do this, you are locked out of making changes. This means you can no longer make:
-
-+ changes in work mode
-+ changes in Min Soc and Min Soc On Grid
-+ setting charge times
-
-When setting charge slots, the Agile integration may raise your Min Soc up to 100%. As a result, the battery isn't available when the charge slots end. To enable it again, you have to disable Mode Scheduler but it is automatically enabled again as long as you have the Agile integration configured...
-
-Because of these issues, in my opinion, you should not configure Agile Integration for your inverter. If you have done this and want to disable it, you need to remove your Octopus account information from the app / web site.
-
-There are alternatives to manually setting your charge times to match the Agile pricing. Some people use automations in Home Assistant. I use 'daily.ipynb' as described <a href="https://github.com/TonyM1958/FoxESS-Cloud/wiki/Using-Jupyter-Notebook">here</a>. You can also run this as a scheduled job using Saturn Cloud as described <a href="https://github.com/TonyM1958/FoxESS-Cloud/wiki/Using-Saturn-Cloud">here</a>
