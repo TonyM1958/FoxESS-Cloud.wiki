@@ -4,6 +4,8 @@ This section refers to old and new inverter models. Whilst these can vary with f
 
 It also refers a) the website - this can be found [here](https://www.foxesscloud.com/v2/login). Use the same username and password as the Fox app, and b) the Energy Stats app. This can be found in your app store. You will need to generate an API key for this - details are given when you first open the app.
 
+If you open the web site in Chrome, after logging in, tap the Chrome menu and then Add to Home Page. This will create a shortcut so you can go directly to your Fox web site page.
+
 <h2>Quick Settings</h2>
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/1bcc2836-423d-494e-b596-3baee33aefa5" />
