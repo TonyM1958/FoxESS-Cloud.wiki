@@ -82,9 +82,7 @@ If you access the web site and then Quick Settings, you can check your Mode Sche
 <br><br>
 Each time period, viewed via the web site, has specific Min and Max SOC settings. These are different to the system settings and these are the settings that will apply when Mode Scheduler is active. You cannot see these settings in the app. You need to use the web site if you want to change the defaul values.
 <br><br>
-The Fox app also creates a default work mode period (Remaining Time Mode in the app, Remaining Time Slots on the web site). This is a hidden time period in the app that spans 00:00 to 23:59 with the work mode you select. You can see this extra period using the web site.
-<br><br>
-<b>If you have problems with your schedules not running as expected, you should delete the Remaining Time Slots period using the web site and then Submit to save your updated schedule.</b> Some inverter / firmware combinations do not fully support this overlapping time period and can get stuck in this period / mode (ignoring any other periods you set).
+The Fox app also creates a default work mode period (Remaining Time Mode in the app, Remaining Time Slots on the web site). This is a hidden time period in the app that spans 00:00 to 23:59 with the work mode you select. You can see this extra period using the web site but cannot delete it.
 
 <h2>Battery Info</h2>
 
