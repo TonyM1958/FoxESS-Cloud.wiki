@@ -74,7 +74,7 @@ For Force discharge, you can also configure:
 <b>Discharge Cut-off SOC</b>: sets the battery SoC where discharging should stop. On newer inverters, battery discharge will stop when the SoC falls to this level and the house load will be met from the grid for the remainder of the time. On older inverters, the system will revert to self use mode and the battery will supply the house load until Min SoC.<br>
 <b>Forced Discharge Power</b>: sets the AC power output by the inverter to supply the house load and export. If the house load exceeds this value, any excess will be drawn from the grid. If the house load is lower than this, any excess will be exported (up to the export limit). If this value is 0W, the battery will not discharge and the house load will be drawn from the grid.
 
-<h2>Mode Scheduler Web site Settings</h2>
+<h2>Mode Scheduler Web Settings</h2>
 
 If you access the web site and then Quick Settings, you can check your Mode Scheduler settings. The page looks like this:
 
@@ -83,7 +83,7 @@ If you access the web site and then Quick Settings, you can check your Mode Sche
 Each time period, viewed via the web site, has specific Min and Max SOC settings. These are different to the system settings and these are the settings that will apply when Mode Scheduler is active. You cannot see these settings in the app. You need to use the web site if you want to change the defaul values.
 <br><br>
 The Fox app also creates a default work mode period (Remaining Time Mode in the app, Remaining Time Slots on the web site). This is a hidden time period in the app that spans 00:00 to 23:59 with the work mode you select. You can see this extra period using the web site.
-
+<br><br>
 <b>If you have problems with your schedules not running as expected, you should delete the Remaining Time Slots period using the web site and then Submit to save your updated schedule.</b> Some inverter / firmware combinations do not fully support this overlapping time period and can get stuck in this period / mode (ignoring any other periods you set).
 
 <h2>Battery Info</h2>
