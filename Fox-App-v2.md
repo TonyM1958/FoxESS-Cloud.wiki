@@ -49,13 +49,11 @@ If your work mode shows "VPP Controlled", then your inverter is being controlled
 If you don't see Mode Scheduler in the Advanced section, you may need to get your inverter firmware updated.
 
 
-If you set the work mode to use Mode Scheduler, you can set and edit different time periods. You see a screen similar to this:
+If you set the work mode to use Mode Scheduler and click the blue arrows, you can set and edit different time periods. You see a screen similar to this:
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/c4313744-5d51-4dc7-9223-b7056c30f1dd" />
 <br><br>
-System Min. SOC and System Max. SOC are shown on the Mode Scheduler screen. Don't be fooled, these settings are nothing to with Mode Scheduler and are completely ignored. They only affect inverter operation when Mode Scheduler is NOT enabled.
-
-When setting time periods in Mode Scheduler, time periods are hard coded to set Min SoC to 10% and Max SoC to 100% and these over-ride your system settings. You cannot change the values for a time period within the Fox app. You need to use the web site (Quick Settings - see below) or Energy Stats app (Settings, Inverter) if you want to make changes.
+System Min. SOC and System Max. SOC are shown on the Mode Scheduler screen. Don't be fooled, these settings are nothing to do with Mode Scheduler. They only affect inverter operation when Mode Scheduler is NOT enabled. When setting time periods in Mode Scheduler, each time period you create is set with Min SoC = 10% and Max SoC = 100% and these over-ride your system settings. You cannot change these values within the Fox app and you will need to use the web site (Quick Settings - see below) or Energy Stats app (Settings, Inverter) if you want to make changes.
 
 To add a time period, click Add a Schedule:
 
