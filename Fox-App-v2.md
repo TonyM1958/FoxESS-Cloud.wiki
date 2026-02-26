@@ -2,9 +2,10 @@ Information based on frequent questions about how the new Fox App works. For a q
 
 This section refers to old and new inverter models. Whilst these can vary with firmware updates, newer inverters are second generation designs (KH, H1-G2, H3 Pro, H3 Smart, EVO etc) and older inverters are first generation (H1, H3, AIO)
 
-It also refers a) the website - this can be found [here](https://www.foxesscloud.com/v2/login). Use the same username and password as the Fox app, and b) the Energy Stats app. This can be found in your app store. You will need to generate an API key for this - details are given when you first open the app.
+It also refers to:
+a) the Fox ESS Cloud website - this can be found [here](https://www.foxesscloud.com/v2/login). Use the same username and password as the Fox app. If you open the web site in Chrome, after logging in, tap the Chrome menu and then Add to Home Page. This will create an app shortcut so you can go directly to the Fox v2 web site page next time.
+b) the Energy Stats app. This can be found in your app store. You will need to generate an API key for this - details are given when you first open the app.
 
-If you open the web site in Chrome, after logging in, tap the Chrome menu and then Add to Home Page. This will create an app shortcut so you can go directly to the Fox v2 web site page next time.
 
 <h2>Quick Settings</h2>
 
@@ -76,7 +77,17 @@ For Force discharge, you can also configure:
 <b>Discharge Cut-off SOC</b>: sets the battery SoC where discharging should stop. On newer inverters, battery discharge will stop when the SoC falls to this level and the house load will be met from the grid for the remainder of the time. On older inverters, the system will revert to self use mode and the battery will supply the house load until Min SoC.<br>
 <b>Forced Discharge Power</b>: sets the AC power output by the inverter to supply the house load and export. If the house load exceeds this value, any excess will be drawn from the grid. If the house load is lower than this, any excess will be exported (up to the export limit). If this value is 0W, the battery will not discharge and the house load will be drawn from the grid.
 
-Mode Scheduler also now sets a default work mode, under Remaining Time Mode (Remaining Time Slots). This creates a hidden time period that spans 00:00 to 23:59 with the work mode you select.
+<h2>Web site Settings</h2>
+
+If you access the web site and then Quick Settings, you can check your Mode Scheduler settings. The page looks like this:
+
+<img width="600" alt="Mode Scheduler" src="https://github.com/user-attachments/assets/50049662-61ce-402e-8534-d62ab553d2a4" />
+
+Each time period, viewed via the web site, has specific Min and Max SOC settings. These are different to the system settings and these are the settings that will apply when Mode Scheduler is active. You cannot see these settings in the app. You need to use the web site if you want to change the defaul values.
+
+The Fox app also sets a default work mode (Remaining Time Mode in the app, Remaining Time Slots on the web site). This creates a hidden time period in the app that spans 00:00 to 23:59 with the work mode you select. You can see this extra period on the web site.
+
+<b>If you have problems with your battery not charging, you should delete the Remaining Time Slots period using the web site and then Submit</b>
 
 <h2>Battery Info</h2>
 
