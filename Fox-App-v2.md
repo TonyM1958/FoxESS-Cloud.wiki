@@ -12,7 +12,7 @@ b) the Energy Stats app. This can be found in your app store. You will need to g
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/1bcc2836-423d-494e-b596-3baee33aefa5" />
 
 This screen allows you to set some basic inverter operating parameters:
-
+<br><br>
 <b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value and will need to disable Mode Scheduler first by setting one of the basic operating modes.
 
 <b>System Max. SOC</b>: sets the battery SoC where grid charging will stop. This does not limit charging from solar. Changing this will have no effect when you are running Mode Scheduler as it only affects Grid Charging settings, which are not accessible via the app. You will need to manage the grid charging in the Fox ESS web site or using 3rd party apps, such as Energy Stats.
@@ -29,11 +29,9 @@ This screen allows you to set some basic inverter operating parameters:
 
 <h2>Grid Charge Times</h2>
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/6484f63c-b76c-47b1-89e7-c8d587c1b5ad" />
-
 There is no longer a direct link to the grid charge times in the latest Fox app. Previously, these settings could be accessed by tapping the battery on the home page. If you want to edit the simple grid charge times, you need to use the website (Quick Settings) or Energy Stats app (Settings, Battery).
-
-<img width="600" alt="Grid Charge Time" src="https://github.com/user-attachments/assets/5e5ca56b-7eb2-4364-be14-a1fc1f8c8ef8" />
+<br><br>
+<img width="800" alt="Grid Charge Time" src="https://github.com/user-attachments/assets/5e5ca56b-7eb2-4364-be14-a1fc1f8c8ef8" />
 
 
 <h2>Work Mode</h2>
@@ -54,17 +52,15 @@ If you don't see Mode Scheduler in the Advanced section, you may need to get you
 If you set the work mode to use Mode Scheduler, you can set and edit different time periods. You see a screen similar to this:
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/c4313744-5d51-4dc7-9223-b7056c30f1dd" />
-
+<br><br>
 System Min. SOC and System Max. SOC are shown on the Mode Scheduler screen. Don't be fooled, these settings are nothing to with Mode Scheduler and are completely ignored. They only affect inverter operation when Mode Scheduler is NOT enabled.
 
-Instead, when setting time periods in Mode Scheduler, time periods are hard coded to set Min SoC to 10% and Max SoC to 100% and these over-ride your system settings.
-
-You cannot change the values for a time period within the Fox app. You need to use the web site (Quick Settings) or Energy Stats app (Settings, Inverter) if you want to make changes.
+When setting time periods in Mode Scheduler, time periods are hard coded to set Min SoC to 10% and Max SoC to 100% and these over-ride your system settings. You cannot change the values for a time period within the Fox app. You need to use the web site (Quick Settings - see below) or Energy Stats app (Settings, Inverter) if you want to make changes.
 
 To add a time period, click Add a Schedule:
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/822fe84a-3007-43bb-be49-3877c7be6f1d" />
-
+<br><br>
 You can now select a work mode - either one of the basic modes, Force Charge or Force Discharge. You can also set a time period when this mode will be active.
 
 Each time period you set can be enabled or disabled. 
@@ -84,7 +80,7 @@ For Force discharge, you can also configure:
 
 If you access the web site and then Quick Settings, you can check your Mode Scheduler settings. The page looks like this:
 
-<img width="600" alt="Mode Scheduler" src="https://github.com/user-attachments/assets/50049662-61ce-402e-8534-d62ab553d2a4" />
+<img width="800" alt="Mode Scheduler" src="https://github.com/user-attachments/assets/50049662-61ce-402e-8534-d62ab553d2a4" />
 
 Each time period, viewed via the web site, has specific Min and Max SOC settings. These are different to the system settings and these are the settings that will apply when Mode Scheduler is active. You cannot see these settings in the app. You need to use the web site if you want to change the defaul values.
 
