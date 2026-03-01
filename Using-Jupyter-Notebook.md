@@ -55,6 +55,8 @@ Simply run the cell to get your battery information. For example:
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/c86d6a24-928a-4ea0-bb4e-395809e6b992">
 
+<b>Note:</b> this information is only available on some inverter models. Most gen 2 inverters (H1-G2, KH, H3 smart etc) do not provide access to cell temperatures or voltages. Please check if this information is available under your inverter Advanced / Remote installer settings.
+
 ## Generate CSV upload data for PV Output
 *Relevant to:  pvoutput.ipynb, pvoutput_tou.ipynb*
 
