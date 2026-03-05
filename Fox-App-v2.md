@@ -83,8 +83,8 @@ If you access the web site and then Quick Settings, you can check your Mode Sche
 Each time period, viewed via the web site, has specific Min and Max SOC settings. These are different to the system settings and these are the settings that will apply when Mode Scheduler is active. You cannot see these settings in the app. You need to use the web site if you want to change the defaul values.
 <br><br>
 The Fox app also creates a default work mode period (Remaining Time Mode in the app, Remaining Time Slots on the web site). This is a hidden time period in the app that spans 00:00 to 23:59 with the work mode you select. You can see this extra period using the web site but cannot delete it.
-
-<i>Avoid setting a user time period that starts at 00:01 as this may not work because the Remaining Time period starts just before this. If you use 00:00 instead, this seems to work</i>
+<br><br>
+<i>Don't set a user time period that starts at 00:01 as this may not work because the Remaining Time period pre-empts this by starting at 00:00. If you use 00:00 instead, this seems to work</i>
 
 <h2>Battery Info</h2>
 
