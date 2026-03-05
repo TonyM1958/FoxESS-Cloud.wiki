@@ -86,6 +86,10 @@ The Fox app also creates a default work mode period (Remaining Time Mode in the 
 <br><br>
 <i>Don't set a user time period that starts at 00:01 as this may not work because the Remaining Time period pre-empts this by starting at 00:00. If you use 00:00 instead, this seems to work</i>
 
+<h2>Still doesn't charge</h2>
+
+If you've checked all your charge settings and it still won't charge, check your [Import Limit](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit)
+
 <h2>Battery Info</h2>
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/00ecace3-1a2e-4250-af7e-01b70dc02944.jpg" width=600>
