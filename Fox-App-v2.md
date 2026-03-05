@@ -88,7 +88,7 @@ The Fox app also creates a default work mode period (Remaining Time Mode in the 
 
 <h2>Still doesn't charge</h2>
 
-If you've checked all your charge settings and it still won't charge, check your [Import Limit](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit)
+If you've checked all your charge settings and it still won't charge, check your [Import Limit](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit) is set correctly.
 
 <h2>Battery Info</h2>
 
