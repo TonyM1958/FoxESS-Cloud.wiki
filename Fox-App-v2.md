@@ -84,6 +84,8 @@ Each time period, viewed via the web site, has specific Min and Max SOC settings
 <br><br>
 The Fox app also creates a default work mode period (Remaining Time Mode in the app, Remaining Time Slots on the web site). This is a hidden time period in the app that spans 00:00 to 23:59 with the work mode you select. You can see this extra period using the web site but cannot delete it.
 
+<i>Avoid setting a user time period that starts at 00:01 as this may not work because the Remaining Time period starts just before this. If you use 00:00 instead, this seems to work</i>
+
 <h2>Battery Info</h2>
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/00ecace3-1a2e-4250-af7e-01b70dc02944.jpg" width=600>
