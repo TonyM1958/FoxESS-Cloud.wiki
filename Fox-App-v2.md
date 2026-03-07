@@ -19,13 +19,16 @@ This screen allows you to set some basic inverter operating parameters:
 
 <b>Backup Cut-off SOC</b> (also know as Min SoC): this sets the battery SoC where discharging will stop when the inverter is operating off-grid. When you reach this, EPS power from the inverter will stop. The off-grid Min SoC must be the same or less than the on-grid Min SOC.
 
+<b>Battery Heating</b>: allows you to configure the battery heating, if your battery supports it. If you have heating and this option isn't present, you may need to your inverter and battery firmware updated.
+
+<b>StormSafe Charging</b>: enable or disable charging from the grid when there are weather warnings for your area.
+
+<i>Note: Fox app v2.2.3 removes access to Import and Export Limits for end-users</i>
+
 <b>Import Limit</b>: sets the maximum power (in Watts) that is allowed to be imported from the grid if your inverter supports this. Import limits are explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit)
 
 <b>Export Limit</b>: sets the maximum power (in Watts) that is allowed to be exported to the grid. This can be used to throttle exporting by the inverter but must not be set higher than the maximum export allowed by your network operator (DNO). Inverters also have an export current limit that should be set by your installer and that will take priority over the power limit.
 
-<b>Battery Heating</b>: allows you to configure the battery heating, if your battery supports it. If you have heating and this option isn't present, you may need to your inverter and battery firmware updated.
-
-<b>StormSafe Charging</b>: enable or disable charging from the grid when there are weather warnings for your area.
 
 <h2>Grid Charge Times</h2>
 
