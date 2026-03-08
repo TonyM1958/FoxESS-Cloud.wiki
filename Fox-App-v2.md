@@ -102,3 +102,6 @@ The new battery information screen now shows the lowest cell temperature, as opp
 Within a stack of batteries, the lowest cell temperature is usually the bottom battery and temperatures rise by a few degrees as you go up the stack.
 <br><br>
 If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited.
+
+<h2>History</h2>
+7th March 2026 - updated for app v2.2.3, with changes to Import and Export Limit settings.
