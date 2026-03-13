@@ -13,7 +13,7 @@ b) the Energy Stats app. This can be found in your app store. You will need to g
 
 This screen allows you to set some basic inverter operating parameters:
 <br><br>
-<b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value and will need to disable Mode Scheduler first by setting one of the basic operating modes.
+<b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value as it is not used. 
 
 <b>System Max. SOC</b>: on older inverters, this sets the battery SoC where grid charging will stop. It has no effect when you are running Mode Scheduler (see below). On newer inverters with up to date firmware, this setting may limit charging from solar (including when Mode Scheduler is enabled).
 
@@ -57,9 +57,9 @@ If you set the work mode to use Mode Scheduler and click the blue arrows, you ca
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/c4313744-5d51-4dc7-9223-b7056c30f1dd" />
 <br><br>
 System Min. SOC and System Max. SOC are shown on the Mode Scheduler screen. Don't be fooled, these settings are nothing to do with Mode Scheduler. They only affect inverter operation when Mode Scheduler is NOT enabled. When setting time periods in Mode Scheduler, each time period you create is set with Min SoC = 10% and Max SoC = 100% and these over-ride your system settings. You cannot change these values within the Fox app and you will need to use the web site (Quick Settings, see below) or Energy Stats app (Settings, Inverter) if you want to make changes.
-
+<br><br>
 To add a time period, click Add a Schedule:
-
+<br><br>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/822fe84a-3007-43bb-be49-3877c7be6f1d" />
 <br><br>
 You can now select a work mode - either one of the basic modes, Force Charge or Force Discharge. You can also set a time period when this mode will be active.
@@ -83,7 +83,7 @@ If you access the web site and then Quick Settings, you can check your Mode Sche
 
 <img width="800" alt="Mode Scheduler" src="https://github.com/user-attachments/assets/50049662-61ce-402e-8534-d62ab553d2a4" />
 <br><br>
-Each time period, viewed via the web site, has specific Min and Max SOC settings. These are different to the system settings and these are the settings that will apply when Mode Scheduler is active. You cannot see these settings in the app. You need to use the web site if you want to change the defaul values.
+Each time period, viewed via the web site, has specific Min and Max SOC settings. These are different to the system settings and these are the settings that will apply when Mode Scheduler is active. <b>You cannot see these settings in the app. You need to use the web site or Energy Stats if you want to change the default values.</b>
 <br><br>
 The Fox app also creates a default work mode period (Remaining Time Mode in the app, Remaining Time Slots on the web site). This is a hidden time period in the app that spans 00:00 to 23:59 with the work mode you select. You can see this extra period using the web site but cannot delete it.
 <br><br>
