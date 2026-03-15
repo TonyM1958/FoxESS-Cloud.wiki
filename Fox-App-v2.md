@@ -83,7 +83,9 @@ If you access the web site and then Quick Settings, you can check your Mode Sche
 
 <img width="800" alt="Mode Scheduler" src="https://github.com/user-attachments/assets/50049662-61ce-402e-8534-d62ab553d2a4" />
 <br><br>
-Each time period, viewed via the web site, has specific Min and Max SOC settings. These are different to the system settings and these are the settings that will apply when Mode Scheduler is active. <b>You cannot see these settings in the app. You need to use the web site or Energy Stats if you want to change the default values.</b>
+Each time period, viewed via the web site, has specific Min and Max SOC settings. These are different to the system settings and these are the settings that will apply when Mode Scheduler is active. <b>You cannot see these settings in the app.</b>
+<br><br>
+<b>To change your Min SoC, you need to edit all of the Mode Scheduler time periods using the web site or Energy Stats app. Changing System Min SoC in the app will make no difference. The value shown in the app reflects the current operating Min SoC</b>
 <br><br>
 The Fox app also creates a default work mode period (Remaining Time Mode in the app, Remaining Time Slots on the web site). This is a hidden time period in the app that spans 00:00 to 23:59 with the work mode you select. You can see this extra period using the web site but cannot delete it.
 <br><br>
