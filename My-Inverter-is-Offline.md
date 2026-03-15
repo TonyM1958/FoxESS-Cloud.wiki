@@ -15,3 +15,14 @@ If your data logger is plugged in (not integrated or WL), then one option is to 
 If this doesn't work, your data logger may have lost the WiFi password. With recent data loggers, you can reset the password via the app by going to Me, WLAN Configuration. You need to be next to the inverter as your phone will connect to the data logger over BlueTooth. <i>There is a rumour (not confirmed by Fox) that the Fox app v2.2.2 may corrupt the WiFi password but you may only notice this when the data logger needs to reconnect. Make sure you update to app v2.2.3 or later</i>
 
 If your data logger is integrated and you have tried to reset the password and it's still not working, you may need to do a full system restart. There is a video guide [here](https://youtu.be/xBTtKaX-k14)
+
+## Intermittent or Regular Connection Problems
+If you keep loosing your connection, it may be due to poor WiFi signal. Symptoms of this can the inverter showing as offline from time to time but, more commonly, timeouts when trying to change settings on your inverter. This is because changing settings requires real time 2 way communication between the Fox cloud and inverter, while updating power values every 5 minutes can recover from temporary connection loss.
+
+The data logger connects using the 2.4GHz band and this is used by other devices in your house, including microwave ovens, your neighbours WiFi etc. You may need to look at other devices that could cause interference.
+
+You can also look at adding a signal booster and creating a WiFi name (SSID) specifically for your inverter. If you have a WL model inverter (with integrated data logger), check that the antenna is attached to the inverter as you won't get a reliable connection without this.
+
+If you still get connection problems, you may need to look at other options, such as swapping to a data logger with a wired connection instead of WiFi.
+
+Another thing to investigate may be the router you are using. Most routers will happily run 24 x 7 but a few (such as Amazon Eero) including automatic software updates that cannot be turned off. This can cause the router to reboot unexpectedly and drop the data logger connection.
