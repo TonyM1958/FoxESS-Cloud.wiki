@@ -2,6 +2,9 @@ If your app shows this, your inverter is offline (the data logger is unable to c
 <br><br>
 <img width="500" alt="offline" src="https://github.com/user-attachments/assets/5ea36126-6f9b-4807-a246-8aebd380c77b" />
 <br><br>
+While this could be a general cloud problem (affecting everyone), this is quite rare and quickly gets posted about on the FB group. Check the group as it is unlikely you will be the first to notice this.
+
+Most of the time, it's a local connection problem however.
 ## Check the data logger
 The data logger (also called a dongle or WiFi dongle) has a red flashing light and a green flashing light. When it's working, the red light flashes once a second and the green light flashes around every 10 seconds.
 
