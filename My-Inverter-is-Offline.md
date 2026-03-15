@@ -24,7 +24,7 @@ If your data logger is integrated and you have tried to reset the password and i
 ## Intermittent or Regular Connection Problems
 If you keep loosing your connection, it may be due to poor WiFi signal. Symptoms of this can the inverter showing as offline from time to time but, more commonly, timeouts when trying to change settings on your inverter. This is because changing settings requires real time 2 way communication between the Fox cloud and inverter, while updating power values every 5 minutes can recover from temporary connection loss.
 
-The data logger connects using the 2.4GHz band and this is used by other devices in your house, including microwave ovens, your neighbours WiFi etc. You may need to look at other devices that could cause interference.
+The data logger connects using the licence free 2.4GHz band. Unfortunately, this means it is also used by other devices in your house, including microwave ovens, security systems, your neighbours WiFi, Bluetooth devices etc. You may need to look at what other devices that could cause interference. The signal can also be blocked by various household items, such as water cylinders, foil backed platerboard or metal appliances (including your inverter and batteries).
 
 You can also look at adding a signal booster and creating a WiFi name (SSID) specifically for your inverter. If you have a WL model inverter (with integrated data logger), check that the antenna is attached to the inverter as you won't get a reliable connection without this.
 
