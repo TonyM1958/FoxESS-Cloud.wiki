@@ -30,4 +30,4 @@ You can also look at adding a signal booster and creating a WiFi name (SSID) spe
 
 If you still get connection problems, you may need to look at other options, such as swapping to a data logger with a wired connection instead of WiFi.
 
-Another thing to investigate may be the router you are using. Most routers will happily run 24 x 7 but a few (such as Amazon Eero) including automatic software updates that cannot be turned off. This can cause the router to reboot unexpectedly and drop the data logger connection.
+Another thing to investigate may be the router you are using. Most routers will happily run 24 x 7 but a few (such as Amazon Eero) have automatic software updates that cannot be turned off. This can cause the router to reboot unexpectedly and the data logger is unable to reconnect.
