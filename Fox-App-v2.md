@@ -62,12 +62,12 @@ To add a time period, click Add a Schedule:
 <br><br>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/822fe84a-3007-43bb-be49-3877c7be6f1d" />
 <br><br>
-You can now select a work mode - either one of the basic modes, Force Charge or Force Discharge. You can also set a time period when this mode will be active. The start time must be before the end time and a time period cannot pass through midnight.
+You can now select a work mode - either one of the basic modes, Force Charge or Force Discharge. You can also set a time period when this mode will be active. The end time must be after the start time and a time period cannot pass through midnight.
 <br><br>
 Each time period you set can be enabled or disabled. 
 <br><br>
 For force charge, you can also configure:
-
+<br><br>
 <b>Charging Cut-Off SOC</b>: sets the battery SoC where charging from the grid should stop. This should work on newer inverters but is not supported on older inverters. For older inverters, you need to use the web site or Energy Stats app to configure Max SoC within a time period to limit charging. In any case, once the grid charge SoC is reached, the battery will continue to charge to 100% from solar.<br>
 <b>Charge Power from Grid</b>: sets the AC power to use for charging on newer inverters. On older inverters, the charge power is fixed (up to 5kW or the inverter rating) and you cannot alter the charge rate within a time period.<br>
 <b>Charging from Grid Enabled</b>: if this is on, the charge power is used. If this switch is off, the charge power is 0W and the battery will not charge or discharge and your house will run from the grid. On older inverters, where charge power is not supported, the battery will charge even if charging is disabled.
