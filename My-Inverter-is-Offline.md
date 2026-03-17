@@ -37,6 +37,6 @@ If your inverter is online but the values are not changing, check the power flow
 
 You may also see the values are frozen in Home Assistant as the Modbus registers won't be updating.
 
-You will need to do a full reboot to get it working again as described [here](https://youtu.be/xBTtKaX-k14)
+You will need to do a full reboot to get it working again as described [here](https://youtu.be/xBTtKaX-k14).
 
 This problem seems to be related to Mode Scheduler as it does not happen when Mode Scheduler is disabled. Contact your installer or Fox and make sure your inverter firmware is up to date.
