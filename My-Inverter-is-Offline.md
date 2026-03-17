@@ -33,6 +33,6 @@ If you still get connection problems, you may need to look at other options, suc
 Another thing to investigate may be the router you are using. Most routers will happily run 24 x 7 but a few (such as Amazon Eero) have automatic software updates that cannot be turned off. This can cause the router to reboot unexpectedly and the data logger is unable to reconnect.
 
 ## Online but not updating values
-If your inverter is online but the values are not changing, check the power flows charts (Daily Production >). If the power values are static (flat lines), then the inverter manager has crashed and is not updating the power values. You will need to do a full reboot to get it working again as described [here](https://youtu.be/xBTtKaX-k14)
+If your inverter is online but the values are not changing, check the power flows charts (Daily Production >). If the power values are static (flat lines), and only the battery SoC is changing, then the inverter manager has crashed and is not updating the power values. You will need to do a full reboot to get it working again as described [here](https://youtu.be/xBTtKaX-k14)
 
 This problem seems to be related to Mode Scheduler as it does not happen when Mode Scheduler is disabled. Contact your installer or Fox and make sure your inverter firmware is up to date.
