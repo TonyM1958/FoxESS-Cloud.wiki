@@ -33,7 +33,7 @@ If you still get connection problems, you may need to look at other options, suc
 Another thing to investigate may be the router you are using. Most routers will happily run 24 x 7 but a few (such as Amazon Eero) have automatic software updates that cannot be turned off. This can cause the router to reboot unexpectedly and the data logger is unable to reconnect.
 
 ## Online but not updating values
-If your inverter is online but the values are not changing, check the power flows charts (Daily Production >). If the power values are static (flat lines) and only the battery SoC is changing, then the inverter Manager (or Master?) has crashed and is not updating the power values sent to the app.
+If your inverter is online but the values are not changing, check the power flow charts (Daily Production >). If the power values are static (flat lines) and only the battery SoC is changing, then the inverter reporting process has crashed and is not updating the power values sent to the app.
 
 You may also see the values are frozen in Home Assistant as the Modbus registers won't be updating.
 
