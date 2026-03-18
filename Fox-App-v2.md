@@ -77,7 +77,7 @@ For Force discharge, you can also configure:
 <b>Discharge Cut-off SOC</b>: sets the battery SoC where discharging should stop. On newer inverters, battery discharge will stop when the SoC falls to this level and the house load will be met from the grid for the remainder of the time. On older inverters, the system will revert to self use mode and the battery will supply the house load until Min SoC.<br>
 <b>Forced Discharge Power</b>: sets the AC power output by the inverter to supply the house load and export. If the house load exceeds this value, any excess will be drawn from the grid. If the house load is lower than this, any excess will be exported (up to the export limit). If this value is 0W, the battery will not discharge and the house load will be drawn from the grid.
 
-<i>Force Discharge on newer inverters configured using the Fox app or web site currently draws power from the grid instead of the battery after Discharge Cut off SoC. If you use Energy Stats (must be v2.202 or later, Android only) to configure your schedules, your load may be met by the battery and not the grid after reaching the Discharge Cut Off SoC.</i>
+<i>Force Discharge on newer inverters configured using the Fox app or web site currently draws power from the grid instead of the battery after Discharge Cut off SoC. If you use Energy Stats (must be v2.202 or later, Android only) to configure your schedules, your load should be met by the battery instead of the grid after Discharge Cut Off SoC.</i>
 
 <h2>Mode Scheduler Web Settings</h2>
 
