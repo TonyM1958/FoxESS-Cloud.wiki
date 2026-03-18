@@ -46,15 +46,15 @@ You will need to do a full reboot to get it working again as described [here](ht
 This problem seems to be related to Mode Scheduler as it does not happen when Mode Scheduler is disabled. Contact your installer or Fox and make sure your inverter firmware is up to date.
 
 ## Problems when rebooting
-If you inverter show Off Mode after rebooting, you need to start your inverter. On most models, there is a shortcut by holding down the Enter button until the screen prompts Start? (on some models, you will need to go into the Menus and find the Start option).
+If your inverter shows Off Mode after rebooting, you need to start your inverter. On most models, there is a shortcut, holding down the Enter button until the screen prompts Start? but on other models, you will need to go into the Menus and find the Start option.
 
-Press Enter to accept and the inverter should then show Waiting, followed by a 60 second count down and then go into Checking. After some clicking (relays engaging), the screen should show Normal with the output power and the battery SoC. If you see this, the inverter has started successfully.
+After you run the Start command, the inverter should then show 'Waiting...', followed by a 60 second count down and then go to 'Checking...'. After some clicking (relays engaging), the screen should show 'Normal' with the output power and the battery SoC. If you see this, the inverter has started successfully.
 
-In some cases, the inverter may return to Waiting after Checking and keep cycling. If this happens, try this:
+In some cases, the inverter may return to 'Waiting...' after 'Checking...' and keep cycling. If this happens, try this:
 
 * Stop the inverter (by holding the Enter key or using the menus)
 * Turn off the DC panel isolator (black switch at the left hand side or bottom of the inverter)
 * Start the inverter again
 * When it has started, turn the DC panel isolator back on again
 
-It's not clear why this problem occurs but it appears to happen more often when it's dark and the solar panels are not producing. It appears the inverter startup is trying to check the MPPT but not getting the result it wants to see. Turning off the panels may bypass this check.
+It's not clear why this problem occurs but it appears to happen more often when it's dark and the PV inputs are below the MPPT start up voltage. The inverter may be checking the MPPT but not getting the result it wants. Turning off the panels may allow it to bypass this check.
