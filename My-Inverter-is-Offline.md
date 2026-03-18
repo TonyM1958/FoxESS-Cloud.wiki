@@ -34,9 +34,9 @@ Another thing to investigate may be the router you are using. Most routers will 
 
 ## Online but not updating values
 If your inverter is online but the values are not changing, check the power flow charts (Daily Production >).
-
-![1000025369](https://github.com/user-attachments/assets/23695fda-0150-412f-b4f1-2d340712929c)
-
+<br><br>
+<img width="480" alt="frozen" src="https://github.com/user-attachments/assets/f4e9ada7-fa47-427d-879f-1ad5ded2eef7" />
+<br><br>
 If the power values are static (flat lines from 8pm here) and only the battery SoC is changing, then the inverter reporting process has crashed and is not updating the power values sent to the app.
 
 You may also see the values are frozen in Home Assistant as the Modbus registers won't be updating.
@@ -44,3 +44,17 @@ You may also see the values are frozen in Home Assistant as the Modbus registers
 You will need to do a full reboot to get it working again as described [here](https://youtu.be/xBTtKaX-k14).
 
 This problem seems to be related to Mode Scheduler as it does not happen when Mode Scheduler is disabled. Contact your installer or Fox and make sure your inverter firmware is up to date.
+
+## Problems when rebooting
+If you inverter show Off Mode after rebooting, you need to start your inverter. On most models, there is a shortcut by holding down the Enter button until the screen prompts Start? (on some models, you will need to go into the Menus and find the Start option).
+
+Press Enter to accept and the inverter should then show Waiting, followed by a 60 second count down and then go into Checking. After some clicking (relays engaging), the screen should show Normal with the output power and the battery SoC. If you see this, the inverter has started successfully.
+
+In some cases, the inverter may return to Waiting after Checking and keep cycling. If this happens, try this:
+
+* Stop the inverter (by holding the Enter key or using the menus)
+* Turn off the DC panel isolator (black switch at the left hand side or bottom of the inverter)
+* Start the inverter again
+* When it has started, turn the DC panel isolator back on again
+
+It's not clear why this problem occurs but it appears to happen more often when it's dark and the solar panels are not producing. It appears the inverter startup is trying to check the MPPT but not getting the result it wants to see. Turning off the panels may bypass this check.
