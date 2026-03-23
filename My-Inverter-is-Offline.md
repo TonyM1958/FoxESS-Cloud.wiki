@@ -45,6 +45,13 @@ You will need to do a full reboot to get it working again as described [here](ht
 
 This problem seems to be related to Mode Scheduler as it does not happen when Mode Scheduler is disabled. Contact your installer or Fox and make sure your inverter firmware is up to date.
 
+## Battery has disappeared
+You may also see the battery in the app but it's showing in Standby.
+
+Go look at the battery and see if there are any lights on. You may just need to turn it back on.
+
+Fox has been updating firmware and it seems the battery may decide it has been disconnected and shuts down to reduce power. When the inverter reboots after the update, it can't see the battery so carries on without one and doesn't flag an error (it used to error on gen 1 inverters but gen 2 inverters now just assume there isn't a battery and go into solar mode if they don't find one during POST).
+
 ## Problems when rebooting
 If your inverter shows Off Mode after rebooting, you need to start your inverter. On most models, there is a shortcut, holding down the Enter button until the screen prompts Start? but on other models, you will need to go into the Menus and find the Start option.
 
