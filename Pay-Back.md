@@ -2,7 +2,7 @@ Worked example of how I might calculate payback.
 
 ## Inverter Data
 
-If I go to the Fox ESS web site and look under Analysis and select Total, I can  see the energy values for my inverter since it was installed:
+If you look in the Fox ESS app or web site and look at your Analysis Statistics, you will see Total. These are the values your inverter energy counters have registered since it was installed:
 <br><br>
 <img width="480" alt="fox values" src="https://github.com/user-attachments/assets/fb4453e3-922a-4c26-b078-670b0bd9a379" />
 <br><br>
