@@ -34,7 +34,7 @@ My system has been installed for 1,162 days and the cost including installation 
 The payback to date is £4,376.5 or an average of £3.77 per day. Recouping the original cost will take 3,184 days (8 years, 9 months).
 
 ## Self Sufficiency
-While you are looking at the data, why not work out your self sufficiency. There are 2 versions:
+While you are looking at the data, you can also work out your self sufficiency to date. There are 2 versions:
 
-+ <b>Absolute Self Sufficiency:</b> is based on what you imported and consumed. In this case, it's 1 - 7.90 / 16.75 = <b>52.8%</b>
-+ <b>Net Self Sufficiency:</b> takes account of what you also exported, on the basis that this offsets what you imported. This is 1 - (7.90 - 4.95) / 16.75 = <b>82.4%</b>
++ <b>Absolute Self Sufficiency:</b> is based on the ratio of what you imported and consumed.<br>1 - 7.90 / 16.75 = <b>52.8%</b>
++ <b>Net Self Sufficiency:</b> takes account of what you also exported, as this offsets what you imported.<br>1 - (7.90 - 4.95) / 16.75 = <b>82.4%</b>
