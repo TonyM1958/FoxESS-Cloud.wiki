@@ -15,7 +15,7 @@ The numbers I am interested in are:
 + <b>Exported:</b> 4.95MWh exported to date.
 + <b>Consumed:</b> consumption (measured by Home Assistant) is 16.75MWh and the number reported by Fox is 18.10MWh. This is because the Fox data is calculated and includes system losses of 1.35MWh, giving an overall system efficiency of 92.5%. If you only have the number from the Fox web site, multiple by 0.925 to allow for these losses.
 
-## Pay Back
+## Payback
 If I didn't have solar and battery, I would have consumed 16.75MWh. Using a standard variable tariff, this would have cost around 26p / kWh so my import cost to date would have been £4,355.
 
 Using a smart tariff and solar:
@@ -23,3 +23,10 @@ Using a smart tariff and solar:
 + my export of 4.95MWh was at around 14p/kWh so I have been credited £693.
 
 Overall, my pay back to date is £4355 - £671.50 + £693 = <b>£4,376.5</b>
+
+<i>From an accounting point of view, you can make this a lot more complicated by trying to allow for all the changes in tariff that might have occured since your system was installed but then you really need to start allowing for inflation, cost of money etc and it gets really complicated. I  tend to just work out the value to me using todays prices.</i>
+
+## Return on investment
+My system has been installed for 1,162 days and the cost including installation and VAT was £11,995.
+
+The payback to date is £4,376.5 or an average of £3.77 per day. Recouping the original cost will take 3,184 days (8 years, 9 months).
