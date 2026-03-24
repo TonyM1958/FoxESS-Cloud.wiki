@@ -1,4 +1,4 @@
-Worked example of how I might calculate payback.
+Worked example of how I calculate system payback and return on investment (ROI).
 
 ## Inverter Data
 
