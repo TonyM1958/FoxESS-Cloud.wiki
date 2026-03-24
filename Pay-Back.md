@@ -11,8 +11,8 @@ I also track the data via Home Assistant, so I can use the values I get there to
 <img width="420" alt="ha values" src="https://github.com/user-attachments/assets/c918758c-17b2-4706-a26e-5e6cd3033476" />
 <br><br>
 The numbers I am interested in are:
-+ <b>Grid Import:</b> 7.90MWh used to date.
-+ <b>Grid Export:</b> 4.95MWh exported to date.
++ <b>Imported:</b> 7.90MWh used to date.
++ <b>Exported:</b> 4.95MWh exported to date.
 + <b>Consumed:</b> consumption (measured by Home Assistant) is 16.75MWh and the number reported by Fox is 18.10MWh. This is because the Fox data is calculated and includes system losses of 1.35MWh, giving an overall system efficiency of 92.5%. If you only have the number from the Fox web site, multiple by 0.925 to allow for these losses.
 
 ## Pay Back
