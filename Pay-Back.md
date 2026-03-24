@@ -10,3 +10,8 @@ I also track the data via Home Assistant, so I can use the values I get there to
 <br><br>
 <img width="420" alt="ha values" src="https://github.com/user-attachments/assets/c918758c-17b2-4706-a26e-5e6cd3033476" />
 <br><br>
+The numbers I am interested in are:
++ <b>PV Produced:</b> consistent with 15.98MWh produced to date.
++ <b>Grid Import:</b> consistent with 7.90MWh used to date.
++ <b>Grid Export:</b> consistent with 4.95MWh exported to date.
++ <b>Consumed:<b> not consistent. This is
