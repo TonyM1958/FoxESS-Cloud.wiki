@@ -24,7 +24,7 @@ Using a smart tariff and solar:
 
 Overall, my pay back to date is £4355 - £671.50 + £693 = <b>£4,376.5</b>
 
-<i>From an accounting point of view, you can make this a lot more complicated by trying to allow for changes in tariff since your system was installed but then you should allow for inflation, cost of money etc. For simplicity, just work out the value using todays prices.</i>
+<i>You can make this a lot more complicated by trying to allow for changes in tariff but then you should allow for inflation, cost of money etc. For simplicity, just work out the payback using today's typical prices.</i>
 
 ## Return on investment
 My system has been installed for 1,162 days and the cost including installation and VAT was £11,995.
