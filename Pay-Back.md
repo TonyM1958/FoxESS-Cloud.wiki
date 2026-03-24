@@ -22,4 +22,4 @@ Using a smart tariff and solar:
 + my import was 7.90MWh and most of this was off-peak rate at 8.5p/kWh so my actual import cost was £671.50.
 + my export of 4.95MWh was at around 14p/kWh so I have been credited £693.
 
-Overall, my pay back to date is £4355 - £671.50 + £693 = £4,376.5
+Overall, my pay back to date is £4355 - £671.50 + £693 = <b>£4,376.5</b>
