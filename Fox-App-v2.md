@@ -100,9 +100,9 @@ If you've checked all your charge settings and it still won't charge, check your
 <h2>Setting Max SoC</h2>
 On newer inveters, there are now 2 Max SoC settings available via the installer settings and inverter front panel. These are:
 <br><br>
-<b>Max SoC:</b> set the maxiumum SoC for the battery when charging from solar
+<b>Max SoC:</b> the maxiumum SoC for the battery when charging from solar
 <br>
-<b>Max SoC From Grid:</b> set the maximum SoC when using the grid charge settings
+<b>Max SoC From Grid:</b> the maximum SoC when using the grid charge settings (not when using Mode Scheduler)
 <br><br>
 These settings interact and you cannot set Max SoC lower than Max SoC From Grid. With the latest app update, System Max SoC now sets Max SoC. However, you cannot set this lower than Max SoC From Grid or you will get a write failure. If you want to change these settings, the changes need to be made via the installer settings in the app or via the inverter front panel (Settings, 0000, Battery).
 
@@ -117,4 +117,5 @@ Within a stack of batteries, the lowest cell temperature is usually the bottom b
 If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited.
 
 <h2>History</h2>
+25th March 2026 - updated for app v2.2.5 with changes to System Max SoC settings.<br>
 7th March 2026 - updated for app v2.2.3, with changes to Import and Export Limit settings.
