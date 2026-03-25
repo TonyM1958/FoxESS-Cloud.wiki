@@ -106,9 +106,9 @@ On newer inveters, there are now 2 Max SoC settings available via the installer 
 <br>
 <b>Max SoC From Grid:</b> the maximum SoC when using the grid charge settings (not when using Mode Scheduler)
 <br><br>
-These settings interact and you cannot set Max SoC lower than Max SoC From Grid. The app now sets Max SoC from System Max SoC. However, you cannot set this lower than Max SoC From Grid or you will get write failure. If you want to change these settings, this needs to be done via the installer settings in the app. To allow changes in Max SoC, set Max SoC From Grid lower, such as 80%.
-
-This affects grid charge times but not Mode Scheduler. If you want to charge the battery from the grid to a set level, you need to configure Cut Off SoC within your Force Charge Mode Scheduler time periods.
+These settings interact and you cannot set Max SoC lower than Max SoC From Grid. The app now sets Max SoC from System Max SoC. However, you cannot set this lower than Max SoC From Grid or you will get write failure. If you want to change these settings, this needs to be done via the installer settings in the app.
+<br><br>
+This affects grid charge times but not Mode Scheduler. If you want to charge the battery from the grid to a set level, you need to configure the Charging Cut Off SoC in your Force Charge Mode Scheduler time periods.
 
 <h2>Battery Info</h2>
 
