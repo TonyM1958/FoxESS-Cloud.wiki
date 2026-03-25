@@ -15,7 +15,7 @@ This screen allows you to set some basic inverter operating parameters:
 <br><br>
 <b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value as it is not used. 
 
-<b>System Max. SOC</b>: on older inverters, this sets the battery SoC where grid charging will stop. It has no effect when you are running Mode Scheduler (see below). On newer inverters with up to date firmware, this setting may limit charging from solar (including when Mode Scheduler is enabled).
+<b>System Max. SOC</b>: on older inverters, this sets the battery SoC where grid charging will stop. It has no effect when you are running Mode Scheduler (see below). On newer inverters with up to date firmware, this setting may limit charging from solar (including when Mode Scheduler is enabled - see below.
 
 <b>Backup Cut-off SOC</b> (also know as Min SoC): this sets the battery SoC where discharging will stop when the inverter is operating off-grid. When you reach this, EPS power from the inverter will stop. The off-grid Min SoC must be the same or less than the on-grid Min SOC.
 
@@ -96,6 +96,13 @@ The Fox app also creates a default work mode period (Remaining Time Mode in the 
 <h2>Still doesn't charge</h2>
 
 If you've checked all your charge settings and it still won't charge, check your [Import Limit](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit) is set correctly.
+
+<h2>Failure setting Max SoC</h2>
+On newer inveters, there are now 2 Max SoC settings available via the installer settings and inverter front panel. These are:
++ <b>Max SoC:</b> set the maxiumum SoC for the battery when charging from solar
++ <b>Max SoC From Grid:</b> set the maximum SoC when using the grid charge settings
+
+These settings interact and you cannot set Max SoC lower than Max SoC From Grid. With the latest app update, System Max SoC now sets Max SoC. However, you cannot set this lower than Max SoC From Grid or you will get a write failure. If you want to change these settings, the changes need to be made via the installer settings in the app or via the inverter front panel (Settings, 0000, Battery).
 
 <h2>Battery Info</h2>
 
