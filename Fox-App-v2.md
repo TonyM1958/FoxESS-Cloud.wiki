@@ -104,7 +104,7 @@ On newer inveters, there are now 2 Max SoC settings available via the installer 
 <br>
 <b>Max SoC From Grid:</b> the maximum SoC when using the grid charge settings (not when using Mode Scheduler)
 <br><br>
-These settings interact and you cannot set Max SoC lower than Max SoC From Grid. With the latest app update, System Max SoC now sets Max SoC. However, you cannot set this lower than Max SoC From Grid or you will get a write failure. If you want to change these settings, the changes need to be made via the installer settings in the app or via the inverter front panel (Settings, 0000, Battery).
+These settings interact and you cannot set Max SoC lower than Max SoC From Grid. The app now uses System Max SoC to set Max SoC. However, you cannot set this lower than Max SoC From Grid or you will get write failure. If you want to change these settings, this needs to be done via the installer settings in the app.
 
 <h2>Battery Info</h2>
 
