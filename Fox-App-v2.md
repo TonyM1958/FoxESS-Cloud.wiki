@@ -99,9 +99,10 @@ If you've checked all your charge settings and it still won't charge, check your
 
 <h2>Failure setting Max SoC</h2>
 On newer inveters, there are now 2 Max SoC settings available via the installer settings and inverter front panel. These are:
-+ <b>Max SoC:</b> set the maxiumum SoC for the battery when charging from solar
-+ <b>Max SoC From Grid:</b> set the maximum SoC when using the grid charge settings
-
+<br><br>
+* <b>Max SoC:</b> set the maxiumum SoC for the battery when charging from solar
+* <b>Max SoC From Grid:</b> set the maximum SoC when using the grid charge settings
+<br><br>
 These settings interact and you cannot set Max SoC lower than Max SoC From Grid. With the latest app update, System Max SoC now sets Max SoC. However, you cannot set this lower than Max SoC From Grid or you will get a write failure. If you want to change these settings, the changes need to be made via the installer settings in the app or via the inverter front panel (Settings, 0000, Battery).
 
 <h2>Battery Info</h2>
