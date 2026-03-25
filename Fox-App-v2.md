@@ -98,13 +98,17 @@ The Fox app also creates a default work mode period (Remaining Time Mode in the 
 If you've checked all your charge settings and it still won't charge, check your [Import Limit](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit) is set correctly.
 
 <h2>Setting Max SoC</h2>
-On newer inveters, there are now 2 Max SoC settings available via the installer settings and inverter front panel. These are:
+On newer inveters, there are now 2 Max SoC settings available via the installer settings:.
+<br><br>
+<img width="480" alt="settings" src="https://github.com/user-attachments/assets/684cbe0a-8f67-4b6f-b272-c2ccbdc1b624" />
 <br><br>
 <b>Max SoC:</b> the maxiumum SoC for the battery when charging from solar
 <br>
 <b>Max SoC From Grid:</b> the maximum SoC when using the grid charge settings (not when using Mode Scheduler)
 <br><br>
-These settings interact and you cannot set Max SoC lower than Max SoC From Grid. The app now uses System Max SoC to set Max SoC. However, you cannot set this lower than Max SoC From Grid or you will get write failure. If you want to change these settings, this needs to be done via the installer settings in the app.
+These settings interact and you cannot set Max SoC lower than Max SoC From Grid. The app now sets Max SoC from System Max SoC. However, you cannot set this lower than Max SoC From Grid or you will get write failure. If you want to change these settings, this needs to be done via the installer settings in the app. To allow changes in Max SoC, set Max SoC From Grid lower, such as 80%.
+
+This affects grid charge times but not Mode Scheduler. If you want to charge the battery from the grid to a set level, you need to configure Cut Off SoC within your Force Charge Mode Scheduler time periods.
 
 <h2>Battery Info</h2>
 
