@@ -102,9 +102,9 @@ On newer inveters, there are now 2 Max SoC settings available via the installer 
 <br><br>
 <img width="480" alt="settings" src="https://github.com/user-attachments/assets/684cbe0a-8f67-4b6f-b272-c2ccbdc1b624" />
 <br><br>
-<b>Max SoC:</b> the maxiumum SoC for the battery when charging from solar
-<br>
 <b>Max SoC From Grid:</b> the maximum SoC when using the grid charge settings (not when using Mode Scheduler)
+<br>
+<b>Max SoC:</b> the maxiumum SoC for the battery when charging from solar
 <br><br>
 These settings interact and you cannot set Max SoC lower than Max SoC From Grid. The app now sets Max SoC from System Max SoC. However, you cannot set this lower than Max SoC From Grid or you will get write failure. If you want to change these settings, this needs to be done via the installer settings in the app.
 <br><br>
