@@ -96,10 +96,10 @@ The Fox app also creates a default work mode period (Remaining Time Mode in the 
 <h2>Still doesn't work</h2>
 If you've set a schedule but the inverter appears to ignore it and just run in self use, it may be stuck running the Remaining Time Slot 00:00-23:59. You may need to delete this time period. You can't do this in the Fox app and may not be able to do it via the web site either so you may have to edit your schedule using the Energy Stats app:
 <br><br>
-+ Go to Settings, Inverter, Manage Schedules, > to edit
-+ Tap the period with time 00:00:00 - 23:59:59, Delete Time Period
-+ Save
-
+Go to Settings, Inverter, Manage Schedules, > to edit<br>
+Tap the period with time 00:00:00 - 23:59:59, Delete Time Period<br>
+Save
+<br><br>
 If you edit your schedules using the Fox app after doing this, it will put the Default Time Slot back again.
 
 
