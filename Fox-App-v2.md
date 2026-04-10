@@ -94,7 +94,14 @@ The Fox app also creates a default work mode period (Remaining Time Mode in the 
 <i>Don't set a user time period that starts at 00:01 as this may not work because the Remaining Time period pre-empts this by starting at 00:00. If you use 00:00 instead, this seems to work</i>
 
 <h2>Still doesn't work</h2>
-If you've set a schedule but the inverter appears to ignore it and just run in self use, it may be stuck running the Remaining Time Slot 00:00-23:59. You may need to delete this time period. You can't do this in the Fox app and may not be able to do it via the web site either so you may have to edit your schedule using the Energy Stats app. Open the app, Settings, Inverter, Manage Schedules, > to edit, 
+If you've set a schedule but the inverter appears to ignore it and just run in self use, it may be stuck running the Remaining Time Slot 00:00-23:59. You may need to delete this time period. You can't do this in the Fox app and may not be able to do it via the web site either so you may have to edit your schedule using the Energy Stats app:
+<br><br>
++ Go to Settings, Inverter, Manage Schedules, > to edit
++ Tap the period with time 00:00:00 - 23:59:59, Delete Time Period
++ Save
+
+If you edit your schedules using the Fox app after doing this, it will put the Default Time Slot back again.
+
 
 If you've done this and checked all your charge settings and your battery still won't charge, check your [Import Limit](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit) is set correctly.
 
