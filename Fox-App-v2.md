@@ -6,7 +6,6 @@ It also refers to:
 a) the Fox ESS Cloud website - this can be found [here](https://www.foxesscloud.com/v2/login). Use the same username and password as the Fox app. If you open the web site in Chrome, after logging in, tap the Chrome menu and then Add to Home Page. This will create an app shortcut so you can go directly to the Fox v2 web site page next time.
 b) the Energy Stats app. This can be found in your app store. You will need to generate an API key for this - details are given when you first open the app.
 
-
 <h2>Quick Settings</h2>
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/1bcc2836-423d-494e-b596-3baee33aefa5" />
@@ -28,7 +27,6 @@ This screen allows you to set some basic inverter operating parameters:
 <b>Import Limit</b>: sets the maximum power (in Watts) that is allowed to be imported from the grid if your inverter supports this. Import limits are explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit)
 
 <b>Export Limit</b>: sets the maximum power (in Watts) that is allowed to be exported to the grid. This can be used to throttle exporting by the inverter but must not be set higher than the maximum export allowed by your network operator (DNO). Inverters also have an export current limit that should be set by your installer and that will take priority over the power limit.
-
 
 <h2>Grid Charge Times</h2>
 
@@ -94,8 +92,9 @@ The Fox app also creates a default work mode period (Remaining Time Mode in the 
 <i>Don't set a user time period that starts at 00:01 as this may not work because the Remaining Time period pre-empts this by starting at 00:00. If you use 00:00 instead, this seems to work</i>
 
 <h2>Still doesn't work</h2>
+
 If you've set a schedule but the inverter appears to ignore it and just run in self use, it may be stuck running the Remaining Time Slot 00:00-23:59.
-<br><br>
+
 You may need to delete this time period but you can't do this in the Fox app or web site. You can edit your schedule using the Energy Stats app:
 
 + Go to Settings, Inverter, Manage Schedules
@@ -109,6 +108,7 @@ If you edit your schedules using the Fox app after doing this, it will put the D
 If you've done this and checked all your charge settings and your battery still won't charge, check your [Import Limit](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit) is set correctly.
 
 <h2>Setting Max SoC</h2>
+
 On newer inveters, there are now 2 Max SoC settings available via the installer settings:.
 <br><br>
 <img width="480" alt="settings" src="https://github.com/user-attachments/assets/684cbe0a-8f67-4b6f-b272-c2ccbdc1b624" />
