@@ -99,7 +99,7 @@ If you've set a schedule but the inverter appears to ignore it and just run in s
 You can't do this in the Fox app and may not be able to do it via the web site either so you may have to edit your schedule using the Energy Stats app:
 
 + Go to Settings, Inverter, Manage Schedules
-+ > to edit
++ Tap > to edit your schedule
 + Tap the period with time 00:00:00 - 23:59:59
 + Delete Time Period
 + Save
