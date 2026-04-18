@@ -81,8 +81,12 @@ For Force discharge, you can also configure:
 
 <h2>Mode Scheduler Web Settings</h2>
 
-If you access the web site and then Mode Scheduler, Details, you can check your Mode Scheduler settings. The page looks like this:
-
+If you access your Dashboard via the Fox ESS v2 web site and then find Work Mode, Details, you can check your Mode Scheduler settings.
+<br><br>
+<img width="299" height="98" alt="image" src="https://github.com/user-attachments/assets/b4bbd2f0-c55f-4354-bcdb-42a815194889" />
+<br><br>
+The Work Mode page looks like this:
+<br><br>
 <img width="640" alt="Scheduler" src="https://github.com/user-attachments/assets/7198ca5f-e87e-469d-9cc9-b3db39c33e21" />
 <br><br>
 To disable Mode Scheduler, you need to click the drop down and set a basic work mode.
