@@ -142,5 +142,6 @@ Within a stack of batteries, the lowest cell temperature is usually the bottom b
 If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited.
 
 <h2>History</h2>
+18th April 2026 - updated for Fox ESS cloud v2 web site changes to Mode Scheduler.<br>
 25th March 2026 - updated for app v2.2.5 with changes to System Max SoC settings.<br>
 7th March 2026 - updated for app v2.2.3, with changes to Import and Export Limit settings.
