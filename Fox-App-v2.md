@@ -103,13 +103,11 @@ You can also edit your Schedules using the Energy Stats app (Settings, Inverter,
 <br><br>
 <img width="600" alt="Schedules" src="https://github.com/user-attachments/assets/2c9112de-0bf8-4e3f-acd9-ade926c70ef1" />
 <br><br>
-To edit your schedules, tap the screen and then the time period you want to change. Show the Advnaced option if you want to edit Min Soc, Charge or Discharge power or your export / import limit. When done, click Apply and then Save.
+To edit your schedules in Energy Stats, tap the Schedule to enter edit mode and then select the time period you want to change. Select Advanced if you want to edit the Min Soc, Charge / Discharge power, Cut off Soc or pv / export / import limits. When you have made your chahges, tap Apply and then Save.
 
 <h2>Still doesn't work</h2>
 
-If you've set a schedule but the inverter appears to ignore it and just run in self use, it may be stuck running the Remaining Time Slot 00:00-23:59.
-
-You may need to delete this time period but you can't do this in the Fox app or web site. You can edit your schedule using the Energy Stats app:
+If you've set a schedule but the inverter appears to ignore it and just run in self use, it may be stuck running the Remaining Time Slot 00:00-23:59 and you may need to delete this time period. You can't do this using the Fox ESS app or web site but you can using the Energy Stats app, if needed:
 
 + Go to Settings, Inverter, Manage Schedules
 + Tap > to edit your schedule
