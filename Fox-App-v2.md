@@ -30,7 +30,7 @@ This screen allows you to set some basic inverter operating parameters:
 
 <h2>Grid Charge Times</h2>
 
-There is no longer a direct link to the grid charge times in the latest Fox app. Previously, these settings could be accessed by tapping the battery on the home page. If you want to edit the simple grid charge times, you need to use the website (Quick Settings) or Energy Stats app (Settings, Battery).
+There is no longer a direct link to the grid charge times in the latest Fox app or web site. If you want to edit the simple grid charge times, you need to use the Energy Stats app (Settings, Battery).
 <br><br>
 <img width="800" alt="Grid Charge Time" src="https://github.com/user-attachments/assets/5e5ca56b-7eb2-4364-be14-a1fc1f8c8ef8" />
 
