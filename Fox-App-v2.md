@@ -30,7 +30,7 @@ This screen allows you to set some basic inverter operating parameters:
 
 <h2>Grid Charge Times</h2>
 
-There is no longer a link to set the grid charge times in the latest Fox app or web site. You should use Force Charge in Mode Scheduler instead. When you enable Mode Scheduler, any grid charge times you previously set will be removed.
+There is no longer a link to set the grid charge times in the Fox ESS app or web site. You should configure a Force Charge time period in Mode Scheduler instead. When you enable Mode Scheduler, any grid charge times you previously set will be removed.
 
 If you want to edit the grid charge times, you need to either use the inverter front panel (Settings, 0000, Battery, Charge Time) or use the Energy Stats app (Settings, Battery, Charge Schedule).
 <br><br>
@@ -85,6 +85,8 @@ If you access the web site and then Mode Scheduler, Details, you can check your 
 
 <img width="640" alt="Scheduler" src="https://github.com/user-attachments/assets/7198ca5f-e87e-469d-9cc9-b3db39c33e21" />
 <br><br>
+To disable Mode Scheduler, select a basic work mode.
+
 Each time period, viewed via the web site, has specific Min and Max SOC settings. These are different to the system settings and these are the settings that will apply when Mode Scheduler is active. <b>You cannot see these settings in the app.</b>
 <br><br>
 <b>To change your Min SoC, you need to select Edit Schedule and edit all of the Mode Scheduler time periods. Changing System Min SoC in the app will make no difference. The value shown in the app is the operating Min SoC being used by Mode Scheduler when it is enabled</b>
