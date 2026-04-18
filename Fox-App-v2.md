@@ -32,7 +32,7 @@ This screen allows you to set some basic inverter operating parameters:
 
 There is no longer a link to set the grid charge times in the Fox ESS app or web site. You should configure a Force Charge time period in Mode Scheduler instead. When you enable Mode Scheduler, any grid charge times you previously set will be removed.
 
-If you want to edit the grid charge times, you need to either use the inverter front panel (Settings, 0000, Battery, Charge Time) or use the Energy Stats app (Settings, Battery, Charge Schedule).
+If you still want to use or edit the grid charge times, you need to first disable Mode Scheduler and then use the inverter front panel (Settings, 0000, Battery, Charge Time) or the Energy Stats app (Settings, Battery, Charge Schedule):
 <br><br>
 <img width="584" alt="charge times" src="https://github.com/user-attachments/assets/f3de49e0-768f-4d12-81df-13b7e8f7e9bb" />
 
