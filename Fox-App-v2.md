@@ -62,9 +62,9 @@ To add a time period, click Add a Schedule:
 <br><br>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/822fe84a-3007-43bb-be49-3877c7be6f1d" />
 <br><br>
-You can now set a time and a work mode (one of the basic modes, Force Charge or Force Discharge). <i>The end time must be after the start time and a time period cannot pass through midnight. If you see the message "Please select a time period with no mode assigned", your times overlap another time period and you must change the time before you can save it, or go back and remove the clashing time period.</i>
+You can now set a time and a work mode (one of the basic modes, Force Charge or Force Discharge). <i>The end time must be after the start time and a time period cannot pass through midnight. If you see the message "Please select a time period with no mode assigned", your times overlap another time period and you must change the time before you can save it, or go back and remove the clashing time period. Do not set a user time period that starts at 00:01 as this may not work because the Remaining Time period pre-empts this by starting at 00:00. If you use 00:00 instead, this seems to work</i>
 <br><br>
-Each time period you set can be enabled or disabled. <i>Do not set a user time period that starts at 00:01 as this may not work because the Remaining Time period pre-empts this by starting at 00:00. If you use 00:00 instead, this seems to work</i>
+Each time period you set can be enabled or disabled. 
 <br><br>
 For force charge, you can also configure:
 <br><br>
