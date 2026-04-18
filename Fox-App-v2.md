@@ -34,7 +34,7 @@ There is no longer a link to set the grid charge times in the Fox ESS app or web
 
 If you want to edit the grid charge times, you need to either use the inverter front panel (Settings, 0000, Battery, Charge Time) or use the Energy Stats app (Settings, Battery, Charge Schedule).
 <br><br>
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/acb9c008-d26b-41db-b556-ab3d2f91591d" />
+<img width="584" alt="charge times" src="https://github.com/user-attachments/assets/f3de49e0-768f-4d12-81df-13b7e8f7e9bb" />
 
 
 <h2>Work Mode</h2>
