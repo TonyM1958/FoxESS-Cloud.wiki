@@ -12,7 +12,7 @@ b) the Energy Stats app. This can be found in your app store. You will need to g
 
 This screen allows you to set some basic inverter operating parameters:
 <br><br>
-<b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value as it is not used. 
+<b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value and you will need to set Min SoC via Mode Scheduler. 
 
 <b>System Max. SOC</b>: on older inverters, this sets the battery SoC where grid charging will stop. It has no effect when you are running Mode Scheduler (see below). On newer inverters with up to date firmware, this setting may limit charging from solar (including when Mode Scheduler is enabled - see [below](#setting-max-soc).
 
@@ -22,7 +22,7 @@ This screen allows you to set some basic inverter operating parameters:
 
 <b>StormSafe Charging</b>: enable or disable charging from the grid when there are weather warnings for your area.
 
-<i>Note: Fox app v2.2.3 removes access to Import and Export Limits for end-users</i>
+<i>Note: Fox app v2.2.3 removed the ability to change Import and Export Limits for end-users</i>
 
 <b>Import Limit</b>: sets the maximum power (in Watts) that is allowed to be imported from the grid if your inverter supports this. Import limits are explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit)
 
@@ -30,9 +30,11 @@ This screen allows you to set some basic inverter operating parameters:
 
 <h2>Grid Charge Times</h2>
 
-There is no longer a direct link to the grid charge times in the latest Fox app or web site. If you want to edit the simple grid charge times, you need to use the Energy Stats app (Settings, Battery).
+There is no longer a link to set the grid charge times in the latest Fox app or web site. You should use Force Charge in Mode Scheduler instead. When you enable Mode Scheduler, any grid charge times you previously set will be removed.
+
+If you want to edit the grid charge times, you need to either use the inverter front panel (Settings, 0000, Battery, Charge Time) or use the Energy Stats app (Settings, Battery, Charge Schedule).
 <br><br>
-<img width="800" alt="Grid Charge Time" src="https://github.com/user-attachments/assets/5e5ca56b-7eb2-4364-be14-a1fc1f8c8ef8" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/acb9c008-d26b-41db-b556-ab3d2f91591d" />
 
 
 <h2>Work Mode</h2>
@@ -62,7 +64,7 @@ To add a time period, click Add a Schedule:
 <br><br>
 You can now set a time and a work mode (one of the basic modes, Force Charge or Force Discharge). <i>The end time must be after the start time and a time period cannot pass through midnight. If you see the message "Please select a time period with no mode assigned", your times overlap another time period and you must change the time before you can save it, or go back and remove the clashing time period.</i>
 <br><br>
-Each time period you set can be enabled or disabled. 
+Each time period you set can be enabled or disabled. <i>Do not set a user time period that starts at 00:01 as this may not work because the Remaining Time period pre-empts this by starting at 00:00. If you use 00:00 instead, this seems to work</i>
 <br><br>
 For force charge, you can also configure:
 <br><br>
@@ -79,17 +81,23 @@ For Force discharge, you can also configure:
 
 <h2>Mode Scheduler Web Settings</h2>
 
-If you access the web site and then Quick Settings, you can check your Mode Scheduler settings. The page looks like this:
+If you access the web site and then Mode Scheduler, Details, you can check your Mode Scheduler settings. The page looks like this:
 
-<img width="800" alt="Mode Scheduler" src="https://github.com/user-attachments/assets/50049662-61ce-402e-8534-d62ab553d2a4" />
+<img width="640" alt="Scheduler" src="https://github.com/user-attachments/assets/7198ca5f-e87e-469d-9cc9-b3db39c33e21" />
 <br><br>
 Each time period, viewed via the web site, has specific Min and Max SOC settings. These are different to the system settings and these are the settings that will apply when Mode Scheduler is active. <b>You cannot see these settings in the app.</b>
 <br><br>
-<b>To change your Min SoC, you need to edit all of the Mode Scheduler time periods using the web site or Energy Stats app. Changing System Min SoC in the app will make no difference. The value shown in the app is the operating Min SoC being used by Mode Scheduler when it is enabled</b>
+<b>To change your Min SoC, you need to select Edit Schedule and edit all of the Mode Scheduler time periods. Changing System Min SoC in the app will make no difference. The value shown in the app is the operating Min SoC being used by Mode Scheduler when it is enabled</b>
 <br><br>
-The Fox app also creates a default work mode period (Remaining Time Mode in the app, Remaining Time Slots on the web site). This is a hidden time period in the app that spans 00:00 to 23:59 with the work mode you select. You can see this extra period using the web site but cannot delete it.
+The Fox app also creates a default work mode period (Remaining Time Mode in the app, Remaining Time Slots on the web site). This is a hidden time period in the app that spans 00:00 to 23:59 with the work mode you select. You can see this using the web site but cannot delete it.
 <br><br>
-<i>Don't set a user time period that starts at 00:01 as this may not work because the Remaining Time period pre-empts this by starting at 00:00. If you use 00:00 instead, this seems to work</i>
+<img width="640" alt="default" src="https://github.com/user-attachments/assets/9ec72eea-6cea-443b-a9b9-6dad0bd81163" />
+
+You can also edit your Schedules using the Energy Stats app (Settings, Inverter, Manage Schedules):
+<br><br>
+<img width="600" alt="Schedules" src="https://github.com/user-attachments/assets/2c9112de-0bf8-4e3f-acd9-ade926c70ef1" />
+<br><br>
+To edit your schedules, tap the screen and then the time period you want to change. Show the Advnaced option if you want to edit Min Soc, Charge or Discharge power or your export / import limit. When done, click Apply and then Save.
 
 <h2>Still doesn't work</h2>
 
@@ -105,7 +113,7 @@ You may need to delete this time period but you can't do this in the Fox app or 
 
 If you edit your schedules using the Fox app after doing this, it will put the Default Time Slot back again.
 
-If you've done this and checked all your charge settings and your battery still won't charge, check your [Import Limit](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit) is set correctly.
+If you've done this and checked all your charge settings and your battery still won't charge, check your [Import Limit](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit) is set correctly. You may need to ask your installer to change this setting.
 
 <h2>Setting Max SoC</h2>
 
