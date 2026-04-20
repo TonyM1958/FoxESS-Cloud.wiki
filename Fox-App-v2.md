@@ -14,7 +14,7 @@ This screen allows you to set some basic inverter operating parameters:
 <br><br>
 <b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value and you will need to set Min SoC via Mode Scheduler. 
 
-<b>System Max. SOC</b>: on older inverters, this sets the battery SoC where grid charging will stop. It has no effect when you are running Mode Scheduler (see below). On newer inverters with up to date firmware, this setting may limit charging from solar (including when Mode Scheduler is enabled - see [below](#setting-max-soc).
+<b>System Max. SOC</b>: on older inverters, this sets the battery SoC where grid charging will stop. It has no effect when you are running Mode Scheduler (see below). On newer inverters with up to date firmware, this setting limits charging from solar (including when Mode Scheduler is enabled) - see [below](#setting-max-soc).
 
 <b>Backup Cut-off SOC</b> (also know as Min SoC): this sets the battery SoC where discharging will stop when the inverter is operating off-grid. When you reach this, EPS power from the inverter will stop. The off-grid Min SoC must be the same or less than the on-grid Min SOC.
 
