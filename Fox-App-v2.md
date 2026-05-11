@@ -157,14 +157,25 @@ Select 'Week', 'Month', 'Year' or 'Total' to show the long term statistics. Tota
 
 <h2>Battery Info</h2>
 
-<img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/00ecace3-1a2e-4250-af7e-01b70dc02944.jpg" width=600>
-<br><br>
-The new battery information screen now shows the lowest cell temperature, as opposed to the previous Battery Temperature (which is the BMS electronics temperature, up to 10C higher than the cell temperature). This now gives a much better measure of the actual cell operating temperatures. The effect of temperature on battery performance is explained <a href="https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#battery-temperature">here</a>.
-<br><br>
-Within a stack of batteries, the lowest cell temperature is usually the bottom battery and temperatures rise by a few degrees as you go up the stack.
-<br><br>
-If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited.
+<img width="568" alt="image" src="https://github.com/user-attachments/assets/b1e6bff7-51f8-4c92-bb91-bb3bbfe1b74f" /><br><br>
+The battery information screen now shows the Battery SoC, status (Charging, Discharging, Idle), Current Power, Current Voltage, Remaining Energy and Temperature.
 
+This now shows the lowest cell temperature, as opposed to the previous Battery Temperature (which is the BMS electronics temperature, up to 10C higher than the cell temperature). Within a stack of batteries, the lowest cell temperature is usually the bottom battery and temperatures rise by a few degrees as you go up the stack with the highest temperature in the BMS at the top.
+
+The lowest cell temperature affects battery operation as explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#battery-temperature). If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited.
+
+If you tap 'Info' and then 'Detailed Parameters', you see a screen similar to this with detailed information about your battery:
+<br><br>
+<img width="565" alt="image" src="https://github.com/user-attachments/assets/fbdbdd07-1acc-4474-8b69-0917ef419957" />
+<br><br>
+<b>Nominal Energy:</b> shows the rated capacity of your battery as supplied from the factory.
+<b>SoC:</b> is the current battery state of charge.
+<b>Remaining Energy:</b> is the energy stored in the battery. This is calculated from the Current Capacity (Nominal Energy x SoH) x SoC.
+<b>Battery Power, Current and Voltage:</b> the current values from the battery.
+<b>Min. Battery Temperature:</b> the lowest cell temperature, explained above.
+<b> Daily / Total Discharged / Charged Energy:</b> the daily and total energy charged and discharged by the battery. The Energy Throughput (referred to in the battery warranty) is Total Discharged Energy + Total Charged Energy.
+<b>SoH:</b> battery State of Health indicates the available / current battery capacity compared to the rated capacity (Nominal Energy). The current battery capacity is Nominal Energy x SoH.
+<b>Battery Cycles:</b> the number of full / empty cycles the battery has completed. This is another way of measuring battery energy throughput over time.
 <h2>History</h2>
 11th May 2026 - updated for app v2.2.11.<br>
 18th April 2026 - updated for Fox ESS cloud v2 web site changes to Quick Seettings and Mode Scheduler.<br>
