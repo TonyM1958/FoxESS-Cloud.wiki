@@ -169,13 +169,22 @@ If you tap 'Info' and then 'Detailed Parameters', you see a screen similar to th
 <img width="565" alt="image" src="https://github.com/user-attachments/assets/fbdbdd07-1acc-4474-8b69-0917ef419957" />
 <br><br>
 <b>Nominal Energy:</b> shows the rated capacity of your battery as supplied from the factory.
+
 <b>SoC:</b> is the current battery state of charge.
+
 <b>Remaining Energy:</b> is the energy stored in the battery. This is calculated from the Current Capacity (Nominal Energy x SoH) x SoC.
+
 <b>Battery Power, Current and Voltage:</b> the current values from the battery.
+
 <b>Min. Battery Temperature:</b> the lowest cell temperature, explained above.
+
 <b> Daily / Total Discharged / Charged Energy:</b> the daily and total energy charged and discharged by the battery. The Energy Throughput (referred to in the battery warranty) is Total Discharged Energy + Total Charged Energy.
+
 <b>SoH:</b> battery State of Health indicates the available / current battery capacity compared to the rated capacity (Nominal Energy). The current battery capacity is Nominal Energy x SoH.
+
 <b>Battery Cycles:</b> the number of full / empty cycles the battery has completed. This is another way of measuring battery energy throughput over time.
+
+
 <h2>History</h2>
 11th May 2026 - updated for app v2.2.11.<br>
 18th April 2026 - updated for Fox ESS cloud v2 web site changes to Quick Seettings and Mode Scheduler.<br>
