@@ -160,7 +160,7 @@ Select 'Week', 'Month', 'Year' or 'Total' to show the long term statistics. Tota
 <img width="568" alt="image" src="https://github.com/user-attachments/assets/b1e6bff7-51f8-4c92-bb91-bb3bbfe1b74f" /><br><br>
 The battery information screen now shows the Battery SoC, status (Charging, Discharging, Idle), Current Power, Current Voltage, Remaining Energy and Temperature.
 
-This now shows the lowest cell temperature, as opposed to the previous Battery Temperature (which is the BMS electronics temperature, up to 10C higher than the cell temperature). Within a stack of batteries, the lowest cell temperature is usually the bottom battery and temperatures rise by a few degrees as you go up the stack with the highest temperature in the BMS at the top.
+This shows the lowest cell temperature (as opposed to Battery Temperature, which is the BMS electronics temperature, up to 10C higher than the cell temperature). Within a stack of batteries, the lowest cell temperature is usually the bottom battery and temperatures rise by a few degrees as you go up the stack with the highest temperature in the BMS at the top.
 
 The lowest cell temperature affects battery operation as explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#battery-temperature). If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited.
 
