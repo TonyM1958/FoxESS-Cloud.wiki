@@ -140,11 +140,11 @@ The app now shows your generation, grid import and export like this:
 <br><br>
 <img width="579" alt="image" src="https://github.com/user-attachments/assets/4b061818-7492-4cc7-bfd9-754fefc0a55c" />
 <br><br>
-<b>Self-Consumption:</b> is based on your generation and grid export. To Load & Battery is just the difference and Self-Consumption is this value / your generation. <i>If your system is AC coupled, PV generation may be 0 and these numbers are meaningless</i>
+<b>Self-Consumption:</b> is based on your generation and grid export. To Load & Battery is just the difference and Self-Consumption is this value / your generation. If you exported more than you generated (by force discharging), your self-consumption will 0%. <i>If your system is AC coupled, PV generation may be 0 and these numbers are meaningless</i>
 
-<b>Self-Sufficiency:</b> is based on your consumption (including system losses) and your grid import. From PV & Battery is just the difference and Self-Sufficiency is this value / your consumption.
+<b>Self-Sufficiency:</b> is based on your consumption (including system losses) and your grid import. From PV & Battery is just the difference and Self-Sufficiency is this value / your consumption. If you imported more than you consumed (by force charging), your self sufficiency will be 0%.
 
-To many people, these figures are probably meaningless as they only cover 'absolute' self sufficiency. They do not take account of when you charge your battery from the grid and then export more than you imported (know as 'net' self sufficiency).
+To many people, these figures will be meaningless as they only show 'absolute' self sufficiency. They do not take account of when you charge your battery from the grid and then export more than you imported (know as 'net' self sufficiency). The useful numbers on the screen are the amount your generated and consumed and how much you imported and exported from the grid.
 
 The chart below this shows the power flow when 'Day' is selected: 
 <br><br>
