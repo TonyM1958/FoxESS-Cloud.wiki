@@ -164,7 +164,7 @@ This shows the lowest cell temperature (as opposed to Battery Temperature, which
 
 The lowest cell temperature affects battery operation as explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#battery-temperature). If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited.
 
-If you tap 'Info' and then 'Detailed Parameters', you see a screen similar to this with detailed information about your battery:
+If you tap 'Info' and then 'Detailed Parameters', you see a screen similar to this with more information about your battery:
 <br><br>
 <img width="565" alt="image" src="https://github.com/user-attachments/assets/fbdbdd07-1acc-4474-8b69-0917ef419957" />
 <br><br>
