@@ -145,10 +145,12 @@ The app now shows your generation, grid import and export like this:
 <b>Self-Sufficiency:</b> is based on your consumption (including system losses) and your grid import. From PV & Battery is just the difference and Self-Sufficiency is this value / your consumption.
 
 To many people, these figures are probably meaningless as they only cover 'absolute' self sufficiency. They do not take account of when you charge your battery from the grid and then export more than you imported (know as 'net' self sufficiency).
+
+The chart below this shows the power flow when 'Day' is selected: 
 <br><br>
 <img width="583" alt="image" src="https://github.com/user-attachments/assets/9c882c1f-f5e2-411b-b7af-f94d9e674123" />
 <br><br>
-This shows the power flow when 'Day' is selected. Select 'Week', 'Month', 'Year' or 'Total' to show the long term statistics. Total shows the various statistics by year since your inverter was installed:
+Select 'Week', 'Month', 'Year' or 'Total' to show the long term statistics. Total shows the values by year since your inverter was installed:
 <br><br>
 <img width="572" alt="image" src="https://github.com/user-attachments/assets/bd974aef-dcc3-404a-a46e-718cb76f9c9a" />
 
