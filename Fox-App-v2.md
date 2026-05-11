@@ -137,9 +137,9 @@ This affects grid charge times but not Mode Scheduler. If you want to charge the
 
 <h2>Analysis</h2>
 The app now shows your generation, grid import and export like this:
-
+<br><br>
 <img width="579" alt="image" src="https://github.com/user-attachments/assets/4b061818-7492-4cc7-bfd9-754fefc0a55c" />
-
+<br><br>
 <b>Self-Consumption:</b> is based on your generation and grid export. To Load & Battery is just the difference and Self-Consumption is this value / your generation. <i>If your system is AC coupled, PV generation may be 0 and these numbers are meaningless</i>
 
 <b>Self-Sufficiency:</b> is based on your consumption (including system losses) and your grid import. From PV & Battery is just the difference and Self-Sufficiency is this value / your consumption.
