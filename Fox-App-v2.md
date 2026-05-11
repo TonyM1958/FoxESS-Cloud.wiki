@@ -135,6 +135,21 @@ If you want to change the settings, you need to ask your installer or Fox to upd
 <br><br>
 This affects grid charge times but not Mode Scheduler. If you want to charge the battery from the grid to a set level, you need to configure the Charging Cut Off SoC in your Force Charge Mode Scheduler time periods.
 
+<h2>Analysis</h2>
+The app now shows your generation, grid import and export like this:
+
+<img width="579" alt="image" src="https://github.com/user-attachments/assets/4b061818-7492-4cc7-bfd9-754fefc0a55c" />
+
+<b>Self-Consumption:<b> is based on your generation and grid export. To Load & Battery is just the difference and Self-Consumption is this value / your generation. <i>If your system is AC coupled, PV generation may be 0 and these numbers are meaningless</i>
+
+<b>Self-Sufficiency:</b> is based on your consumption (including system losses) and your grid import. From PV & Battery is just the difference and Self-Sufficiency is this value / your consumption.
+
+To many people, these figures are probably meaningless as they only cover 'absolute' self sufficiency. They do not take account of when you charge your battery from the grid and then export more than you imported (know as 'net' self sufficiency).
+
+<img width="583" alt="image" src="https://github.com/user-attachments/assets/9c882c1f-f5e2-411b-b7af-f94d9e674123" />
+
+This shows the power flow when 'Day' is selected. Select 'Week', 'Month', 'Year' or 'Total' to show the long term statistics. Total shows the various statistics since your inverter was installed.
+
 <h2>Battery Info</h2>
 
 <img src="https://github.com/TonyM1958/FoxESS-Cloud/assets/63789168/00ecace3-1a2e-4250-af7e-01b70dc02944.jpg" width=600>
