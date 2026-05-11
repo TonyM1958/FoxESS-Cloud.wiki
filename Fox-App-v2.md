@@ -8,25 +8,23 @@ b) the Energy Stats app. This can be found in your app store. You will need to g
 
 <h2>Quick Settings</h2>
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/1bcc2836-423d-494e-b596-3baee33aefa5" />
+<img width="571" alt="image" src="https://github.com/user-attachments/assets/63ab3617-7512-4ca4-bfd7-f019f56d4cb5" />
 
 This screen allows you to set some basic inverter operating parameters:
 <br><br>
-<b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value and you will need to set Min SoC via Mode Scheduler. 
-
 <b>System Max. SOC</b>: on older inverters, this sets the battery SoC where grid charging will stop. It has no effect when you are running Mode Scheduler (see below). On newer inverters with up to date firmware, this setting limits charging from solar (including when Mode Scheduler is enabled) - see [below](#setting-max-soc).
 
-<b>Backup Cut-off SOC</b> (also know as Min SoC): this sets the battery SoC where discharging will stop when the inverter is operating off-grid. When you reach this, EPS power from the inverter will stop. The off-grid Min SoC must be the same or less than the on-grid Min SOC.
+<b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value and you need to set Min SoC via Mode Scheduler. 
+
+<b>Off Grid Min. SOC</b> (also know as Min SoC): this sets the battery SoC where discharging will stop when the inverter is operating off-grid. When you reach this, EPS power from the inverter will stop. The off-grid Min SoC must be the same or less than Min SOC On Grid.
 
 <b>Battery Heating</b>: allows you to configure the battery heating, if your battery supports it. If you have heating and this option isn't present, you may need to your inverter and battery firmware updated.
 
 <b>StormSafe Charging</b>: enable or disable charging from the grid when there are weather warnings for your area.
 
-<i>Note: Fox app v2.2.3 removed the ability to change Import and Export Limits for end-users</i>
+<b>Export Limit</b>: sets the maximum power (in Watts) that is allowed to be exported to the grid. This must not be set higher than the maximum export allowed by your network operator (DNO). Inverters also have an export current limit. These values should be set by your installer.
 
-<b>Import Limit</b>: sets the maximum power (in Watts) that is allowed to be imported from the grid if your inverter supports this. Import limits are explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit)
-
-<b>Export Limit</b>: sets the maximum power (in Watts) that is allowed to be exported to the grid. This can be used to throttle exporting by the inverter but must not be set higher than the maximum export allowed by your network operator (DNO). Inverters also have an export current limit that should be set by your installer and that will take priority over the power limit.
+<b>Import Limit</b>: sets the maximum power (in Watts) that is allowed to be imported from the grid if your inverter supports this. Import limits are explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Import-Limit). This value (if present) should be set by your installer.
 
 <h2>Grid Charge Times</h2>
 
@@ -146,6 +144,7 @@ Within a stack of batteries, the lowest cell temperature is usually the bottom b
 If your battery cells are cold, they may not charge or discharge as fast as expected because the current is limited.
 
 <h2>History</h2>
+11th May 2026 - updated for app v2.2.11.<br>
 18th April 2026 - updated for Fox ESS cloud v2 web site changes to Quick Seettings and Mode Scheduler.<br>
 25th March 2026 - updated for app v2.2.5 with changes to System Max SoC settings.<br>
 7th March 2026 - updated for app v2.2.3, with changes to Import and Export Limit settings.
