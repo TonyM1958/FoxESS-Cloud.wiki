@@ -14,11 +14,11 @@ This screen allows you to set some basic inverter operating parameters:
 <br><br>
 <b>System Max. SOC</b>: on older inverters, this sets the battery SoC where grid charging will stop. It has no effect when you are running Mode Scheduler (see below). On newer inverters with up to date firmware, this setting limits charging from solar (including when Mode Scheduler is enabled) - see [below](#setting-max-soc).
 
-<b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value and you need to set Min SoC via Mode Scheduler as explained (here)[https://github.com/TonyM1958/FoxESS-Cloud/wiki/Fox-App-v2#mode-scheduler-web-settings]. 
+<b>System Min. SOC</b> (also known as Battery Reserve or Min SoC On Grid): sets the battery SoC where discharging will stop when the inverter is operating on-grid and is not running Mode Scheduler. If Mode Scheduler is enabled, you will get an error trying to change this value and you need to set Min SoC via Mode Scheduler as explained [here](#mode-scheduler-web-settings). 
 
 <b>Off Grid Min. SOC</b> (also know as Min SoC): this sets the battery SoC where discharging will stop when the inverter is operating off-grid. When you reach this, EPS power from the inverter will stop. The off-grid Min SoC must be the same or less than Min SOC On Grid.
 
-<b>Work Mode & Mode Scheduler</b>: allows you to configure the inverter work mode as explained (here)[https://github.com/TonyM1958/FoxESS-Cloud/wiki/Fox-App-v2#work-mode].
+<b>Work Mode & Mode Scheduler</b>: allows you to configure the inverter work mode as explained [here](#work-mode).
 
 <b>Battery Heating</b>: allows you to configure the battery heating, if your battery supports it. If you have heating and this option isn't present, you may need to your inverter and battery firmware updated.
 
