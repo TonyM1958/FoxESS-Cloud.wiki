@@ -22,7 +22,7 @@ If this doesn't work, your data logger may have lost the WiFi password. With rec
 If your data logger is integrated and you have tried to reset the password and it's still not working, you may need to do a full system restart. There is a video guide [here](https://youtu.be/xBTtKaX-k14)
 
 ## Intermittent or Regular Connection Problems
-If you keep loosing your connection, it may be due to poor WiFi signal. Symptoms of this can the inverter showing as offline from time to time but, more commonly, timeouts when trying to change settings on your inverter. This is because changing settings requires real time 2 way communication between the Fox cloud and inverter, while updating power values every 5 minutes can recover from temporary connection loss.
+If you keep loosing your connection, it may be due to poor WiFi signal. Symptoms of this can the inverter showing as offline from time to time but, more commonly, timeouts or write errors when trying to change settings on your inverter. This is because changing settings requires real time 2 way communication between the Fox cloud and inverter, while updating power values every 5 minutes can recover from temporary connection loss.
 
 The data logger connects using the licence free 2.4GHz band. Unfortunately, this means it is also used by other devices in your house, including microwave ovens, security systems, your neighbours WiFi, Bluetooth devices etc. The signal range is also limited and can be blocked by various household items, such as water cylinders, foil backed platerboard or metal appliances (including your inverter and batteries). Look at what devices you have and the path between your router and inverter: how direct is it and what lies between them.
 
